@@ -1,5 +1,41 @@
 [
     {
+        "name": "Người Tình Của Tử Thần",
+        "year": 2026,
+        "slug": "nguoi-tinh-cua-tu-than",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/nguoi-tinh-cua-tu-than-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261129/nguoi-tinh-cua-tu-than-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 1",
+        "total_episodes": "13",
+        "country": "Thái Lan",
+        "description": "Đau buồn trước cái chết của hôn phu, bác sĩ trẻ Won định tự kết liễu đời mình, nhưng Tử thần XIV, một nhân vật bí ẩn có mối liên hệ với quá khứ của anh, đã xuất hiện ngăn cản."
+    },
+    {
+        "name": "Đoạt Lại",
+        "year": 2025,
+        "slug": "doat-lai",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/doat-lai-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261129/doat-lai-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (16/16)",
+        "total_episodes": "16",
+        "country": "Thái Lan",
+        "description": "Khi Linin chuẩn bị kết hôn với người yêu lâu năm Dome, một thảm kịch tại bữa tiệc độc thân đã đập tan mọi giấc mơ về tương lai của cô."
+    },
+    {
+        "name": "Vỗ Về Trái Tim",
+        "year": 2026,
+        "slug": "vo-ve-trai-tim",
+        "thumb": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 4",
+        "total_episodes": "10",
+        "country": "Thái Lan",
+        "description": "Hội nữ sinh ưu tú và nổi tiếng mang tên Toxxxxin thống trị cả trường, nhưng mối gắn kết bất ngờ với một học sinh nhận học bổng có thể phơi bày những bí mật họ che giấu kỹ lưỡng."
+    },
+    {
         "name": "Yêu Nhầm Cảnh Sát / Thanh Tra Theer Yêu Dấu / Vợ Sắp Cưới Của Thanh Tra",
         "year": 2026,
         "slug": "yeu-nham-canh-sat-thanh-tra-theer-yeu-dau-vo-sap-cuoi-cua-thanh-tra",
@@ -168,18 +204,6 @@
         "description": "Sáu học sinh cùng nhau trải qua những tình cảm đơn phương thầm kín, những lời hứa hẹn năm xưa và những tổn thương tình cảm bất ngờ khi họ bị buộc phải tham gia vào một khóa học bắt buộc của nhà trường về chủ đề tình yêu."
     },
     {
-        "name": "Vỗ Về Trái Tim",
-        "year": 2026,
-        "slug": "vo-ve-trai-tim",
-        "thumb": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 3",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Hội nữ sinh ưu tú và nổi tiếng mang tên Toxxxxin thống trị cả trường, nhưng mối gắn kết bất ngờ với một học sinh nhận học bổng có thể phơi bày những bí mật họ che giấu kỹ lưỡng."
-    },
-    {
         "name": "Ký Túc Xá \"Lắm Chiêu\" / Ký Túc Xá Bá Đạo",
         "year": 2026,
         "slug": "ky-tuc-xa-lam-chieu-ky-tuc-xa-ba-dao",
@@ -334,29 +358,5 @@
         "total_episodes": "10",
         "country": "Thái Lan",
         "description": "Cô con gái ông chủ sân golf mang trong mình giấc mơ thời trang bất ngờ được gọi về để tiếp quản việc kinh doanh của gia đình. Khởi đầu hoàn toàn mới này đã tạo cơ hội cho cô gặp gỡ một nữ vận động viên golf chuyên nghiệp. Sự xuất hiện của cô ấy đã âm thầm thay đổi cách cô nhìn nhận về cuộc đời, ước mơ và chính bản thân mình. Từ đó, một mối quan hệ ngoài dự liệu dần nảy nở từ sàn diễn thời trang đến sân golf."
-    },
-    {
-        "name": "Điên Tình",
-        "year": 2026,
-        "slug": "dien-tinh-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20260830/dien-tinh-2026-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260830/dien-tinh-2026-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Dean (William Jakrapatr) là một anh chàng hào hoa, thích tiệc tùng, tán tỉnh và kiên quyết không muốn bị ràng buộc trong một mối quan hệ lâu dài. Mọi chuyện bắt đầu rẽ hướng khi anh nhận lời giúp cậu bạn thân Ten (Barcode Tinnasit) để tiếp cận Pun (Kin Thanachai) – người mà Ten đang thầm thương trộm nhớ, nhưng ngặt nỗi Pun lại có tình cảm với Moth (Est Supha)."
-    },
-    {
-        "name": "Yêu Được Không",
-        "year": 2026,
-        "slug": "yeu-duoc-khong",
-        "thumb": "https://phimimg.com/uploads/movies/20260914/yeu-duoc-khong-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260914/yeu-duoc-khong-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Thái Lan",
-        "description": "Cô tiểu thư lạnh lùng, cao ngạo của một đế chế kinh doanh bất ngờ sa vào lưới tình với một cô gái trẻ tình cờ gặp bên bờ biển. Nhưng trớ trêu thay, định mệnh lại giáng một đòn cay nghiệt khi người khiến tim cô đập rộn ràng ấy hóa ra lại là một \"thiên thần\" tại một câu lạc bộ độc quyền—sống trong chính thế giới mà cô căm ghét nhất. Dù yêu nhau sâu đậm đến đâu, mối quan hệ của họ vẫn bị xé nát hết lần này đến lần khác bởi định kiến, sự hiểu lầm, những bí mật và rào cản giai cấp xã hội. Mỗi lần trái tim họ dần xích lại gần nhau, lại có thứ gì đó buộc họ phải đẩy nhau ra xa. Câu hỏi giờ đây không chỉ đơn giản là \"Liệu họ có thể yêu nhau?\", mà là \"Liệu họ có đủ dũng khí để yêu mà không phán xét lẫn nhau?\""
     }
 ]

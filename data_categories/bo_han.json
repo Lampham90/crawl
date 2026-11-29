@@ -1,5 +1,65 @@
 [
     {
+        "name": "Văn Vũ Vương",
+        "year": 2026,
+        "slug": "van-vu-vuong",
+        "thumb": "https://phimimg.com/uploads/movies/20261115/van-vu-vuong-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261115/van-vu-vuong-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 5",
+        "total_episodes": "28",
+        "country": "Hàn Quốc",
+        "description": "Sáu thế kỷ chiến tranh khiến Tam Quốc chìm trong loạn lạc. Đối mặt với những đối thủ hùng mạnh, một tiểu quốc đấu tranh để thống nhất vùng đất bị chia cắt."
+    },
+    {
+        "name": "Kế Hoạch Của Quỷ Dữ (Phần 3)",
+        "year": 2026,
+        "slug": "ke-hoach-cua-quy-du-phan-3",
+        "thumb": "https://phimimg.com/uploads/movies/20261112/ke-hoach-cua-quy-du-phan-3-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261112/ke-hoach-cua-quy-du-phan-3-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (14/14)",
+        "total_episodes": "14",
+        "country": "Hàn Quốc",
+        "description": "12 thí sinh đối đầu trong các trò chơi trí tuệ, chiến lược và sáng suốt trong 6 đêm 7 ngày. Ai sẽ trở thành người chiến thắng cuối cùng?"
+    },
+    {
+        "name": "Cộng Sự Hoàn Hảo (Phần 2)",
+        "year": 2026,
+        "slug": "cong-su-hoan-hao-phan-2",
+        "thumb": "https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Tập 4",
+        "total_episodes": "16",
+        "country": "Hàn Quốc",
+        "description": "Bộ phim tiếp tục khai thác chủ đề pháp lý và các vụ án ly hôn trong hành trình mới của nữ luật sư tài ba Cha Eun Kyung. Sau khi rời công ty luật cũ và thành lập văn phòng riêng, Cha Eun Kyung hợp tác cùng cộng sự Kang Hye Sung, một luật sư trẻ đầy nhiệt huyết và quyết tâm. Dù khác biệt về tính cách và quan điểm nghề nghiệp, cả hai dần học cách phối hợp để giải quyết những vụ ly hôn phức tạp, đồng thời đối mặt với sự cạnh tranh gay gắt từ đối thủ."
+    },
+    {
+        "name": "Anh Là Nam Chính Đời Em",
+        "year": 2026,
+        "slug": "anh-la-nam-chinh-doi-em",
+        "thumb": "https://phimimg.com/uploads/movies/20261027/anh-la-nam-chinh-doi-em-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261027/anh-la-nam-chinh-doi-em-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Tập 11",
+        "total_episodes": "16",
+        "country": "Hàn Quốc",
+        "description": "Uhm Tae Bong chuyên đóng các vai tình cảm ngọt ngào, nhưng sau hình ảnh hoàn hảo ấy là một khuyết điểm có thể ảnh hưởng nghiêm trọng đến sự nghiệp. Mọi chuyện đảo lộn khi anh gặp Oh Hae Ra, một cô gái luôn tin rằng mình là nhân vật chính trong phim truyền hình. Anh Là Nam Chính Đời Em (Oh! My Guard) theo chân Tae Bong và Hae Ra trong hành trình tình yêu oái oăm, đầy những tình huống dở khóc dở cười, làm lu mờ ranh giới giữa đời thực và thế giới lãng mạn trên màn ảnh."
+    },
+    {
+        "name": "100 Ngày Lừa Dối",
+        "year": 2026,
+        "slug": "100-ngay-lua-doi",
+        "thumb": "https://phimimg.com/uploads/movies/20261011/100-ngay-lua-doi-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261011/100-ngay-lua-doi-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 15",
+        "total_episodes": "16",
+        "country": "Hàn Quốc",
+        "description": "Khao khát tự do, cô nàng móc túi số một của Gyeongseong thâm nhập vào chính quyền thực dân Nhật để đánh cắp bí mật, nhưng lại phải lòng con trai của mục tiêu."
+    },
+    {
         "name": "Ước Mơ Chưa Hạ Màn",
         "year": 2026,
         "slug": "uoc-mo-chua-ha-man",
@@ -10,18 +70,6 @@
         "total_episodes": "12",
         "country": "Hàn Quốc",
         "description": "Sau mười năm miệt mài theo đuổi ước mơ, ba chàng diễn viên hài của nhóm Asura vẫn chật vật tìm cách xây dựng tên tuổi. Giữa lúc đứng trước nguy cơ từ bỏ đam mê, cuộc gặp gỡ với một cô gái đang trải qua khủng hoảng đã khiến cuộc đời họ rẽ sang hướng khác. Những con người từng thất bại và mất phương hướng dần tìm thấy sự đồng cảm, cùng nhau vượt qua khó khăn để tìm kiếm hạnh phúc và thực hiện Ước Mơ Chưa Hạ Màn (Happy Anding)."
-    },
-    {
-        "name": "Cộng Sự Hoàn Hảo (Phần 2)",
-        "year": 2026,
-        "slug": "cong-su-hoan-hao-phan-2",
-        "thumb": "https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Tập 3",
-        "total_episodes": "16",
-        "country": "Hàn Quốc",
-        "description": "Bộ phim tiếp tục khai thác chủ đề pháp lý và các vụ án ly hôn trong hành trình mới của nữ luật sư tài ba Cha Eun Kyung. Sau khi rời công ty luật cũ và thành lập văn phòng riêng, Cha Eun Kyung hợp tác cùng cộng sự Kang Hye Sung, một luật sư trẻ đầy nhiệt huyết và quyết tâm. Dù khác biệt về tính cách và quan điểm nghề nghiệp, cả hai dần học cách phối hợp để giải quyết những vụ ly hôn phức tạp, đồng thời đối mặt với sự cạnh tranh gay gắt từ đối thủ."
     },
     {
         "name": "Ma Thuật Đặc Biệt Của Phù Thủy Quay Ngược Thời Gian (Phần 2)",
@@ -60,18 +108,6 @@
         "description": "Giác Quan Thứ Sáu trở lại với phiên bản hoàn toàn mới, truy tìm những thứ giả mạo ở những địa điểm khác thường và gặp gỡ những con người thú vị. Liệu giác quan nhạy bén của MC quốc dân Yoo Jae Suk, diễn viên hài Song Eun Yi, tài tử Go Kyung Pyo và BIBI có phanh phui được những thật giả lẫn lộn này?"
     },
     {
-        "name": "Văn Vũ Vương",
-        "year": 2026,
-        "slug": "van-vu-vuong",
-        "thumb": "https://phimimg.com/uploads/movies/20261115/van-vu-vuong-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261115/van-vu-vuong-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 4",
-        "total_episodes": "28",
-        "country": "Hàn Quốc",
-        "description": "Sáu thế kỷ chiến tranh khiến Tam Quốc chìm trong loạn lạc. Đối mặt với những đối thủ hùng mạnh, một tiểu quốc đấu tranh để thống nhất vùng đất bị chia cắt."
-    },
-    {
         "name": "Thợ Rèn Huyền Thoại",
         "year": 2026,
         "slug": "tho-ren-huyen-thoai",
@@ -82,42 +118,6 @@
         "total_episodes": "12",
         "country": "Nhật Bản",
         "description": "Thoát khỏi cuộc sống thường nhật ảm đạm trong SATISFY — một trò chơi thực tế ảo nơi người chơi có thể gặt hái danh vọng cùng tiền tài ngoài đời thực. Tuy nhiên, một người chơi tên Grid dường như chưa từng gặp may mắn trong cả game lẫn cuộc sống đời thực. Mọi thứ chỉ hoàn toàn thay đổi khi một nhiệm vụ đầy thử thách đã dẫn lối đưa anh trở thành người thừa kế của một thợ rèn huyền thoại. Dù toàn bộ chỉ số bị đưa về số 0, anh vẫn đang thăng cấp thần tốc và tự tay chế tạo ra những trang bị cấp thần vô cùng bá đạo."
-    },
-    {
-        "name": "Anh Là Nam Chính Đời Em",
-        "year": 2026,
-        "slug": "anh-la-nam-chinh-doi-em",
-        "thumb": "https://phimimg.com/uploads/movies/20261027/anh-la-nam-chinh-doi-em-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261027/anh-la-nam-chinh-doi-em-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Tập 10",
-        "total_episodes": "16",
-        "country": "Hàn Quốc",
-        "description": "Uhm Tae Bong chuyên đóng các vai tình cảm ngọt ngào, nhưng sau hình ảnh hoàn hảo ấy là một khuyết điểm có thể ảnh hưởng nghiêm trọng đến sự nghiệp. Mọi chuyện đảo lộn khi anh gặp Oh Hae Ra, một cô gái luôn tin rằng mình là nhân vật chính trong phim truyền hình. Anh Là Nam Chính Đời Em (Oh! My Guard) theo chân Tae Bong và Hae Ra trong hành trình tình yêu oái oăm, đầy những tình huống dở khóc dở cười, làm lu mờ ranh giới giữa đời thực và thế giới lãng mạn trên màn ảnh."
-    },
-    {
-        "name": "100 Ngày Lừa Dối",
-        "year": 2026,
-        "slug": "100-ngay-lua-doi",
-        "thumb": "https://phimimg.com/uploads/movies/20261011/100-ngay-lua-doi-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261011/100-ngay-lua-doi-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 14",
-        "total_episodes": "16",
-        "country": "Hàn Quốc",
-        "description": "Khao khát tự do, cô nàng móc túi số một của Gyeongseong thâm nhập vào chính quyền thực dân Nhật để đánh cắp bí mật, nhưng lại phải lòng con trai của mục tiêu."
-    },
-    {
-        "name": "Kế Hoạch Của Quỷ Dữ (Phần 3)",
-        "year": 2026,
-        "slug": "ke-hoach-cua-quy-du-phan-3",
-        "thumb": "https://phimimg.com/uploads/movies/20261112/ke-hoach-cua-quy-du-phan-3-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261112/ke-hoach-cua-quy-du-phan-3-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 10",
-        "total_episodes": "14",
-        "country": "Hàn Quốc",
-        "description": "12 thí sinh đối đầu trong các trò chơi trí tuệ, chiến lược và sáng suốt trong 6 đêm 7 ngày. Ai sẽ trở thành người chiến thắng cuối cùng?"
     },
     {
         "name": "Âm Thanh Của Những Viên Đường",

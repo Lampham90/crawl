@@ -1,5 +1,29 @@
 [
     {
+        "name": "Hắc Cảnh",
+        "year": 2026,
+        "slug": "hac-canh",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/hac-canh-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261129/hac-canh-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 6",
+        "total_episodes": "20",
+        "country": "Trung Quốc",
+        "description": "Kỹ sư Lâm Ngạn Huy bị băng đảng xã hội đen gài bẫy đẩy vào tù. Cậu ấm tâm cơ Cố Cảnh Sâm âm thầm bày mưu, \"rèn giũa\" anh thành một thanh đao báo thù."
+    },
+    {
+        "name": "Ngọa Long: Thiên Tài Quân Sư",
+        "year": 2026,
+        "slug": "ngoa-long-thien-tai-quan-su",
+        "thumb": "https://phimimg.com/uploads/movies/20260912/ngoa-long-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20260912/ngoa-long-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 12",
+        "total_episodes": "13",
+        "country": "Trung Quốc",
+        "description": "Linh hồn của quân sư Gia Cát Lượng xuyên không từ thời Tam Quốc, nhập vào thân xác một người đàn ông đang chật vật với cuộc sống hiện đại."
+    },
+    {
         "name": "Thứ Nữ",
         "year": 2026,
         "slug": "thu-nu",
@@ -334,29 +358,5 @@
         "total_episodes": "31",
         "country": "Trung Quốc",
         "description": "Tháp chỉ huy eo biển bị đâm sập, Nhan Tử Châu (mật danh Dạ Nhận) nhận lệnh mở cuộc điều tra thì đúng lúc này, em gái Tiểu Tiểu bất ngờ ngã lầu! Nhan Tử Châu liền bày ra ba mươi sáu kế, dẫn theo em trai thứ hai là Tông Tiểu Quyền và Lê Ly – chị gái song sinh thất lạc của Tiểu Tiểu, hỗ trợ sở cảnh sát địa phương vạch trần vụ án cha mẹ bị sát hại 18 năm trước thông qua Lê Lạc, đưa những kẻ đầu sỏ là chị em Hà Hoan cùng đám người Khang Khánh Điền ra trước pháp luật."
-    },
-    {
-        "name": "Dây Cương Dục Vọng / Trói Buộc Dục Vọng",
-        "year": 2026,
-        "slug": "day-cuong-duc-vong-troi-buoc-duc-vong",
-        "thumb": "https://phimimg.com/uploads/movies/20261123/day-cuong-duc-vong-troi-buoc-duc-vong-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261123/day-cuong-duc-vong-troi-buoc-duc-vong-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 2",
-        "total_episodes": "8",
-        "country": "Trung Quốc",
-        "description": "Đây là câu chuyện trinh thám hiện đại đan xen những giằng co cảm xúc. Nhiều năm trước, Đan Thư Thuần tận mắt chứng kiến một nghĩa cử tử tế của Phòng Ngộ; từ đó, Phòng Ngộ trở thành ánh trăng sáng trong lòng anh. Nhiều năm sau, hai người tình cờ gặp lại. Mang trong mình tổn thương từ thời thơ ấu và ham muốn chiếm hữu cố chấp, Đan Thư Thuần cưỡng ép giam giữ Phòng Ngộ. Tổn thương và dịu dàng đan xen; đe dọa, dụ dỗ đi kèm với sự trân trọng hiếm hoi. Một mặt, Phòng Ngộ vùng vẫy tìm cách trốn thoát; mặt khác, sự quan tâm độc nhất ấy lại khiến lòng anh dao động. Giữa cuộc giằng co của quyền kiểm soát và sự phản kháng, cả hai đau đớn đối diện với những tổn thương trong quá khứ của riêng mình."
-    },
-    {
-        "name": "Cô Ấy Nhìn Thấy Được",
-        "year": 2026,
-        "slug": "co-ay-nhin-thay-duoc",
-        "thumb": "https://phimimg.com/uploads/movies/20261123/co-ay-nhin-thay-duoc-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261123/co-ay-nhin-thay-duoc-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (12/12)",
-        "total_episodes": "12",
-        "country": "Trung Quốc",
-        "description": "Cô gái bình thường Lâm Kiến Vi vô tình có được siêu năng lực, phát hiện ra rằng các dị thú trong \"Sơn Hải Kinh\" chưa từng biến mất mà đang ẩn mình giữa chốn đô thị. Cô bị cuốn vào hàng loạt vụ án kỳ quái, làm quen với những thần thú đang bị hiểu lầm và truy bắt, từ một người bị cuốn vào cuộc một cách bị động dần trưởng thành, trở thành cầu nối giữa con người và dị thú. Đối mặt với lòng tham và cấm kỵ, cô lựa chọn vén màn sự thật cổ xưa."
     }
 ]
