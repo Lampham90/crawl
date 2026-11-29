@@ -1,5 +1,77 @@
 [
     {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 6)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-6",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-6-thumb.webp",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (11/11)",
+        "total_episodes": "11",
+        "country": "Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 5)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-5",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-5-thumb.webp",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (9/9)",
+        "total_episodes": "9",
+        "country": "Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 4)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-4",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-4-thumb.webp",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (7/7)",
+        "total_episodes": "7",
+        "country": "Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 3)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-3",
+        "thumb": "https://phimimg.com/upload/vod/20260327-1/7c75425fb11b1693f29e326a980ed987.jpg",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (9/9)",
+        "total_episodes": "9",
+        "country": "Âu Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 2)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-2",
+        "thumb": "https://phimimg.com/upload/vod/20260104-1/f7436775d7537a466976290ff42e9214.jpg",
+        "poster": "https://phimimg.com/upload/vod/20260104-1/d4ef5af60883b7a4798f9403c57bbb03.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (7/7)",
+        "total_episodes": "7",
+        "country": "Âu Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 1)",
+        "year": 2025,
+        "slug": "phong-thi-nghiem-crunch-phan-1",
+        "thumb": "https://phimimg.com/upload/vod/20251120-1/273103e351970fe1007ad940ac6ccf0d.jpg",
+        "poster": "https://phimimg.com/upload/vod/20251120-1/e77dbcf7863883b5ef529eba57226452.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (7/7)",
+        "total_episodes": "7",
+        "country": "Âu Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
         "name": "Danny Go! (Phần 2)",
         "year": 2026,
         "slug": "danny-go-phan-2",
@@ -286,77 +358,5 @@
         "total_episodes": "10",
         "country": "Âu Mỹ",
         "description": "Lấy bối cảnh tại Nam Jamaica, Queens vào năm 1991, phần tiền truyện của “Power” xoay quanh hành trình trưởng thành đầy sóng gió của Kanan Stark giữa thế giới ngầm tàn khốc."
-    },
-    {
-        "name": "Ông Trùm Giang Hồ (Phần 3)",
-        "year": 2025,
-        "slug": "ong-trum-giang-ho-phan-3",
-        "thumb": "https://phimimg.com/upload/vod/20250923-1/7e29ec545c8e4f582bbc33913a312b0b.jpg",
-        "poster": "https://phimimg.com/uploads/movies/20261103/ong-trum-giang-ho-phan-3-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Âu Mỹ",
-        "description": "Sau khi ra tù, thủ lĩnh mafia Dwight &quot;The General&quot; Manfredi bị đày đến Tulsa, Oklahoma, nơi hắn xây dựng một đế chế tội phạm mới với một nhóm gồm những nhân vật không có khả năng."
-    },
-    {
-        "name": "Bồ Câu Đen (Phần 2)",
-        "year": 2026,
-        "slug": "bo-cau-den-phan-2",
-        "thumb": "https://phimimg.com/uploads/movies/20261106/bo-cau-den-phan-2-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261106/bo-cau-den-phan-2-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Anh",
-        "description": "Đóng giả làm vợ của một chính trị gia, nữ gián điệp nọ biết rằng người tình của mình đã bị sát hại. Một người bạn cũ là sát thủ bèn cùng cô đi tìm sự thật và trả thù."
-    },
-    {
-        "name": "Cuộc Gọi Khẩn Cấp 9-1-1 (Phần 9)",
-        "year": 2025,
-        "slug": "cuoc-goi-khan-cap-9-1-1-phan-9",
-        "thumb": "https://phimimg.com/uploads/movies/20260815/cuoc-goi-khan-cap-9-1-1-phan-9-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260815/cuoc-goi-khan-cap-9-1-1-phan-9-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (18/18)",
-        "total_episodes": "18",
-        "country": "Âu Mỹ",
-        "description": "Khám phá những trải nghiệm đầy áp lực của các sĩ quan cảnh sát, nhân viên y tế và lính cứu hỏa, những người bị đẩy vào các tình huống đáng sợ, gây sốc và thót tim nhất. Những người ứng phó khẩn cấp này phải cố gắng cân bằng giữa việc cứu những người đang ở trong tình trạng dễ bị tổn thương nhất với việc giải quyết các vấn đề trong cuộc sống của chính họ."
-    },
-    {
-        "name": "Tình Anh Em (Phần 1)",
-        "year": 2026,
-        "slug": "tinh-anh-em-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20261008/tinh-anh-em-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261008/tinh-anh-em-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Âu Mỹ",
-        "description": "Hai tài tử Hollywood Matthew McConaughey và Woody Harrelson là đôi bạn thân nhiều năm—nhưng một bí mật gia đình chấn động cho thấy mối thâm tình này có thể còn khăng khít hơn thế."
-    },
-    {
-        "name": "Cuộc Đời Bị Lấy Mất: Natalee Holloway",
-        "year": 2026,
-        "slug": "cuoc-doi-bi-lay-mat-natalee-holloway",
-        "thumb": "https://phimimg.com/uploads/movies/20261105/cuoc-doi-bi-lay-mat-natalee-holloway-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261105/cuoc-doi-bi-lay-mat-natalee-holloway-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (3/3)",
-        "total_episodes": "3",
-        "country": "Âu Mỹ",
-        "description": "Vào đêm cuối của chuyến du lịch mừng tốt nghiệp đến Aruba, cô gái 18 tuổi Natalee Holloway biến mất. Mẹ cô, Beth, vội vã tới hòn đảo và cuộc tìm kiếm ráo riết bắt đầu."
-    },
-    {
-        "name": "Truyện Kinh Dị Mỹ (Phần 13)",
-        "year": 2026,
-        "slug": "truyen-kinh-di-my-phan-13",
-        "thumb": "https://phimimg.com/uploads/movies/20260927/truyen-kinh-di-my-phan-13-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260927/truyen-kinh-di-my-phan-13-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (13/13)",
-        "total_episodes": "13",
-        "country": "Âu Mỹ",
-        "description": "Truyện kinh dị Mỹ (tựa gốc: American Horror Story) là loạt phim truyền hình nhiều tập ngắn kinh dị của Mỹ được sản xuất bởi Ryan Murphy và Brad Falchuk. Được biên kịch dưới dạng series, mỗi mùa được sản xuất dưới dạng phim truyền hình ngắn, khoảng 12 tập. Sau mỗi mùa, bối cảnh, cũng như các nhân vật được thay mới hoàn toàn, kể cả với các diễn viên từng tham gia mùa trước nên các mùa phim có cốt truyện độc lập với nhau, sở hữu cao trào và kết thúc riêng. Một số yếu tố trong phim lấy cảm hứng từ những câu chuyện và nhân vật có thật."
     }
 ]

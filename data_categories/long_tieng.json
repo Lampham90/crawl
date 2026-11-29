@@ -1,5 +1,77 @@
 [
     {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 6)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-6",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-6-thumb.webp",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (11/11)",
+        "total_episodes": "11",
+        "country": "Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 5)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-5",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-5-thumb.webp",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (9/9)",
+        "total_episodes": "9",
+        "country": "Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 4)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-4",
+        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-4-thumb.webp",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (7/7)",
+        "total_episodes": "7",
+        "country": "Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 3)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-3",
+        "thumb": "https://phimimg.com/upload/vod/20260327-1/7c75425fb11b1693f29e326a980ed987.jpg",
+        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (9/9)",
+        "total_episodes": "9",
+        "country": "Âu Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 2)",
+        "year": 2026,
+        "slug": "phong-thi-nghiem-crunch-phan-2",
+        "thumb": "https://phimimg.com/upload/vod/20260104-1/f7436775d7537a466976290ff42e9214.jpg",
+        "poster": "https://phimimg.com/upload/vod/20260104-1/d4ef5af60883b7a4798f9403c57bbb03.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (7/7)",
+        "total_episodes": "7",
+        "country": "Âu Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
+        "name": "Phòng Thí Nghiệm Crunch (Phần 1)",
+        "year": 2025,
+        "slug": "phong-thi-nghiem-crunch-phan-1",
+        "thumb": "https://phimimg.com/upload/vod/20251120-1/273103e351970fe1007ad940ac6ccf0d.jpg",
+        "poster": "https://phimimg.com/upload/vod/20251120-1/e77dbcf7863883b5ef529eba57226452.jpg",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (7/7)",
+        "total_episodes": "7",
+        "country": "Âu Mỹ",
+        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
+    },
+    {
         "name": "Cuộc Chiến Hoa Hồng",
         "year": 2026,
         "slug": "cuoc-chien-hoa-hong-2026",
@@ -286,77 +358,5 @@
         "total_episodes": "10",
         "country": "Âu Mỹ",
         "description": "Mùa đông. Hawkins. 1985. Chào mừng trở lại thị trấn đầy bí mật, nơi hội bạn thân quen đối mặt với loạt bí ẩn mới... và một giống loài kỳ dị hoàn toàn mới."
-    },
-    {
-        "name": "Siêu Cảnh Khuyển",
-        "year": 2025,
-        "slug": "sieu-canh-khuyen",
-        "thumb": "https://phimimg.com/upload/vod/20250512-1/0b3b6767532eda0429ba8fc48c4b81b9.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250512-1/8fc7e83b01f3513e1a4221f1209377ac.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Câu chuyện bắt đầu khi sĩ quan cảnh sát Knight và chú chó nghiệp vụ Greg bị thương nặng trong một vụ nổ do âm mưu của mèo ác nhân Petey. Để cứu cả hai, các bác sĩ quyết định thực hiện một ca phẫu thuật ghép đôi, kết hợp đầu của Greg với thân thể của Knight, tạo nên Dog Man – một anh hùng nửa người nửa chó. Với bản năng trung thành của loài chó và trí tuệ của con người, Dog Man phải đối mặt với những kế hoạch xấu xa của Petey. Tình tiết trở nên phức tạp khi Petey tạo ra bản sao của mình, Lil Petey, nhưng Lil Petey lại hình thành mối quan hệ đặc biệt với Dog Man. Khi Lil Petey bị bắt cóc, Dog Man và Petey buộc phải hợp tác để giải cứu chú mèo con, dẫn đến những tình huống hài hước và cảm động."
-    },
-    {
-        "name": "Hiệp Sĩ Mặt Nạ MY-TH",
-        "year": 2026,
-        "slug": "hiep-si-mat-na-my-th",
-        "thumb": "https://phimimg.com/uploads/movies/20260907/hiep-si-mat-na-my-th-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260907/hiep-si-mat-na-my-th-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Tập 3",
-        "total_episodes": "48",
-        "country": "Nhật Bản",
-        "description": "Nhân vật trung tâm của phần phim mang hình tượng lấy cảm hứng từ loài chuột – đứng đầu trong chu kỳ 12 con giáp. Câu chuyện theo chân Sora, một thanh niên mang thân phận bề ngoài là người hầu dưới quyền của tiểu thư Yuna. Thế nhưng, đằng sau vỏ bọc đó, Sora thực chất chính là Kamen Rider MY-TH, một chiến binh thầm lặng đã dành nhiều năm trời để săn đuổi và tiêu diệt lũ quái vật bí ẩn mang tên Fukashigi."
-    },
-    {
-        "name": "Hiệp Sĩ Mặt Nạ ZEZTZ",
-        "year": 2025,
-        "slug": "hiep-si-mat-na-zeztz",
-        "thumb": "https://phimimg.com/upload/vod/20250909-1/9687569eb69eb6084238e0c46149fbc0.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250909-1/f24410500ec5132d041c94af7243ade3.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (50/50)",
-        "total_episodes": "50",
-        "country": "Nhật Bản",
-        "description": "Kamen Rider Zeztz xoay quanh một người hùng có năng lực điều khiển giấc mơ. Ban ngày, Yorozu Baku là một anh chàng thất nghiệp sống cùng em gái, nhưng đến đêm, anh lại trở thành một Kamen Rider bất khả chiến bại có khả năng xâm nhập vào giấc mơ của người khác. Khi một thế lực đen tối bắt đầu làm tổ trong giấc mơ của con người để rồi từ đó dần dần xâm lấn thế giới thực, Baku chính là người duy nhất có thể chiến đấu trong mơ để bảo vệ nhân loại và giấc ngủ của họ."
-    },
-    {
-        "name": "Vụ bê bối",
-        "year": 2026,
-        "slug": "vu-be-boi",
-        "thumb": "https://phimimg.com/uploads/movies/20260918/vu-be-boi-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260918/vu-be-boi-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Hàn Quốc",
-        "description": "Thời Joseon, một đề nghị bí mật thổi bùng khát khao thầm kín, kéo một nữ quý tộc tài hoa, một tay phong tình nổi tiếng và một quý cô chẳng mảy may nghi ngờ vào cuộc chơi nguy hiểm."
-    },
-    {
-        "name": "Bí Mật Bị Vùi Lấp (Phần 5)",
-        "year": 2026,
-        "slug": "bi-mat-bi-vui-lap-phan-5",
-        "thumb": "https://phimimg.com/uploads/movies/20260822/bi-mat-bi-vui-lap-phan-5-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260822/bi-mat-bi-vui-lap-phan-5-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Âu Mỹ",
-        "description": "Trên hòn đảo mà kẻ thì giàu có, người lại nghèo khó ở Bắc Carolina, John B và hội bạn thân khám phá bí ẩn và phiêu lưu trong khi truy tìm kho báu mất tích."
-    },
-    {
-        "name": "Ngự Đình Dao",
-        "year": 2026,
-        "slug": "ngu-dinh-dao",
-        "thumb": "https://phimimg.com/uploads/movies/20260729/ngu-dinh-dao-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260729/ngu-dinh-dao-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (32/32)",
-        "total_episodes": "32",
-        "country": "Trung Quốc",
-        "description": "Mạnh Đình Huy (Ngô Cẩn Ngôn) là nữ quan đầu tiên của triều Đại Ninh thi đỗ tam nguyên. Trên triều, nàng khôn khéo, tàn nhẫn, lọc lõi đủ đường, bị gán tiếng “gian thần” nhưng thực chất lại chỉ có một lý tưởng duy nhất: dốc hết tâm huyết để phò tá vị minh quân trẻ tuổi mà mình từng mang ơn. Thế nhưng, trên con đường đầy cạm bẫy của quyền lực, Mạnh Đình Huy không ngờ rằng tấm lòng nàng dốc lòng chôn giấu lại được hồi đáp bằng tình yêu sâu sắc. Anh Quả (Trần Triết Viễn), vị quân vương ẩn nhẫn, trị quốc bằng trí tuệ và sự điềm tĩnh, từng bước để lộ trái tim chỉ dành cho nàng. Chàng không giỏi lời hoa mỹ, nhưng mỗi hành động, mỗi ánh mắt đều là minh chứng cho một tình yêu lặng lẽ mà mãnh liệt."
     }
 ]
