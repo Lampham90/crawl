@@ -1,5 +1,53 @@
 [
     {
+        "name": "Mùa Hè Ta Gặp Nhau",
+        "year": 2025,
+        "slug": "mua-he-ta-gap-nhau",
+        "thumb": "https://phimimg.com/uploads/movies/20261201/mua-he-ta-gap-nhau-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261201/mua-he-ta-gap-nhau-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (16/16)",
+        "total_episodes": "16",
+        "country": "Thái Lan",
+        "description": "Cô gái tuổi teen nổi loạn Jan đụng độ với nhà văn lớn tuổi Nok tại một trung tâm chăm sóc người cao tuổi. Tại đây, ông đang hồi phục, còn cô khổ sở vì phải lao động công ích."
+    },
+    {
+        "name": "Khóa Học Hạnh Phúc",
+        "year": 2025,
+        "slug": "khoa-hoc-hanh-phuc",
+        "thumb": "https://phimimg.com/uploads/movies/20261201/khoa-hoc-hanh-phuc-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261201/khoa-hoc-hanh-phuc-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (16/16)",
+        "total_episodes": "16",
+        "country": "Thái Lan",
+        "description": "Fai hào hứng bắt đầu dạy về hạnh phúc, nhưng các sinh viên không tin Kla ủ dột có thể thay đổi. Cô bèn hợp tác với It, thầy dạy nhạc từng là thành viên nhóm nhạc nam."
+    },
+    {
+        "name": "Hương Tình Miền Quê",
+        "year": 2026,
+        "slug": "huong-tinh-mien-que",
+        "thumb": "https://phimimg.com/uploads/movies/20261106/huong-tinh-mien-que-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261023/huong-tinh-mien-que-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 22",
+        "total_episodes": "26",
+        "country": "Thái Lan",
+        "description": "Gánh khoản nợ sau khi cha mất, Auemdao đành bán đôi trâu yêu quý của gia đình, rồi cùng một chàng trai nuôi trâu cuốn hút tìm cách mua lại chúng."
+    },
+    {
+        "name": "Chiếc Nhẫn Tri Kỷ",
+        "year": 2026,
+        "slug": "chiec-nhan-tri-ky",
+        "thumb": null,
+        "poster": "https://phimimg.com/uploads/movies/20261006/chiec-nhan-tri-ky-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 17",
+        "total_episodes": "24",
+        "country": "Thái Lan",
+        "description": "Một người nổi tiếng có tầm ảnh hưởng chuẩn bị kết hôn với anh bạn trai chân chất. Nhưng cặp đôi một lần nữa phải chứng minh tình yêu của mình khi cặp nhẫn đưa họ quay về quá khứ."
+    },
+    {
         "name": "My Boss, I Love You",
         "year": 2026,
         "slug": "my-boss-i-love-you",
@@ -132,18 +180,6 @@
         "description": "Thất vọng với hệ thống, một cựu quân nhân tinh nhuệ trở thành sát thủ. Nhưng một nhiệm vụ mới bất ngờ đẩy người y tá chăm sóc bà của anh vào nguy hiểm."
     },
     {
-        "name": "Hương Tình Miền Quê",
-        "year": 2026,
-        "slug": "huong-tinh-mien-que",
-        "thumb": "https://phimimg.com/uploads/movies/20261106/huong-tinh-mien-que-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261023/huong-tinh-mien-que-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 21",
-        "total_episodes": "26",
-        "country": "Thái Lan",
-        "description": "Gánh khoản nợ sau khi cha mất, Auemdao đành bán đôi trâu yêu quý của gia đình, rồi cùng một chàng trai nuôi trâu cuốn hút tìm cách mua lại chúng."
-    },
-    {
         "name": "Bảo Vệ Đất Mẹ",
         "year": 2026,
         "slug": "bao-ve-dat-me",
@@ -178,18 +214,6 @@
         "total_episodes": "16",
         "country": "Thái Lan",
         "description": "Thân như anh em ruột dù chẳng phải máu mủ, Rawee và Phakorn bị tình yêu cùng sự dối trá chia cắt. Khi Phakorn ngã bệnh, Rawee hy sinh tất cả – và phải trả một cái giá quá đắt."
-    },
-    {
-        "name": "Chiếc Nhẫn Tri Kỷ",
-        "year": 2026,
-        "slug": "chiec-nhan-tri-ky",
-        "thumb": null,
-        "poster": "https://phimimg.com/uploads/movies/20261006/chiec-nhan-tri-ky-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 16",
-        "total_episodes": "24",
-        "country": "Thái Lan",
-        "description": "Một người nổi tiếng có tầm ảnh hưởng chuẩn bị kết hôn với anh bạn trai chân chất. Nhưng cặp đôi một lần nữa phải chứng minh tình yêu của mình khi cặp nhẫn đưa họ quay về quá khứ."
     },
     {
         "name": "Dưới Ánh Trăng Của Nàng",
@@ -334,29 +358,5 @@
         "total_episodes": "10",
         "country": "Thái Lan",
         "description": "Một nữ cảnh sát Bangkok bản tính đa nghi đang ráo riết truy lùng một tên trùm buôn người có năng lực kháng đạn. Cô lặn lội đến vùng Phop Phra, tỉnh Tak để tìm một vị cao nhân nhờ rèn những viên đạn yểm phép. Thế nhưng khi đến nơi, cô phát hiện ra người mình cất công tìm kiếm lại chính là mối duyên tiền định - người đã dành trọn cả cuộc đời chỉ để chờ đợi ngày được đoàn tụ cùng tình yêu đích thực."
-    },
-    {
-        "name": "Lời Tình Dối Lừa (Phần 1)",
-        "year": 2026,
-        "slug": "loi-tinh-doi-lua-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20260924/loi-tinh-doi-lua-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260924/loi-tinh-doi-lua-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 9",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Sau tai nạn khiến Chris mất trí nhớ, cô sống hạnh phúc bên Nadia và tin rằng mình đã có một cuộc đời bình yên. Nhưng sự xuất hiện của Sun dần hé lộ những bí mật đáng sợ, khiến Chris bắt đầu nghi ngờ liệu cuộc sống hiện tại có thực sự là sự thật."
-    },
-    {
-        "name": "Di Sản Đen Tối",
-        "year": 2026,
-        "slug": "di-san-den-toi",
-        "thumb": null,
-        "poster": "https://phimimg.com/uploads/movies/20261009/di-san-den-toi-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Thái Lan",
-        "description": "Một gia đình tụ họp suốt một tháng để giành gia tài của người ông. Nhưng khi hàng loạt vụ án mạng xảy ra, họ phải tìm ra kẻ sát nhân đang ẩn mình trong số họ."
     }
 ]
