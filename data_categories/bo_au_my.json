@@ -1,5 +1,17 @@
 [
     {
+        "name": "Trinity",
+        "year": 2026,
+        "slug": "trinity",
+        "thumb": "https://phimimg.com/uploads/movies/20261204/trinity-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261204/trinity-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 1",
+        "total_episodes": "7",
+        "country": "Mỹ",
+        "description": "Mối quan hệ mới với Bộ trưởng Quốc phòng khiến một nữ sĩ quan hải quân quả cảm phát hiện ra hàng loạt bí mật cho thấy ông ta có thể liên quan đến một mối đe dọa toàn cầu."
+    },
+    {
         "name": "12 Trò Chơi Giáng Sinh Của Salish",
         "year": 2026,
         "slug": "12-tro-choi-giang-sinh-cua-salish",
@@ -346,17 +358,5 @@
         "total_episodes": "10",
         "country": "Âu Mỹ",
         "description": "Rời bỏ New York phía sau, Tommy Egan đặt chân đến Chicago với tham vọng thống lĩnh thành phố này. Lợi dụng vị thế của một kẻ ngoài cuộc, anh bất chấp mọi luật lệ địa phương để tự tay thiết lập lại cuộc chơi trên hành trình vươn lên thành ông trùm ma túy lớn nhất nơi đây."
-    },
-    {
-        "name": "Quyền Lực Quyển III: Nuôi Dạy Kanan (Phần 5)",
-        "year": 2026,
-        "slug": "quyen-luc-quyen-iii-nuoi-day-kanan-phan-5",
-        "thumb": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iii-nuoi-day-kanan-phan-5-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iii-nuoi-day-kanan-phan-5-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Âu Mỹ",
-        "description": "Lấy bối cảnh tại Nam Jamaica, Queens vào năm 1991, phần tiền truyện của “Power” xoay quanh hành trình trưởng thành đầy sóng gió của Kanan Stark giữa thế giới ngầm tàn khốc."
     }
 ]
