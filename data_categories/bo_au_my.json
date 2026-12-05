@@ -1,15 +1,51 @@
 [
     {
-        "name": "Trinity",
+        "name": "Bóng Ma Báo Thù",
         "year": 2026,
-        "slug": "trinity",
-        "thumb": "https://phimimg.com/uploads/movies/20261204/trinity-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261204/trinity-poster.webp",
+        "slug": "bong-ma-bao-thu",
+        "thumb": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp",
         "sub_type": "Vietsub",
-        "current_episode": "Tập 1",
-        "total_episodes": "7",
-        "country": "Mỹ",
-        "description": "Mối quan hệ mới với Bộ trưởng Quốc phòng khiến một nữ sĩ quan hải quân quả cảm phát hiện ra hàng loạt bí mật cho thấy ông ta có thể liên quan đến một mối đe dọa toàn cầu."
+        "current_episode": "Hoàn Tất (9/9)",
+        "total_episodes": "9",
+        "country": "Âu Mỹ",
+        "description": "Bộ phim xoay quanh Etta Tiger Jonze, một cô gái trẻ tuổi thông minh, đầy năng động lớn lên trong một gia đình có bề ngoài bình thường, đột ngột chứng kiến toàn bộ người thân bị sát hại dã man trong một phi vụ buôn lậu thất bại. Thay vì chạy trốn, cô lao thẳng vào thế giới ngầm với một mục tiêu duy nhất: trả thù tất cả những kẻ đã giết gia đình mình. Từ một cô gái bình thường, Etta biến mình thành tay săn mồi lạnh lùng, đầy quyết tâm trong hành trình báo thù đẫm máu. Với nhịp phim nhanh, căng thẳng, hành động dữ dội cùng lối kể chuyện đen tối và đầy twist, M.I.A. đã khắc họa hành trình từ nạn nhân thành tay săn mồi của một cô gái trẻ đầy thành công và hứa hẹn là bộ phim không thể bỏ qua với các tín đồ điện ảnh."
+    },
+    {
+        "name": "Học Viện",
+        "year": 2025,
+        "slug": "hoc-vien",
+        "thumb": "https://phimimg.com/upload/vod/20250718-1/e052fd8c641832a04b026785d39a2743.jpg",
+        "poster": "https://phimimg.com/upload/vod/20250718-1/a82c915db45c04e1f45cc4b35c5b8779.jpg",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (12/12)",
+        "total_episodes": "12",
+        "country": "Âu Mỹ",
+        "description": "Luke Ellis là một thần đồng nhí mười hai tuổi với dự định theo học tại hai trường đại học cùng một lúc. Nhưng vào một đêm ngay sau khi hoàn thành kì thi SAT, có những kẻ đột nhập vào nhà, sát hại bố mẹ cậu và bắt cậu đi. Cậu tỉnh dậy trong một căn phòng giống hệt phòng ngủ của mình, nhưng nơi này là vùng nơi hẻo lánh nằm giữa vùng rừng già Bắc Maine. Ở đây có những đứa trẻ đặc biệt giống như cậu, sinh sống ở Khu nửa trước. Giám đốc của Học viện, bà Sigsby, và các nhân viên của bà ta hằng ngày tàn nhẫn khai thác sức mạnh từ những đứa trẻ này, những món quà đặc biệt của chúng. Nếu bạn vâng lời, bạn sẽ nhận được mã để mua bất kì thứ gì từ các máy bán hàng tự động. Nếu bạn không làm vậy, hình phạt rất tàn bạo. Mỗi khi một đứa trẻ bị đưa tới Khu nửa sau và không bao giờ trở lại, Luke ngày càng trở nên tuyệt vọng với việc trốn thoát ra ngoài và tìm sự giúp đỡ. Chưa từng có ai trốn thoát khỏi Học Viện. Sự thật đằng sau nơi được gọi là Học Viện này là gì? Và cái kết nào cho những đứa trẻ bị bắt tới Học Viện?"
+    },
+    {
+        "name": "Golf Thủ Kỳ Tài",
+        "year": 2025,
+        "slug": "golf-thu-ky-tai",
+        "thumb": "https://phimimg.com/upload/vod/20250704-1/59b137cf9a3fa8cbdb196c2d60afcf58.jpg",
+        "poster": "https://phimimg.com/upload/vod/20250704-1/9bc39a6734e9d816d5d7f877b8fb90e7.jpg",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (11/11)",
+        "total_episodes": "11",
+        "country": "Âu Mỹ",
+        "description": "Pryce Cahill đang trên đà trở thành huyền thoại làng golf thì một khủng hoảng ngay trên sân đấu đã khiến sự nghiệp anh trật bánh. Giờ đây, trong nỗ lực bấu víu để tiếp tục tồn tại, anh dốc toàn lực để huấn luyện Santi - một thần đồng tuổi teen với tiềm năng to lớn - và có lẽ cũng để cứu lấy chính mình."
+    },
+    {
+        "name": "Dexter: Hồi Sinh",
+        "year": 2025,
+        "slug": "dexter-hoi-sinh",
+        "thumb": "https://phimimg.com/upload/vod/20250719-1/b8a74a7c6276afe9bcea2225e95d233d.jpg",
+        "poster": "https://phimimg.com/upload/vod/20250719-1/a20268535fe70784e36d7a98983a1ad2.jpg",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (14/14)",
+        "total_episodes": "14",
+        "country": "Âu Mỹ",
+        "description": "Sau một thời gian dài hôn mê, Dexter Morgan tỉnh lại trong cô độc – con trai anh, Harrison, đã biến mất không để lại dấu vết. Mang trong mình mặc cảm tội lỗi vì những gì từng gây ra cho con, Dexter lần theo dấu vết đến New York, quyết tâm tìm lại Harrison và sửa chữa những sai lầm quá khứ. Nhưng đường về không bao giờ dễ dàng. Khi Angel Batista từ Sở cảnh sát Miami xuất hiện với những nghi vấn cũ, bóng ma của quá khứ bắt đầu lộ diện. Trong thành phố không ngủ, hai cha con sớm nhận ra mình đã dấn thân quá sâu – và chỉ có một cách thoát ra: cùng nhau đối mặt."
     },
     {
         "name": "12 Trò Chơi Giáng Sinh Của Salish",
@@ -322,41 +358,5 @@
         "total_episodes": "7",
         "country": "Âu Mỹ",
         "description": "Doozie tham quan nhà cún và nhiều khu vui chơi, rồi gặp các bạn cún và thiết kế áo phông thật ngầu cho buổi trình diễn thời trang của bạn Cún Kim Sa sành điệu."
-    },
-    {
-        "name": "Luật Của Alicia",
-        "year": 2026,
-        "slug": "luat-cua-alicia",
-        "thumb": "https://phimimg.com/uploads/movies/20261113/luat-cua-alicia-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261113/luat-cua-alicia-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 10",
-        "total_episodes": "20",
-        "country": "Mexico",
-        "description": "Khi cuộc sống vun vén bấy lâu nay đổ vỡ, Alicia trở lại hành nghề luật sư và nhận ra việc gây dựng lại sự nghiệp cũng đồng nghĩa với việc thay đổi chính bản thân mình."
-    },
-    {
-        "name": "Vision: Hành Trình Tìm Lại Ký Ức",
-        "year": 2026,
-        "slug": "vision-hanh-trinh-tim-lai-ky-uc",
-        "thumb": "https://phimimg.com/uploads/movies/20261017/vision-quest-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261017/vision-quest-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Âu Mỹ",
-        "description": "Bị treo thưởng truy nã, Vision buộc phải đối diện với bản ngã của mình và chống lại sự thao túng từ Ultron để có thể sống sót."
-    },
-    {
-        "name": "Quyền Lực Quyển IV: Vũ Lực (Phần 3)",
-        "year": 2025,
-        "slug": "quyen-luc-quyen-iv-vu-luc-phan-3",
-        "thumb": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iv-vu-luc-phan-3-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261111/quyen-luc-quyen-iv-vu-luc-phan-3-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Âu Mỹ",
-        "description": "Rời bỏ New York phía sau, Tommy Egan đặt chân đến Chicago với tham vọng thống lĩnh thành phố này. Lợi dụng vị thế của một kẻ ngoài cuộc, anh bất chấp mọi luật lệ địa phương để tự tay thiết lập lại cuộc chơi trên hành trình vươn lên thành ông trùm ma túy lớn nhất nơi đây."
     }
 ]
