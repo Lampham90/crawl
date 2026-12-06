@@ -1,5 +1,29 @@
 [
     {
+        "name": "Cá Voi Nuốt Chửng",
+        "year": 2026,
+        "slug": "whalefall",
+        "thumb": "https://phimimg.com/uploads/movies/20261206/whalefall-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261206/whalefall-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Một thợ lặn biển đang tìm kiếm hài cốt của người cha quá cố thì bị một con cá nhà táng dài 80 foot, nặng 60 tấn nuốt chửng, và chỉ còn 1 giờ để thoát ra trước khi cạn oxy. Sau khi gần như buông xuôi mạng sống, chàng trai trẻ bất ngờ tìm lại được lý do để tiếp tục sống ở nơi nguy hiểm và không tưởng nhất."
+    },
+    {
+        "name": "Lính bóng ma",
+        "year": 2026,
+        "slug": "ghost-soldier",
+        "thumb": "https://phimimg.com/uploads/movies/20261205/ghost-soldier-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261205/ghost-soldier-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Henry \"Fitz\" Fitzgerald (cựu lính đặc nhiệm và kỹ sư phát triển vũ khí) sống ẩn dật nhưng phải dùng công nghệ thử nghiệm cùng kỹ năng chiến đấu để chống lại một tập đoàn nước ngoài đang chiếm đất của hàng xóm tại quê nhà."
+    },
+    {
         "name": "Chồng Mây Tre",
         "year": 2026,
         "slug": "wicker",
@@ -334,29 +358,5 @@
         "total_episodes": "1",
         "country": "Âu Mỹ",
         "description": "Thương hiệu kinh dị đình đám Hollywood Final Destination sẽ trở lại với phần phim mới, hứa hẹn khuấy đảo phòng vé mùa hè 2025. Final Destination: Bloodlines là phần thứ 6 trong series, và cho đến hiện tại, các thông tin về nội dung phần phim này vẫn đang được giữ kín. Bộ đôi Zach Lipovsky và Adam Stein được chọn từ hơn 200 ứng viên để ngồi ghế đạo diễn, trong khi Guy Busick - biên kịch của Ready or Not sẽ chấp bút cho bộ phim. Tony Todd - gương mặt quen thuộc của series cũng sẽ trở lại trong phần 6 với vai diễn William Bludworth."
-    },
-    {
-        "name": "Vòng Lặp Mẫu Tử",
-        "year": 2026,
-        "slug": "vong-lap-mau-tu",
-        "thumb": "https://phimimg.com/uploads/movies/20261105/vong-lap-mau-tu-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261105/vong-lap-mau-tu-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Latif, một sát thủ sùng đạo, luôn chật vật cân bằng giữa công việc sinh tử, đức tin và trách nhiệm làm cha. Khi người vợ qua đời, anh buộc phải dấn thân vào một hành trình tuyệt vọng khắp thành phố Houston để bảo vệ các con, đối mặt với những thế lực bạo lực đang bủa vây quanh mình — và cả những niềm tin đang chực chờ sụp đổ ngay từ bên trong."
-    },
-    {
-        "name": "Giáng Sinh Hoàn Hảo Của Một Chú Chó",
-        "year": 2026,
-        "slug": "giang-sinh-hoan-hao-cua-mot-chu-cho",
-        "thumb": "https://phimimg.com/uploads/movies/20261105/giang-sinh-hoan-hao-cua-mot-chu-cho-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261105/giang-sinh-hoan-hao-cua-mot-chu-cho-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Khi một ca cấp cứu khiến gia đình Goss rạn nứt, chú chó Winstead quyết tâm làm mọi cách để giúp những người thân yêu của mình xích lại gần nhau trước đêm Giáng sinh."
     }
 ]
