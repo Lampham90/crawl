@@ -1,5 +1,17 @@
 [
     {
+        "name": "Kiêu hãnh và định kiến",
+        "year": 2026,
+        "slug": "pride-and-prejudice",
+        "thumb": "https://phimimg.com/uploads/movies/20261205/pride-and-prejudice-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261205/pride-and-prejudice-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Anh",
+        "description": "Những ấn tượng ban đầu vội vàng dần hóa sâu đậm giữa Elizabeth Bennet và ngài Darcy trong bản chuyển thể vừa trung thành vừa tươi mới từ cuốn tiểu thuyết kinh điển."
+    },
+    {
         "name": "Bóng Ma Báo Thù",
         "year": 2026,
         "slug": "bong-ma-bao-thu",
@@ -346,17 +358,5 @@
         "total_episodes": "8",
         "country": "Âu Mỹ",
         "description": "Vào đêm Halloween, một đội nhảy toàn nữ bị cuốn vào nỗi dằn vặt vì phạm điều cấm kỵ của Công giáo, ham muốn bị coi là tội lỗi và ảo ảnh ma quái khi màn kết nạp biến thành ác mộng."
-    },
-    {
-        "name": "Nhà Cún Của Doozie",
-        "year": 2026,
-        "slug": "nha-cun-cua-doozie",
-        "thumb": "https://phimimg.com/uploads/movies/20261113/nha-cun-cua-doozie-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261113/nha-cun-cua-doozie-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (7/7)",
-        "total_episodes": "7",
-        "country": "Âu Mỹ",
-        "description": "Doozie tham quan nhà cún và nhiều khu vui chơi, rồi gặp các bạn cún và thiết kế áo phông thật ngầu cho buổi trình diễn thời trang của bạn Cún Kim Sa sành điệu."
     }
 ]
