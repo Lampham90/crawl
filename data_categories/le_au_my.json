@@ -1,5 +1,29 @@
 [
     {
+        "name": "The Slightest Touch",
+        "year": 2026,
+        "slug": "the-slightest-touch",
+        "thumb": "https://phimimg.com/uploads/movies/20261205/the-slightest-touch-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261205/the-slightest-touch-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": "Emma Fogarty lives with Epidermolysis Bullosa, a rare and extremely painful genetic condition that leaves her skin so fragile it blisters and tears at the slightest touch. As she turns 40, the age doctors predicted she would never reach, she takes up an offer from her long-time friend, Colin Farrell, to complete the Dublin Marathon together, with Farrell pushing her wheelchair for the final few miles."
+    },
+    {
+        "name": "The Beast",
+        "year": 2026,
+        "slug": "the-beast",
+        "thumb": "https://phimimg.com/uploads/movies/20261206/the-beast-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261206/the-beast-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast."
+    },
+    {
         "name": "Cá Voi Nuốt Chửng",
         "year": 2026,
         "slug": "whalefall",
@@ -334,29 +358,5 @@
         "total_episodes": "1",
         "country": "Âu Mỹ",
         "description": "Lấy bối cảnh hàng trăm năm trước khi thực thể ma quái Pennywise xuất hiện tại thị trấn Derry, ba người trẻ tuổi mạo hiểm bước vào khu rừng Western Wood và đối đầu với một linh hồn cổ xưa đầy kinh hoàng."
-    },
-    {
-        "name": "Bản Hợp Xướng",
-        "year": 2025,
-        "slug": "ban-hop-xuong",
-        "thumb": "https://phimimg.com/upload/vod/20260105-1/c102a5b185ced8c4332d6ea604782de0.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260105-1/61f1728beca8cd4573496fef568c0da5.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Anh",
-        "description": "Trong bối cảnh chiến tranh, một cộng đồng mất mát tìm thấy sự chữa lành và hy vọng thông qua âm nhạc hợp xướng."
-    },
-    {
-        "name": "Lưỡi Hái Tử Thần: Huyết thống",
-        "year": 2025,
-        "slug": "luoi-hai-tu-than-huyet-thong",
-        "thumb": "https://phimimg.com/upload/vod/20250519-1/872f6d309a41198178ccfa786a09b23f.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250519-1/a2d2f2834b4b34f20b0c3bb7e26a9e73.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Thương hiệu kinh dị đình đám Hollywood Final Destination sẽ trở lại với phần phim mới, hứa hẹn khuấy đảo phòng vé mùa hè 2025. Final Destination: Bloodlines là phần thứ 6 trong series, và cho đến hiện tại, các thông tin về nội dung phần phim này vẫn đang được giữ kín. Bộ đôi Zach Lipovsky và Adam Stein được chọn từ hơn 200 ứng viên để ngồi ghế đạo diễn, trong khi Guy Busick - biên kịch của Ready or Not sẽ chấp bút cho bộ phim. Tony Todd - gương mặt quen thuộc của series cũng sẽ trở lại trong phần 6 với vai diễn William Bludworth."
     }
 ]

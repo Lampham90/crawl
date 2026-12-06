@@ -1,5 +1,17 @@
 [
     {
+        "name": "Kẻ Tạo Mưa",
+        "year": 2025,
+        "slug": "ke-tao-mua",
+        "thumb": "https://phimimg.com/upload/vod/20250817-1/a733015464129847b78b3e33bee338d5.jpg",
+        "poster": "https://phimimg.com/upload/vod/20250817-1/f7ee0ea91cc73cbdeb8de822128fe048.jpg",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 18",
+        "total_episodes": "18",
+        "country": "Âu Mỹ",
+        "description": "Vừa tốt nghiệp trường luật, Rudy Baylor phải đối mặt với hai đối thủ nặng ký: “con sư tử tòa án” lão luyện Leo Drummond và cả bạn gái cũ thời đại học, Sarah. Cùng với ông thầy “máu mặt” Bruiser và anh chàng phụ tá luật vụ luộm thuộm Deck, Rudy bất ngờ lật mở hai âm mưu đen tối có mối liên hệ với nhau — tất cả xoay quanh cái chết bí ẩn của con trai khách hàng họ đang đại diện."
+    },
+    {
         "name": "Kéo Búa Mìn / Rock Paper Landmine / Glico",
         "year": 2026,
         "slug": "rock-paper-landmines",
@@ -346,17 +358,5 @@
         "total_episodes": "10",
         "country": "Âu Mỹ",
         "description": "Sau khi ra tù, thủ lĩnh mafia Dwight \"The General\" Manfredi bị đày đến Tulsa, Oklahoma, nơi hắn xây dựng một đế chế tội phạm mới với một nhóm gồm những nhân vật không có khả năng."
-    },
-    {
-        "name": "Lãnh Địa Tử Chiến (Phần 2)",
-        "year": 2026,
-        "slug": "lanh-dia-tu-chien-phan-2",
-        "thumb": "https://phimimg.com/uploads/movies/20260921/lanh-dia-tu-chien-phan-2-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260921/lanh-dia-tu-chien-phan-2-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 9",
-        "total_episodes": "10",
-        "country": "Âu Mỹ",
-        "description": "Sau những biến động và cuộc chiến đẫm máu ở mùa đầu tiên, gia đình tội phạm quyền lực nhà Harrigan bước sang mùa 2 trong tình trạng rạn nứt nghiêm trọng. Sức ép đè nặng khi các thành viên bắt đầu đối đầu lẫn nhau, đứng trước nguy cơ xảy ra một cuộc nội chiến thực sự."
     }
 ]
