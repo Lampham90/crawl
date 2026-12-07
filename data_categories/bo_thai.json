@@ -1,17 +1,5 @@
 [
     {
-        "name": "Empress of Flames",
-        "year": 2026,
-        "slug": "empress-of-flames",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/empress-of-flames-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/empress-of-flames-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Thái Lan",
-        "description": "Sinh ra trong dòng dõi hoàng tộc, một nàng công chúa sa cơ lướt qua những âm mưu và sự phản bội, đánh đổi phẩm giá để lấy sự trả thù nhằm giành lại ngai vàng."
-    },
-    {
         "name": "Trấn Yểm",
         "year": 2026,
         "slug": "khom-khlang",
@@ -22,30 +10,6 @@
         "total_episodes": "10",
         "country": "Thái Lan",
         "description": "Câu chuyện về một sĩ quan cảnh sát đang theo đuổi một vụ án bí ẩn buộc phải tìm đến thế giới tâm linh, nơi sự thật không còn được đo lường bằng lý trí hay bằng chứng thông thường."
-    },
-    {
-        "name": "Mùa Hè Ta Gặp Nhau",
-        "year": 2025,
-        "slug": "mua-he-ta-gap-nhau",
-        "thumb": "https://phimimg.com/uploads/movies/20261201/mua-he-ta-gap-nhau-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261201/mua-he-ta-gap-nhau-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (16/16)",
-        "total_episodes": "16",
-        "country": "Thái Lan",
-        "description": "Cô gái tuổi teen nổi loạn Jan đụng độ với nhà văn lớn tuổi Nok tại một trung tâm chăm sóc người cao tuổi. Tại đây, ông đang hồi phục, còn cô khổ sở vì phải lao động công ích."
-    },
-    {
-        "name": "Khóa Học Hạnh Phúc",
-        "year": 2025,
-        "slug": "khoa-hoc-hanh-phuc",
-        "thumb": "https://phimimg.com/uploads/movies/20261201/khoa-hoc-hanh-phuc-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261201/khoa-hoc-hanh-phuc-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (16/16)",
-        "total_episodes": "16",
-        "country": "Thái Lan",
-        "description": "Fai hào hứng bắt đầu dạy về hạnh phúc, nhưng các sinh viên không tin Kla ủ dột có thể thay đổi. Cô bèn hợp tác với It, thầy dạy nhạc từng là thành viên nhóm nhạc nam."
     },
     {
         "name": "Hương Tình Miền Quê",
@@ -84,18 +48,6 @@
         "description": "Chama là một nữ doanh nhân hoàn hảo chưa từng biết đến tình yêu. Thế nhưng, ngay từ lần đầu gặp Nilmakuda, cô thư ký mới của mình, trái tim Chama đã bất ngờ rung động. Chưa từng nghĩ có ngày mình sẽ phải lòng ai đó, Chama hoàn toàn không biết phải theo đuổi người mình thích ra sao. Bắt chước những bộ phim tình cảm lãng mạn từng xem, cô quyết định bày tỏ tình cảm bằng những món quà mà mình đã cất công lựa chọn. Nào ngờ, sự quan tâm ấy lại bị hiểu lầm là hành vi đeo bám! Mỗi khi Nilmakuda đến gần, Chama lại đỏ mặt, luống cuống, chẳng thể che giấu cảm xúc của mình. Hình tượng nữ doanh nhân hoàn hảo ngày nào cũng dần tan biến, nhường chỗ cho một cô nàng si tình chính hiệu. Trong khi đó, Kaekai, cô bạn thân của Chama, lại đem lòng yêu Min, một nữ sinh viên thuộc thế hệ Gen Z. Khi tình yêu giữa hai người dần nảy nở, cả hai cũng phải học cách thấu hiểu nhau và vượt qua những khác biệt do khoảng cách thế hệ. Còn Kimmy và Irene có cơ hội làm việc cùng nhau để quảng bá sản phẩm mới của Chama. Qua thời gian tiếp xúc, cả hai ngày càng trở nên gần gũi và thấu hiểu nhau hơn. Sự cạnh tranh ban đầu cũng dần nhường chỗ cho tình yêu."
     },
     {
-        "name": "Chạm Vào Anh / Dạy Tôi Cách Yêu",
-        "year": 2026,
-        "slug": "cham-vao-anh-day-toi-cach-yeu",
-        "thumb": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 7",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Bị người yêu đá vì quá \"nhạt nhẽo\", Gear quyết định thuê một tay ăn chơi chính hiệu về dạy cho mình biết thế nào là sự đam mê. Thế nhưng, những bài học thân mật ấy đã nhanh chóng vượt qua ranh giới giả vờ để biến thành một tình yêu thực sự."
-    },
-    {
         "name": "Người Tình Của Tử Thần",
         "year": 2026,
         "slug": "nguoi-tinh-cua-tu-than",
@@ -120,18 +72,6 @@
         "description": "Khi Linin chuẩn bị kết hôn với người yêu lâu năm Dome, một thảm kịch tại bữa tiệc độc thân đã đập tan mọi giấc mơ về tương lai của cô."
     },
     {
-        "name": "Vỗ Về Trái Tim",
-        "year": 2026,
-        "slug": "vo-ve-trai-tim",
-        "thumb": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 4",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Hội nữ sinh ưu tú và nổi tiếng mang tên Toxxxxin thống trị cả trường, nhưng mối gắn kết bất ngờ với một học sinh nhận học bổng có thể phơi bày những bí mật họ che giấu kỹ lưỡng."
-    },
-    {
         "name": "Yêu Nhầm Cảnh Sát / Thanh Tra Theer Yêu Dấu / Vợ Sắp Cưới Của Thanh Tra",
         "year": 2026,
         "slug": "yeu-nham-canh-sat-thanh-tra-theer-yeu-dau-vo-sap-cuoi-cua-thanh-tra",
@@ -142,18 +82,6 @@
         "total_episodes": "12",
         "country": "Thái Lan",
         "description": "Thanh tra Theer buộc phải kết hôn với Mangkorn, cấp dưới thường xuyên tranh cãi với mình, để hóa giải vận đen theo lời thầy bói. Cả hai thỏa thuận sẽ ly hôn sau sáu tháng, nhưng trong thời gian sống chung, tình cảm dần nảy sinh và khiến cuộc hôn nhân không còn đơn thuần là một thỏa thuận."
-    },
-    {
-        "name": "Hội quạ đen",
-        "year": 2026,
-        "slug": "hoi-qua-den",
-        "thumb": "https://phimimg.com/uploads/movies/20260919/hoi-qua-den-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260919/hoi-qua-den-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 11",
-        "total_episodes": "16",
-        "country": "Thái Lan",
-        "description": "Bốn cặp đôi cùng tham gia Hội quạ đen bí ẩn, nơi những vụ việc siêu nhiên và nhiệm vụ nguy hiểm dẫn đến những mối quan hệ lãng mạn không ngờ tới."
     },
     {
         "name": "Phản Ứng Tình Yêu",
@@ -180,18 +108,6 @@
         "description": "Munin bàng hoàng phát hiện thi thể chị gái sinh đôi Mutta, người bị sát hại sau khi tố cáo Nopnapha, vợ Bộ trưởng Giáo dục, đứng sau âm mưu giết mình. Quyết tâm tìm ra sự thật và báo thù, Munin giả danh chị gái, trở lại Bộ và sử dụng tài năng IT để lần theo dấu vết hung thủ. Cuộc chiến quyền lực ngày càng khốc liệt khi Munin liên tiếp tung ra những scandal nhằm vạch trần đối thủ, còn Nopnapha không ngừng phản công bằng thế lực của mình. Đỉnh điểm là lễ cưới của Jenphop và Mutta giả, nơi sự xuất hiện bất ngờ của Munin làm đảo lộn tất cả, phơi bày bí mật kinh hoàng đằng sau cái chết của Mutta. Khi sự thật dần hé lộ, Munin phải đối mặt với lựa chọn nghiệt ngã giữa thù hận và danh tính thật sự, bởi bí mật về hai chị em sinh đôi còn tàn khốc hơn cô tưởng."
     },
     {
-        "name": "Dịch Vụ Chia Tay Thuê",
-        "year": 2026,
-        "slug": "dich-vu-chia-tay-thue",
-        "thumb": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 7",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Thitinan sẵn sàng nhận bất kỳ công việc nào — từ làm bạn gái hờ cho đến ra tay chia rẽ một mối quan hệ. Thế nhưng, riêng với cô Chat, anh lại có một dịch vụ vô cùng đặc biệt: trở thành \"huấn luyện viên chuyện phòng chiếu\"."
-    },
-    {
         "name": "Sát Nhân Thầm Lặng",
         "year": 2026,
         "slug": "sat-nhan-tham-lang",
@@ -216,18 +132,6 @@
         "description": "Mintada, chiến binh người Kase, học ở Thái Lan và phải lòng tiểu thư giàu có Punpussa, nhưng chiến tranh, sự ngăn cấm của gia đình và nghĩa vụ với quê hương chia cắt họ."
     },
     {
-        "name": "Tổ Ấm Tình Yêu / Kiến Tạo Trái Tim",
-        "year": 2026,
-        "slug": "to-am-tinh-yeu-kien-tao-trai-tim",
-        "thumb": "https://phimimg.com/uploads/movies/20261023/to-am-tinh-yeu-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261023/to-am-tinh-yeu-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 6",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Khi kiến trúc sư tài năng như \"Soul\" phải chạm trán với thầy phong thủy đối thủ chuyên gây rắc rối như \"Xin Xin\". Một người tin vào nguyên tắc, người kia lại tin vào phong thủy. Nghề nghiệp và niềm tin của họ hoàn toàn trái ngược, nhưng định mệnh lại đưa đẩy khiến cả hai phải làm việc cùng nhau. Liệu những bất đồng sẽ dần “gây dựng” nên một mối quan hệ, hay những xáo trộn trong trái tim sẽ dần “gây dựng tình yêu”?"
-    },
-    {
         "name": "Phía Sau Dối Trá",
         "year": 2026,
         "slug": "phia-sau-doi-tra",
@@ -238,6 +142,126 @@
         "total_episodes": "16",
         "country": "Thái Lan",
         "description": "Thân như anh em ruột dù chẳng phải máu mủ, Rawee và Phakorn bị tình yêu cùng sự dối trá chia cắt. Khi Phakorn ngã bệnh, Rawee hy sinh tất cả – và phải trả một cái giá quá đắt."
+    },
+    {
+        "name": "Giáo Trình Tình Yêu Bắt Buộc",
+        "year": 2026,
+        "slug": "giao-trinh-tinh-yeu-bat-buoc",
+        "thumb": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (15/15)",
+        "total_episodes": "15",
+        "country": "Thái Lan",
+        "description": "Sáu học sinh cùng nhau trải qua những tình cảm đơn phương thầm kín, những lời hứa hẹn năm xưa và những tổn thương tình cảm bất ngờ khi họ bị buộc phải tham gia vào một khóa học bắt buộc của nhà trường về chủ đề tình yêu."
+    },
+    {
+        "name": "Bạn Trai Bí Mật",
+        "year": 2026,
+        "slug": "ban-trai-bi-mat",
+        "thumb": "https://phimimg.com/uploads/movies/20261115/ban-trai-bi-mat-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261115/ban-trai-bi-mat-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 2",
+        "total_episodes": "12",
+        "country": "Thái Lan",
+        "description": "Bị kẹt giữa một người tình cũ không chịu buông tay và mối tình đầu đang che giấu những bí mật, Dan tìm thấy niềm hy vọng bất ngờ ở một đồng nghiệp mới ân cần."
+    },
+    {
+        "name": "Empress of Flames",
+        "year": 2026,
+        "slug": "empress-of-flames",
+        "thumb": "https://phimimg.com/uploads/movies/20261205/empress-of-flames-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261205/empress-of-flames-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Thái Lan",
+        "description": "Sinh ra trong dòng dõi hoàng tộc, một nàng công chúa sa cơ lướt qua những âm mưu và sự phản bội, đánh đổi phẩm giá để lấy sự trả thù nhằm giành lại ngai vàng."
+    },
+    {
+        "name": "Mùa Hè Ta Gặp Nhau",
+        "year": 2025,
+        "slug": "mua-he-ta-gap-nhau",
+        "thumb": "https://phimimg.com/uploads/movies/20261201/mua-he-ta-gap-nhau-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261201/mua-he-ta-gap-nhau-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (16/16)",
+        "total_episodes": "16",
+        "country": "Thái Lan",
+        "description": "Cô gái tuổi teen nổi loạn Jan đụng độ với nhà văn lớn tuổi Nok tại một trung tâm chăm sóc người cao tuổi. Tại đây, ông đang hồi phục, còn cô khổ sở vì phải lao động công ích."
+    },
+    {
+        "name": "Khóa Học Hạnh Phúc",
+        "year": 2025,
+        "slug": "khoa-hoc-hanh-phuc",
+        "thumb": "https://phimimg.com/uploads/movies/20261201/khoa-hoc-hanh-phuc-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261201/khoa-hoc-hanh-phuc-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (16/16)",
+        "total_episodes": "16",
+        "country": "Thái Lan",
+        "description": "Fai hào hứng bắt đầu dạy về hạnh phúc, nhưng các sinh viên không tin Kla ủ dột có thể thay đổi. Cô bèn hợp tác với It, thầy dạy nhạc từng là thành viên nhóm nhạc nam."
+    },
+    {
+        "name": "Chạm Vào Anh / Dạy Tôi Cách Yêu",
+        "year": 2026,
+        "slug": "cham-vao-anh-day-toi-cach-yeu",
+        "thumb": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 7",
+        "total_episodes": "10",
+        "country": "Thái Lan",
+        "description": "Bị người yêu đá vì quá \"nhạt nhẽo\", Gear quyết định thuê một tay ăn chơi chính hiệu về dạy cho mình biết thế nào là sự đam mê. Thế nhưng, những bài học thân mật ấy đã nhanh chóng vượt qua ranh giới giả vờ để biến thành một tình yêu thực sự."
+    },
+    {
+        "name": "Vỗ Về Trái Tim",
+        "year": 2026,
+        "slug": "vo-ve-trai-tim",
+        "thumb": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 4",
+        "total_episodes": "10",
+        "country": "Thái Lan",
+        "description": "Hội nữ sinh ưu tú và nổi tiếng mang tên Toxxxxin thống trị cả trường, nhưng mối gắn kết bất ngờ với một học sinh nhận học bổng có thể phơi bày những bí mật họ che giấu kỹ lưỡng."
+    },
+    {
+        "name": "Hội quạ đen",
+        "year": 2026,
+        "slug": "hoi-qua-den",
+        "thumb": "https://phimimg.com/uploads/movies/20260919/hoi-qua-den-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20260919/hoi-qua-den-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 11",
+        "total_episodes": "16",
+        "country": "Thái Lan",
+        "description": "Bốn cặp đôi cùng tham gia Hội quạ đen bí ẩn, nơi những vụ việc siêu nhiên và nhiệm vụ nguy hiểm dẫn đến những mối quan hệ lãng mạn không ngờ tới."
+    },
+    {
+        "name": "Dịch Vụ Chia Tay Thuê",
+        "year": 2026,
+        "slug": "dich-vu-chia-tay-thue",
+        "thumb": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 7",
+        "total_episodes": "10",
+        "country": "Thái Lan",
+        "description": "Thitinan sẵn sàng nhận bất kỳ công việc nào — từ làm bạn gái hờ cho đến ra tay chia rẽ một mối quan hệ. Thế nhưng, riêng với cô Chat, anh lại có một dịch vụ vô cùng đặc biệt: trở thành \"huấn luyện viên chuyện phòng chiếu\"."
+    },
+    {
+        "name": "Tổ Ấm Tình Yêu / Kiến Tạo Trái Tim",
+        "year": 2026,
+        "slug": "to-am-tinh-yeu-kien-tao-trai-tim",
+        "thumb": "https://phimimg.com/uploads/movies/20261023/to-am-tinh-yeu-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261023/to-am-tinh-yeu-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 6",
+        "total_episodes": "10",
+        "country": "Thái Lan",
+        "description": "Khi kiến trúc sư tài năng như \"Soul\" phải chạm trán với thầy phong thủy đối thủ chuyên gây rắc rối như \"Xin Xin\". Một người tin vào nguyên tắc, người kia lại tin vào phong thủy. Nghề nghiệp và niềm tin của họ hoàn toàn trái ngược, nhưng định mệnh lại đưa đẩy khiến cả hai phải làm việc cùng nhau. Liệu những bất đồng sẽ dần “gây dựng” nên một mối quan hệ, hay những xáo trộn trong trái tim sẽ dần “gây dựng tình yêu”?"
     },
     {
         "name": "Dưới Ánh Trăng Của Nàng",
@@ -264,18 +288,6 @@
         "description": "Những vết rạn nứt chực chờ vỡ vụn; ba con đường tình yêu bị định mệnh \"xé toạc\". Tình yêu bắt đầu tựa như một tia sáng... nhưng lại bị vấy bẩn bởi những vết thương từ quá khứ. Tình yêu thuần khiết sẵn sàng bảo vệ và chữa lành một trái tim tan vỡ. Tình yêu tựa như một sợi dây gắn kết, nhưng lại đầu hàng trước trái tim của tình yêu đích thực."
     },
     {
-        "name": "Giáo Trình Tình Yêu Bắt Buộc",
-        "year": 2026,
-        "slug": "giao-trinh-tinh-yeu-bat-buoc",
-        "thumb": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (15/15)",
-        "total_episodes": "15",
-        "country": "Thái Lan",
-        "description": "Sáu học sinh cùng nhau trải qua những tình cảm đơn phương thầm kín, những lời hứa hẹn năm xưa và những tổn thương tình cảm bất ngờ khi họ bị buộc phải tham gia vào một khóa học bắt buộc của nhà trường về chủ đề tình yêu."
-    },
-    {
         "name": "Ký Túc Xá \"Lắm Chiêu\" / Ký Túc Xá Bá Đạo",
         "year": 2026,
         "slug": "ky-tuc-xa-lam-chieu-ky-tuc-xa-ba-dao",
@@ -298,18 +310,6 @@
         "total_episodes": "10",
         "country": "Thái Lan",
         "description": "Metha, một người đàn ông bị ám ảnh bởi quá khứ chôn vùi, cố gắng bắt đầu lại cuộc sống bằng cách nhận công việc ca đêm tại một cửa hàng tiện lợi bí ẩn. Tuy nhiên, cửa hàng này hoạt động theo một bộ quy tắc kỳ lạ, bất khả xâm phạm—những quy tắc mà khi bị phá vỡ sẽ giải phóng cái chết siêu nhiên. Đêm này qua đêm khác, Metha buộc phải đối mặt với những thế lực kỳ dị bên trong cửa hàng… và những tội lỗi mà anh ta từng phạm phải, những tội lỗi không thể trốn thoát."
-    },
-    {
-        "name": "Bạn Trai Bí Mật",
-        "year": 2026,
-        "slug": "ban-trai-bi-mat",
-        "thumb": "https://phimimg.com/uploads/movies/20261115/ban-trai-bi-mat-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261115/ban-trai-bi-mat-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 2",
-        "total_episodes": "12",
-        "country": "Thái Lan",
-        "description": "Bị kẹt giữa một người tình cũ không chịu buông tay và mối tình đầu đang che giấu những bí mật, Dan tìm thấy niềm hy vọng bất ngờ ở một đồng nghiệp mới ân cần."
     },
     {
         "name": "Yêu Là Tàn Nhẫn",

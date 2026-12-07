@@ -1,5 +1,77 @@
 [
     {
+        "name": "Drive - The Pretenders",
+        "year": 2026,
+        "slug": "drive-the-pretenders",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/drive-the-pretenders-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/drive-the-pretenders-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Đức",
+        "description": "A young race car mechanic fakes an engagement with racing's most scandalous star - officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything - including what's already become so much more than just a deal."
+    },
+    {
+        "name": "You, Me & Tuscany",
+        "year": 2026,
+        "slug": "you-me-tuscany",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/you-me-tuscany-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/you-me-tuscany-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "When a woman crashes at an empty Italian villa, posing as the owner's fiancée, she discovers an unexpected romance that could transform her life."
+    },
+    {
+        "name": "PAW Patrol: Phim Khủng Long",
+        "year": 2026,
+        "slug": "paw-patrol-the-dino-movie",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/paw-patrol-the-dino-movie-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/paw-patrol-the-dino-movie-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Canada",
+        "description": "Khi con tàu của Paw Patrol bị cuốn vào một cơn bão bí ẩn, đội cún cứu hộ vô tình lưu lạc đến một hòn đảo nhiệt đới vô danh, nơi sinh sống của nhiều loài khủng long cổ xưa. Họ gặp Rex, một chuyên gia về khủng long, đã mắc kẹt trên hòn đảo này trong nhiều năm. Mọi chuyện trở nên tệ hơn khi Thị trưởng Humdinger, đối thủ không đội trời chung của PAW Patrol rắp tâm khai thác nguồn tài nguyên thiên nhiên tại đây, và vô tình gây ra trận phun trào của một ngọn núi lửa khổng lồ. Đứng trước nguy cơ hòn đảo bị xóa sổ, đội cún cứu hộ phải thực hiện những nhiệm vụ quy mô \"khủng\" hơn bao giờ hết để ngăn chặn Humdinger và cứu các loài khủng long khỏi nạn tuyệt chủng."
+    },
+    {
+        "name": "The Rivals of Amziah King",
+        "year": 2026,
+        "slug": "the-rivals-of-amziah-king",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/the-rivals-of-amziah-king-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/the-rivals-of-amziah-king-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built."
+    },
+    {
+        "name": "Đứa Con Của Màn Đêm",
+        "year": 2026,
+        "slug": "nightborn",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/nightborn-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/nightborn-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Phần Lan",
+        "description": "Mang theo giấc mơ về một gia đình trọn vẹn, Saga cùng người chồng Anh quốc Jon chuyển đến căn nhà hẻo lánh giữa rừng Phần Lan, nơi cô từng lớn lên. Nhưng ngay sau khi đứa con chào đời, Saga bắt đầu cảm nhận có điều gì đó sai lệch khủng khiếp, dù tất cả đều cố trấn an cô. Khi hôn nhân dần rạn nứt, chỉ mình Saga nghi ngờ sự thật đáng sợ về đứa trẻ mới sinh."
+    },
+    {
+        "name": "Toi+Moi - Seuls contre tous",
+        "year": 2026,
+        "slug": "you-me-against-the-world",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/you-me-against-the-world-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/you-me-against-the-world-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Pháp",
+        "description": "Alma Lancaster, 18, appears to lead a perfect life within a wealthy family who believes she is studying law. In secret, she pursues her true dream: filmmaking. On campus, she meets Vadim Arcadi, 20, a magnetic and solitary rebel with a troubled past. Forced to collaborate on a student film, they clash, grow closer and fall in love — despite themselves. But someone is watching them, determined to tear them apart and expose secrets that could destroy both Alma and Vadim."
+    },
+    {
         "name": "The Stunt Driver",
         "year": 2026,
         "slug": "the-stunt-driver",
@@ -108,18 +180,6 @@
         "description": "A medical mission deep in the Amazon becomes a desperate fight for survival when a colossal ancient predator awakens, turning the jungle into a deadly battleground where nature decides who lives and dies."
     },
     {
-        "name": "Drive - The Pretenders",
-        "year": 2026,
-        "slug": "drive-the-pretenders",
-        "thumb": "https://phimimg.com/uploads/movies/20261207/drive-the-pretenders-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261207/drive-the-pretenders-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Đức",
-        "description": "A young race car mechanic fakes an engagement with racing's most scandalous star - officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything - including what's already become so much more than just a deal."
-    },
-    {
         "name": "Babyface",
         "year": 2026,
         "slug": "babyface",
@@ -178,18 +238,6 @@
         "total_episodes": "1",
         "country": "Mỹ",
         "description": "Best Pancakes in the County xoay quanh cuộc đấu trí và đọ súng sinh tồn trong một đêm tại một quán ăn hẻo lánh ven đường, mang phong cách giật gân pha hài đen tương tự phim của Quentin Tarantino."
-    },
-    {
-        "name": "Sugar Mama của con trai tôi",
-        "year": 2026,
-        "slug": "my-son-s-sugar-mama",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/my-son-s-sugar-mama-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/my-son-s-sugar-mama-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "A protective mother discovers a wealthy, older woman is showering her young son with gifts and money. As she sets out to expose her, she discovers the woman's obsession with her son is far more dangerous than she ever could have imagined."
     },
     {
         "name": "Cá Voi Nuốt Chửng",
@@ -310,53 +358,5 @@
         "total_episodes": "1",
         "country": "Mỹ",
         "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
-    },
-    {
-        "name": "Breeder",
-        "year": 2026,
-        "slug": "breeder",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/breeder-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/breeder-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch."
-    },
-    {
-        "name": "Siêu Cảnh Khuyển",
-        "year": 2025,
-        "slug": "sieu-canh-khuyen",
-        "thumb": "https://phimimg.com/upload/vod/20250512-1/0b3b6767532eda0429ba8fc48c4b81b9.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250512-1/8fc7e83b01f3513e1a4221f1209377ac.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Câu chuyện bắt đầu khi sĩ quan cảnh sát Knight và chú chó nghiệp vụ Greg bị thương nặng trong một vụ nổ do âm mưu của mèo ác nhân Petey. Để cứu cả hai, các bác sĩ quyết định thực hiện một ca phẫu thuật ghép đôi, kết hợp đầu của Greg với thân thể của Knight, tạo nên Dog Man – một anh hùng nửa người nửa chó. Với bản năng trung thành của loài chó và trí tuệ của con người, Dog Man phải đối mặt với những kế hoạch xấu xa của Petey. Tình tiết trở nên phức tạp khi Petey tạo ra bản sao của mình, Lil Petey, nhưng Lil Petey lại hình thành mối quan hệ đặc biệt với Dog Man. Khi Lil Petey bị bắt cóc, Dog Man và Petey buộc phải hợp tác để giải cứu chú mèo con, dẫn đến những tình huống hài hước và cảm động."
-    },
-    {
-        "name": "Người Nhện: Khởi Đầu Mới",
-        "year": 2026,
-        "slug": "nguoi-nhen-khoi-dau-moi",
-        "thumb": "https://phimimg.com/uploads/movies/20260827/nguoi-nhen-khoi-dau-moi-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260827/nguoi-nhen-khoi-dau-moi-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Không còn Tony Stark, MJ hay Ned kề cận, Peter buộc phải đơn thân độc mã đối diện với phe đối đầu bí ẩn. Tuy nhiên, khi áp lực ngày càng gia tăng, nó kích hoạt một sự biến đổi thể chất bất ngờ, đe dọa chính sự tồn tại của anh. Đồng thời, một chuỗi tội phạm bí ẩn mới xuất hiện, kéo theo một trong những mối đe dọa mạnh mẽ nhất mà Spider-Man từng đối mặt."
-    },
-    {
-        "name": "Tyson Fury",
-        "year": 2026,
-        "slug": "tyson-fury",
-        "thumb": "https://phimimg.com/uploads/movies/20261128/tyson-fury-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261128/tyson-fury-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Anh",
-        "description": "Từng là nhà vô địch hạng nặng, Tyson Fury suýt gục ngã trước biến cố cuộc đời. Trong phim tài liệu này, huyền thoại quyền Anh Tyson Fury kể lại hành trình thăng trầm và vực dậy."
     }
 ]
