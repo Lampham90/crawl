@@ -1,17 +1,5 @@
 [
     {
-        "name": "Bố già học việc",
-        "year": 2026,
-        "slug": "the-intern-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261207/the-intern-2026-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261207/the-intern-2026-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Hàn Quốc",
-        "description": "Ki-ho, a retiree with 37 years of experience, joins fashion start-up WOO22 a senior intern, he struggles with its digital, unconventional culture. Despite their differences, Ki-ho and Sun-woo, the start-up's young CEO, learn from each other and form an unexpected bond."
-    },
-    {
         "name": "Thần Bịp: Bài Ca Của Quỷ Vương Beelzebub",
         "year": 2026,
         "slug": "tazza-the-song-of-beelzebub",
@@ -82,6 +70,18 @@
         "total_episodes": "1",
         "country": "Hàn Quốc",
         "description": "Tình yêu. Đố kỵ. Ham muốn. Khi một người phụ nữ có chồng mất việc đồng ý tham gia một bộ phim tài liệu, cuộc sống của họ đan xen với cuộc sống của đạo diễn và người bạn đời của cô."
+    },
+    {
+        "name": "Bố già học việc",
+        "year": 2026,
+        "slug": "the-intern-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261207/the-intern-2026-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261207/the-intern-2026-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Ki-ho, a retiree with 37 years of experience, joins fashion start-up WOO22 a senior intern, he struggles with its digital, unconventional culture. Despite their differences, Ki-ho and Sun-woo, the start-up's young CEO, learn from each other and form an unexpected bond."
     },
     {
         "name": "Vùng Tử Địa",
