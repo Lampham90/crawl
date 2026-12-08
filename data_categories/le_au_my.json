@@ -1,5 +1,17 @@
 [
     {
+        "name": "Clayface",
+        "year": 2026,
+        "slug": "clayface",
+        "thumb": "https://phimimg.com/uploads/movies/20261205/clayface-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261205/clayface-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (1/1)",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Bộ phim theo chân hành trình sa ngã kinh hoàng của một diễn viên triển vọng ở Hollywood khi anh dần biến thành một quái vật bị thôi thúc bởi lòng thù hận, qua đó phơi bày sự đánh mất bản ngã và nhân tính, những tàn phá của tình yêu độc hại và mặt tối của tham vọng khoa học."
+    },
+    {
         "name": "Drive - The Pretenders",
         "year": 2026,
         "slug": "drive-the-pretenders",
@@ -322,18 +334,6 @@
         "total_episodes": "1",
         "country": "Tây Ban Nha",
         "description": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face."
-    },
-    {
-        "name": "Clayface",
-        "year": 2026,
-        "slug": "clayface",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/clayface-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/clayface-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Bộ phim theo chân hành trình sa ngã kinh hoàng của một diễn viên triển vọng ở Hollywood khi anh dần biến thành một quái vật bị thôi thúc bởi lòng thù hận, qua đó phơi bày sự đánh mất bản ngã và nhân tính, những tàn phá của tình yêu độc hại và mặt tối của tham vọng khoa học."
     },
     {
         "name": "Bùa Yêu: Bí Mật Gia Tộc",

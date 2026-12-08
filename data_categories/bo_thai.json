@@ -1,5 +1,17 @@
 [
     {
+        "name": "Điện Hạ Và Phu Nhân Kamduang",
+        "year": 2025,
+        "slug": "dien-ha-va-phu-nhan-kamduang",
+        "thumb": "https://phimimg.com/uploads/movies/20261208/dien-ha-va-phu-nhan-kamduang-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261208/dien-ha-va-phu-nhan-kamduang-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (20/20)",
+        "total_episodes": "20",
+        "country": "Thái Lan",
+        "description": "Cuộc gặp tình cờ với quan trấn phủ Thung Yai buộc Khun Aek và Kamduang phải diễn sâu hơn và học cách sống trong cuộc hôn nhân hạnh phúc giả tạo."
+    },
+    {
         "name": "Trấn Yểm",
         "year": 2026,
         "slug": "khom-khlang",
@@ -346,17 +358,5 @@
         "total_episodes": "10",
         "country": "Thái Lan",
         "description": "Những đầu bếp hàng đầu bước vào cuộc thi nấu ăn khốc liệt, nơi họ phải đối đầu, đấu trí và trả giá vượt mặt nhau để khẳng định bản lĩnh ẩm thực."
-    },
-    {
-        "name": "Yêu Hết Lòng Chàng Fanboy",
-        "year": 2026,
-        "slug": "yeu-het-long-chang-fanboy",
-        "thumb": "https://phimimg.com/uploads/movies/20260830/yeu-het-long-chang-fanboy-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260830/yeu-het-long-chang-fanboy-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (12/12)",
-        "total_episodes": "12",
-        "country": "Thái Lan",
-        "description": "Wan, một fanboy cuồng nhiệt của Nine, bị Third - bạn diễn của Nine - hiểu lầm là fan cuồng (sasaeng). Tuy nhiên, Wan bất ngờ có cơ hội tham gia đóng chung bộ phim BL với cả hai, dẫn đến nhiều tình huống hỗn loạn trên phim trường. Trong quá trình dấn thân vào thế giới mới cùng hai hậu bối Renji và Time, cảm xúc của Wan dần trở nên phức tạp khi Third trở thành người luôn giúp đỡ anh, còn Nine lại thay đổi theo cách mà anh chưa từng ngờ tới."
     }
 ]
