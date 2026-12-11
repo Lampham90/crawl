@@ -1,5 +1,17 @@
 [
     {
+        "name": "Những Đứa Trẻ của Audrey",
+        "year": 2025,
+        "slug": "audrey-s-children",
+        "thumb": "https://phimimg.com/uploads/movies/20261211/audrey-s-children-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261211/audrey-s-children-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Philadelphia. 1969. British physician, Dr. Audrey Evans, is newly recruited to a world-renowned children’s hospital and battles sexism, medical conventions, and the subterfuge of her peers to develop revolutionary treatments, purchase the first Ronald McDonald House for families of patients and, ultimately, impact the lives of millions of children around the world. Based on a true story."
+    },
+    {
         "name": "The Beast",
         "year": 2026,
         "slug": "the-beast",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Âu Mỹ",
         "description": "Thương hiệu kinh dị đình đám Hollywood Final Destination sẽ trở lại với phần phim mới, hứa hẹn khuấy đảo phòng vé mùa hè 2025. Final Destination: Bloodlines là phần thứ 6 trong series, và cho đến hiện tại, các thông tin về nội dung phần phim này vẫn đang được giữ kín. Bộ đôi Zach Lipovsky và Adam Stein được chọn từ hơn 200 ứng viên để ngồi ghế đạo diễn, trong khi Guy Busick - biên kịch của Ready or Not sẽ chấp bút cho bộ phim. Tony Todd - gương mặt quen thuộc của series cũng sẽ trở lại trong phần 6 với vai diễn William Bludworth."
-    },
-    {
-        "name": "Vòng Lặp Mẫu Tử",
-        "year": 2026,
-        "slug": "vong-lap-mau-tu",
-        "thumb": "https://phimimg.com/uploads/movies/20261105/vong-lap-mau-tu-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261105/vong-lap-mau-tu-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Latif, một sát thủ sùng đạo, luôn chật vật cân bằng giữa công việc sinh tử, đức tin và trách nhiệm làm cha. Khi người vợ qua đời, anh buộc phải dấn thân vào một hành trình tuyệt vọng khắp thành phố Houston để bảo vệ các con, đối mặt với những thế lực bạo lực đang bủa vây quanh mình — và cả những niềm tin đang chực chờ sụp đổ ngay từ bên trong."
     }
 ]
