@@ -1,5 +1,29 @@
 [
     {
+        "name": "Trinh Chiến",
+        "year": 2026,
+        "slug": "mastermind",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/mastermind-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/mastermind-poster-2.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Trung Quốc",
+        "description": ""
+    },
+    {
+        "name": "Con Đường Trừ Bạo",
+        "year": 2026,
+        "slug": "con-duong-tru-bao",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/con-duong-tru-bao-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/con-duong-tru-bao-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Trung Quốc",
+        "description": ""
+    },
+    {
         "name": "Quái Đàm Trấn Tống Gia",
         "year": 2026,
         "slug": "quai-dam-tran-tong-gia",
@@ -118,18 +142,6 @@
         "total_episodes": "1",
         "country": "Trung Quốc",
         "description": "Sau khi tiến vào Lôi Chi Tiên Giới, Vương Lâm bất ngờ rơi vào thiên la sát cục do Huyết Tổ giăng sẵn. Giữa mê trận chồng chất, mọi đường lui đều bị phong bế, hắn trở thành mục tiêu của cuộc truy sát không khoan nhượng từ một kẻ địch sở hữu thực lực vượt xa bản thân.  Bị dồn đến ranh giới sinh tử, Vương Lâm không lựa chọn khuất phục. Với ý chí nghịch thiên, sự bình tĩnh cùng kinh nghiệm tích lũy qua vô số lần cận kề cái chết, hắn từng bước nhìn thấu sát cục, phá vỡ từng tầng bố trí của đối phương và nghịch chuyển thế cờ trong hoàn cảnh tưởng chừng không còn lối thoát."
-    },
-    {
-        "name": "Con Đường Trừ Bạo",
-        "year": 2026,
-        "slug": "con-duong-tru-bao",
-        "thumb": "https://phimimg.com/uploads/movies/20260929/con-duong-tru-bao-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260929/con-duong-tru-bao-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Em gái ôm giấc mơ trở thành ngôi sao nhưng vô tình rơi vào vòng xoáy tội phạm của một công ty giải trí. Để cứu người thân, anh trai đã hợp tác với cảnh sát, dấn thân vào hiểm nguy, đấu tranh sinh tử với thế lực tội phạm. Cuối cùng anh thành công loại bỏ kẻ chủ mưu đằng sau. Đây là cuộc chiến bảo vệ gia đình và công lý với những màn đấu tranh kịch tính căng thẳng và đầy hồi hộp."
     },
     {
         "name": "Căn Nhà Ma Quái",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Trung Quốc",
         "description": "Trong thời Dân Quốc loạn lạc, chủ tướng của Thiên Môn là Trình Dương nhận được thư tuyệt mệnh và tin người thương Mã Trân Trân đã chết, đồng thời biết được bảo kiếm Cửu Long đã rơi vào tay quân phiệt họ Trương. Không thể cướp bằng vũ lực, Trình Dương triệu hồi tám tướng của Thiên Môn, dùng các bẫy ma liên hoàn như xướng đào ma, dấu tay máu, tượng Phật rơi lệ máu, hiện tượng sâu gạo kỳ lạ và Đại La Kim Tiên để ép quân phiệt họ Trương phải tự tay lấy bảo kiếm ra. Sau khi lấy được bảo kiếm, Trình Dương lại phát hiện cái chết của Trân Trân còn có ẩn tình khác. Đằng sau sư phụ Mã Xuyên, bá chủ Tần Ngũ Gia và khế ước đất đai của Tây Lâm Thư Viện còn có một âm mưu sâu xa hơn. Tám tướng một lần nữa bày ra thế cục hiểm nguy trong cổ mộ, đoạt lại khế đất và bảo vật quốc gia. Cuối cùng, họ hiểu ra rằng: thuật Thiên Môn không phải là trò cướp đoạt vì lợi ích cá nhân, mà là lấy lại những thứ bất nghĩa và đưa mọi thứ trở về chính đạo."
-    },
-    {
-        "name": "Cơn Thịnh Nộ",
-        "year": 2026,
-        "slug": "con-thinh-no",
-        "thumb": "https://phimimg.com/uploads/movies/20260707/con-thinh-no-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260707/con-thinh-no-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Hồng Kông",
-        "description": "Chủ tiệm Vương Vĩ có cô con gái Vũ Tình bị một băng nhóm tội phạm bắt cóc giữa phố. Trong hành trình giải cứu con, anh lần theo dấu vết của một mạng lưới buôn người và tội phạm ngầm vô cùng nguy hiểm. Đồng hành cùng anh là một nhà báo mang trong mình quá khứ bí ẩn. Hai người buộc phải hợp tác, sử dụng kỹ năng chiến đấu của mình để đối đầu với tổ chức tội phạm và đưa cô bé trở về an toàn."
     }
 ]
