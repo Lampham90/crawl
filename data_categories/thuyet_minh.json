@@ -1,65 +1,5 @@
 [
     {
-        "name": "Kỳ Nghỉ Cổ Tích: Điều Ước Thành Hiện Thực Tại Disney World.",
-        "year": 2026,
-        "slug": "holiday-ever-after-a-disney-world-wish-come-true",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/holiday-ever-after-a-disney-world-wish-come-true-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/holiday-ever-after-a-disney-world-wish-come-true-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Drummer Boy",
-        "year": 2026,
-        "slug": "drummer-boy-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/drummer-boy-thumb-3.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/drummer-boy-poster-3.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Wildwood: Lời Tiên Tri Của Khu Rừng",
-        "year": 2026,
-        "slug": "wildwood",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/wildwood-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/wildwood-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Hành trình tuyệt vọng của một cô bé nhằm cứu em trai sơ sinh mở ra một cuộc phiêu lưu kỳ ảo đầy hiểm nguy trong khu rừng cấm, nơi có những sinh vật huyền bí, đồng minh đáng mến và kẻ thù đáng gờm, với số phận của cả một vương quốc bí ẩn đang bị đe dọa."
-    },
-    {
-        "name": "Trinh Chiến",
-        "year": 2026,
-        "slug": "mastermind",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/mastermind-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/mastermind-poster-2.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": ""
-    },
-    {
-        "name": "Người Đàn Ông Với Chiếc Túi",
-        "year": 2026,
-        "slug": "the-man-with-the-bag",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/the-man-with-the-bag-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/the-man-with-the-bag-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Sau khi chiếc túi phép thuật của ông già Noel bị đánh cắp, ông quyết định nhờ đến danh sách những đứa trẻ hư để tìm kiếm tên trộm Vance và giúp ông lấy lại chiếc túi. Cùng với cô con gái Santa, Vance và một nhóm những kẻ lập dị sẽ phải thực hiện phi vụ trộm táo bạo nhất trong đời mình để cứu lấy Giáng Sinh."
-    },
-    {
         "name": "Thập Vạn Cuồng Hoa Nhập Mộng Lai",
         "year": 2026,
         "slug": "thap-van-cuong-hoa-nhap-mong-lai",
@@ -346,6 +286,66 @@
         "total_episodes": "1",
         "country": "Âu Mỹ",
         "description": "Jennifer Lawrence vào vai Grace, một người mẹ trẻ rơi vào trầm cảm sau sinh và rối loạn lưỡng cực, khi hôn nhân cùng Robert Pattinson dần biến thành địa ngục."
+    },
+    {
+        "name": "Kỳ Nghỉ Cổ Tích: Điều Ước Thành Hiện Thực Tại Disney World.",
+        "year": 2026,
+        "slug": "holiday-ever-after-a-disney-world-wish-come-true",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/holiday-ever-after-a-disney-world-wish-come-true-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/holiday-ever-after-a-disney-world-wish-come-true-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Drummer Boy",
+        "year": 2026,
+        "slug": "drummer-boy-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/drummer-boy-thumb-3.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/drummer-boy-poster-3.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Wildwood: Lời Tiên Tri Của Khu Rừng",
+        "year": 2026,
+        "slug": "wildwood",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/wildwood-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/wildwood-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Hành trình tuyệt vọng của một cô bé nhằm cứu em trai sơ sinh mở ra một cuộc phiêu lưu kỳ ảo đầy hiểm nguy trong khu rừng cấm, nơi có những sinh vật huyền bí, đồng minh đáng mến và kẻ thù đáng gờm, với số phận của cả một vương quốc bí ẩn đang bị đe dọa."
+    },
+    {
+        "name": "Trinh Chiến",
+        "year": 2026,
+        "slug": "mastermind",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/mastermind-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/mastermind-poster-2.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Trung Quốc",
+        "description": ""
+    },
+    {
+        "name": "Người Đàn Ông Với Chiếc Túi",
+        "year": 2026,
+        "slug": "the-man-with-the-bag",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/the-man-with-the-bag-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/the-man-with-the-bag-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Sau khi chiếc túi phép thuật của ông già Noel bị đánh cắp, ông quyết định nhờ đến danh sách những đứa trẻ hư để tìm kiếm tên trộm Vance và giúp ông lấy lại chiếc túi. Cùng với cô con gái Santa, Vance và một nhóm những kẻ lập dị sẽ phải thực hiện phi vụ trộm táo bạo nhất trong đời mình để cứu lấy Giáng Sinh."
     },
     {
         "name": "Vũ Điệu Tình Thù",

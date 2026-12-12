@@ -1,5 +1,17 @@
 [
     {
+        "name": "Ông Trùm Giang Hồ (Phần 4)",
+        "year": 2026,
+        "slug": "ong-trum-giang-ho-phan-4",
+        "thumb": "https://phimimg.com/uploads/movies/20261103/ong-trum-giang-ho-phan-4-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261103/ong-trum-giang-ho-phan-4-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 9",
+        "total_episodes": "10",
+        "country": "Âu Mỹ",
+        "description": "Sau khi ra tù, thủ lĩnh mafia Dwight \"The General\" Manfredi bị đày đến Tulsa, Oklahoma, nơi hắn xây dựng một đế chế tội phạm mới với một nhóm gồm những nhân vật không có khả năng."
+    },
+    {
         "name": "Kẻ Tạo Mưa",
         "year": 2025,
         "slug": "ke-tao-mua",
@@ -346,17 +358,5 @@
         "total_episodes": "8",
         "country": "Âu Mỹ",
         "description": "Từ những căn phòng bí mật cho đến các trò chơi khăm và thử thách không tưởng, anh em nhà Stokes biến những điều bất khả thi thành hiện thực trong tuyển tập các video triệu view đình đám nhất của họ."
-    },
-    {
-        "name": "Alan's Universe",
-        "year": 2026,
-        "slug": "alan-s-universe",
-        "thumb": "https://phimimg.com/uploads/movies/20261117/alan-s-universe-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261117/alan-s-universe-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (32/32)",
-        "total_episodes": "32",
-        "country": "Mỹ",
-        "description": "Alan cùng nhóm bạn du hành qua các vũ trụ kỳ ảo và nhận ra sức mạnh của tình yêu có thể chiến thắng tất cả."
     }
 ]

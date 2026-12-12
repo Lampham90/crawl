@@ -1,29 +1,5 @@
 [
     {
-        "name": "Hóa Thân Của Thần Hanuman",
-        "year": 2026,
-        "slug": "hanuman-ansh",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/hanuman-ansh-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/hanuman-ansh-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Việt Nam",
-        "description": ""
-    },
-    {
-        "name": "Scene",
-        "year": 2026,
-        "slug": "scene",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/scene-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/scene-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Việt Nam",
-        "description": ""
-    },
-    {
         "name": "Cảm Ơn Người Đã Thức Cùng Tôi",
         "year": 2026,
         "slug": "cam-on-nguoi-da-thuc-cung-toi",
@@ -82,6 +58,30 @@
         "total_episodes": "1",
         "country": "Việt Nam",
         "description": "Dưới Đáy Hồ là bộ phim kinh dị siêu nhiên lấy cảm hứng từ truyền thuyết đô thị về Hồ Đá Tử Thần - nơi luôn bao phủ bởi những câu chuyện bí ẩn mà giới trẻ thường truyền tai nhau."
+    },
+    {
+        "name": "Hóa Thân Của Thần Hanuman",
+        "year": 2026,
+        "slug": "hanuman-ansh",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/hanuman-ansh-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/hanuman-ansh-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Việt Nam",
+        "description": ""
+    },
+    {
+        "name": "Scene",
+        "year": 2026,
+        "slug": "scene",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/scene-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/scene-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Việt Nam",
+        "description": ""
     },
     {
         "name": "Quỷ Bắt Hồn",
