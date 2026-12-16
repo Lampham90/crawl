@@ -1,5 +1,17 @@
 [
     {
+        "name": "Avengers: Ngày Tận Thế",
+        "year": 2026,
+        "slug": "biet-doi-sieu-anh-hung-5-ngay-tan-the",
+        "thumb": "https://phimimg.com/uploads/movies/20261217/biet-doi-sieu-anh-hung-5-ngay-tan-the-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261217/biet-doi-sieu-anh-hung-5-ngay-tan-the-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Avengers: Doomsday theo chân những người hùng được yêu mến đến từ ba vũ trụ khác nhau, khi họ bị cuốn vào một hành trình va chạm sinh tử và phải đối mặt với một mối đe dọa mang tính sống còn chưa từng có trong lịch sử."
+    },
+    {
         "name": "Kế Hoạch Phoenicia",
         "year": 2025,
         "slug": "the-phoenician-scheme-2025",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Ý",
         "description": "Trong một ngôi nhà biệt lập, hai cha con tình cờ phát hiện một bức tranh kỳ bí dường như có sự sống. Khi những cơn ác mộng kinh hoàng dần trở thành hiện thực, một thế lực tà ác trỗi dậy từ bức tranh, nuôi dưỡng sức mạnh bằng những tổn thương bị chôn giấu và ký ức đã lãng quên. Cả hai buộc phải đối mặt với quá khứ đen tối để thoát khỏi cơn ác mộng."
-    },
-    {
-        "name": "Công Dân Mẫu Mực",
-        "year": 2026,
-        "slug": "model-citizen",
-        "thumb": "https://phimimg.com/uploads/movies/20261214/model-citizen-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261214/model-citizen-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Steven Bay, một cựu cảnh sát bị mất trí nhớ, tìm cách điều trị trong khi làm việc tại một trang trại biệt lập. Tuy nhiên, những hành vi thù địch, sự giám sát bí ẩn và những bản năng khó kiểm soát khiến anh ngày càng nghi ngờ thực tại xung quanh. Khi áp lực vượt quá giới hạn chịu đựng, Steven bắt đầu hành trình tìm kiếm sự thật về quá khứ và danh tính của chính mình."
     }
 ]
