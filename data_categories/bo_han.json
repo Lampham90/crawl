@@ -1,5 +1,17 @@
 [
     {
+        "name": "Dấu Vết 2",
+        "year": 2026,
+        "slug": "signal-phan-2",
+        "thumb": "https://phimimg.com/uploads/movies/20261215/signal-phan-2-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261215/signal-phan-2-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 5",
+        "total_episodes": "24",
+        "country": "Hàn Quốc",
+        "description": "Dấu Vết 2016 sẽ kể câu chuyện về thám tử từ hiện tại và một thám tử từ quá khứ thông qua máy bộ đàm để giải quyết một trường hợp chưa được giải quyết trong thời gian dài. “Signal” được đạo diễn bởi PD Kim Won Seok, người đã chỉ đạo drama “Misaeng” đã gây cơn sốt lớn vào cuối năm ngoái. Biên kịch của phim là tác giả Kim Eun Hee, đã từng viết kịch bản cho những phim như “Sign”, “Ghost”, “Three Days”"
+    },
+    {
         "name": "Tantara: Chậm Mà Mãnh Liệt",
         "year": 2026,
         "slug": "tantara",
@@ -346,17 +358,5 @@
         "total_episodes": "14",
         "country": "Hàn Quốc",
         "description": "Phim khai thác câu chuyện thực tế và đầy cảm xúc về cặp đôi Namgoong Ho và Lee Mi-do đã gắn bó bên nhau suốt 10 năm. Khi sự quen thuộc dần lấn át những rung động ban đầu và họ đứng trước ngưỡng cửa hôn nhân, mối quan hệ bắt đầu xuất hiện những vết rạn và khoảng cách."
-    },
-    {
-        "name": "Việc Ma, Lương Quái",
-        "year": 2026,
-        "slug": "viec-ma-luong-quai",
-        "thumb": "https://phimimg.com/uploads/movies/20261031/viec-ma-luong-quai-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261031/viec-ma-luong-quai-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Hàn Quốc",
-        "description": "Chìm trong nợ nần, chàng trai trẻ nhận những công việc làm thêm béo bở từ một công ty môi giới việc làm bí ẩn – nhưng rồi nhận ra cuộc sống mưu sinh dần biến thành ác mộng."
     }
 ]
