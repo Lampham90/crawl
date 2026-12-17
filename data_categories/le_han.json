@@ -1,5 +1,17 @@
 [
     {
+        "name": "Tình Đầu Khó Nói",
+        "year": 2026,
+        "slug": "tinh-dau-kho-noi",
+        "thumb": "https://phimimg.com/uploads/movies/20261217/tinh-dau-kho-noi-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261217/tinh-dau-kho-noi-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Tình đầu không rủ, bỗng dưng quay về khiến Seung Min (Kwone Sang Woo) tá hỏa khi 1 cuộc đời phải sống 2 số phận nhằm che giấu điều thầm kín nhất trước mặt “crush”."
+    },
+    {
         "name": "Hope: Vùng Tử Địa",
         "year": 2026,
         "slug": "vung-tu-dia",
@@ -327,17 +339,6 @@
         "thumb": "https://phimimg.com/upload/vod/20260402-1/3b9180d72818697e5a7cfd930a8b15f0.jpg",
         "poster": "https://phimimg.com/upload/vod/20260402-1/731e2598c87f4a7ff8220b94f0757afe.jpg",
         "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Yadang: Ba Mặt Lật Kèo",
-        "year": 2025,
-        "slug": "yadang-ba-mat-lat-keo",
-        "thumb": "https://phimimg.com/upload/vod/20250521-1/85b3235b9cf393959f5c58ef3980976f.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250521-1/540a1f1974e8cd349856482e6322e969.jpg",
-        "sub_type": "Vietsub + Thuyết Minh",
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "han-quoc"
