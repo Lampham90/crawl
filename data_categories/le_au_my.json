@@ -1,5 +1,29 @@
 [
     {
+        "name": "Trong Từng Con Sóng",
+        "year": 2026,
+        "slug": "in-waves",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/in-waves-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/in-waves-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Pháp",
+        "description": ""
+    },
+    {
+        "name": "Kỳ Nghỉ Giữa Đông",
+        "year": 2026,
+        "slug": "midwinter-break",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/midwinter-break-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/midwinter-break-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": ""
+    },
+    {
         "name": "Tàn phá",
         "year": 2025,
         "slug": "tan-pha",
@@ -334,29 +358,5 @@
         "total_episodes": "1",
         "country": "Phần Lan",
         "description": "Mang theo giấc mơ về một gia đình trọn vẹn, Saga cùng người chồng Anh quốc Jon chuyển đến căn nhà hẻo lánh giữa rừng Phần Lan, nơi cô từng lớn lên. Nhưng ngay sau khi đứa con chào đời, Saga bắt đầu cảm nhận có điều gì đó sai lệch khủng khiếp, dù tất cả đều cố trấn an cô. Khi hôn nhân dần rạn nứt, chỉ mình Saga nghi ngờ sự thật đáng sợ về đứa trẻ mới sinh."
-    },
-    {
-        "name": "Miệng Quỷ",
-        "year": 2026,
-        "slug": "the-devils-mouth-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/the-devils-mouth-2026-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/the-devils-mouth-2026-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Năm người bạn thân thực hiện chuyến du lịch đến Thái Lan và quyết định khám phá hệ thống hang động ngập nước mang tên Miệng Quỷ. Tuy nhiên, chuyến phiêu lưu nhanh chóng biến thành cơn ác mộng khi họ bị mắc kẹt dưới lòng nước cùng một con cá mập bò hung dữ. Với lượng oxy ngày càng cạn kiệt, cả nhóm phải vượt qua nỗi sợ hãi và tìm mọi cách thoát khỏi hang động để giành lấy cơ hội sống sót."
-    },
-    {
-        "name": "Câu Chuyện Vạn Vật",
-        "year": 2026,
-        "slug": "the-story-of-everything-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/the-story-of-everything-2026-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/the-story-of-everything-2026-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Bộ phim tài liệu đưa khán giả vào hành trình khám phá nguồn gốc của vũ trụ và sự sống, từ những thiên hà xa xôi đến cấu trúc phức tạp của ADN. Thông qua các cuộc phỏng vấn với những nhà khoa học và triết gia, tác phẩm tìm hiểu các quy luật tự nhiên, những bí ẩn của sự tồn tại và đưa ra lập luận về khả năng vũ trụ được hình thành bởi một trí tuệ sáng tạo thay vì sự ngẫu nhiên."
     }
 ]

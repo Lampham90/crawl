@@ -1,5 +1,53 @@
 [
     {
+        "name": "Vùng đất lạ",
+        "year": 2026,
+        "slug": "unaccustomed-earth",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/unaccustomed-earth-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/unaccustomed-earth-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (8/8)",
+        "total_episodes": "8",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Collect & Praise",
+        "year": 2026,
+        "slug": "collect-praise",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/collect-praise-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/collect-praise-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Chúa Ruồi",
+        "year": 2026,
+        "slug": "lord-of-the-flies",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/lord-of-the-flies-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/lord-of-the-flies-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Anh",
+        "description": "Được chuyển thể từ tiểu thuyết kinh điển Lord of the Flies (tựa tiếng Việt: Chúa ruồi) của nhà văn William Golding xuất bản năm 1954. Bộ phim lấy bối cảnh những năm 1950, một chiếc máy bay chở một nhóm nam sinh thiếu niên sơ tán khỏi chiến tranh không may gặp nạn, rơi xuống và bị kẹt tại một hòn đảo nhiệt đới hoang vắng ở Thái Bình Dương nhưng không có người lớn nào sống sót. Đây không chỉ đơn thuần là một bộ phim sinh tồn về trẻ em lạc trên đảo hoang, mà còn là tấm gương phản chiếu sự tàn khốc của xã hội loài người khi rời xa xã hội văn minh. Với 4 tập phim dưới 4 góc nhìn của các nhân vật chính."
+    },
+    {
+        "name": "Những Cô Gái Ánh Dương",
+        "year": 2026,
+        "slug": "sunshine-girls",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/sunshine-girls-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/sunshine-girls-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (10/10)",
+        "total_episodes": "10",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
         "name": "Bí Ẩn Thị Trấn Widow's Bay",
         "year": 2026,
         "slug": "widows-bay-phan-1",
@@ -310,53 +358,5 @@
         "total_episodes": "7",
         "country": "Mỹ",
         "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
-    },
-    {
-        "name": "Phòng Thí Nghiệm Crunch (Phần 3)",
-        "year": 2026,
-        "slug": "phong-thi-nghiem-crunch-phan-3",
-        "thumb": "https://phimimg.com/upload/vod/20260327-1/7c75425fb11b1693f29e326a980ed987.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (9/9)",
-        "total_episodes": "9",
-        "country": "Âu Mỹ",
-        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
-    },
-    {
-        "name": "Phòng Thí Nghiệm Crunch (Phần 2)",
-        "year": 2026,
-        "slug": "phong-thi-nghiem-crunch-phan-2",
-        "thumb": "https://phimimg.com/upload/vod/20260104-1/f7436775d7537a466976290ff42e9214.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260104-1/d4ef5af60883b7a4798f9403c57bbb03.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (7/7)",
-        "total_episodes": "7",
-        "country": "Âu Mỹ",
-        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
-    },
-    {
-        "name": "Phòng Thí Nghiệm Crunch (Phần 1)",
-        "year": 2025,
-        "slug": "phong-thi-nghiem-crunch-phan-1",
-        "thumb": "https://phimimg.com/upload/vod/20251120-1/273103e351970fe1007ad940ac6ccf0d.jpg",
-        "poster": "https://phimimg.com/upload/vod/20251120-1/e77dbcf7863883b5ef529eba57226452.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (7/7)",
-        "total_episodes": "7",
-        "country": "Âu Mỹ",
-        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
-    },
-    {
-        "name": "Danny Go! (Phần 2)",
-        "year": 2026,
-        "slug": "danny-go-phan-2",
-        "thumb": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260831/danny-go-phan-2-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Âu Mỹ",
-        "description": "Sẵn sàng nhảy múa, ca hát và vui chơi? Cùng Danny Go và các bạn tham gia phiêu lưu vận động, hoạt động thư giãn đầu óc và những trò chơi học tập tương tác hấp dẫn dành cho trẻ."
     }
 ]

@@ -1,5 +1,29 @@
 [
     {
+        "name": "Duy nhất",
+        "year": 2026,
+        "slug": "hana-korea",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/hana-korea-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/hana-korea-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
+        "name": "Đại Hồng Thủy",
+        "year": 2025,
+        "slug": "dai-hong-thuy",
+        "thumb": "https://phimimg.com/upload/vod/20251220-1/39d85c93c45712f22c49dc7b520bce6f.jpg",
+        "poster": "https://phimimg.com/upload/vod/20251220-1/aa015742d7890f5bf4fc3af9e1bb59f4.jpg",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Đây có thể là ngày cuối cùng của Trái Đất và cuộc vật lộn sinh tử trong một căn hộ ngập nước nhanh chóng trở thành hi vọng sống sót duy nhất của nhân loại."
+    },
+    {
         "name": "Tình Đầu Khó Nói",
         "year": 2026,
         "slug": "tinh-dau-kho-noi",
@@ -317,28 +341,6 @@
         "thumb": "https://phimimg.com/upload/vod/20260416-1/04c1483d482dcf26693a067074d9c1a0.jpg",
         "poster": "https://phimimg.com/upload/vod/20260416-1/94b71174cb422a9c30e133f9282bd3e6.jpg",
         "sub_type": "Vietsub + Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Mái Nhà Sau Song Sắt",
-        "year": 2025,
-        "slug": "mai-nha-sau-song-sat",
-        "thumb": "https://phimimg.com/upload/vod/20260402-1/2d13c3fa8d2fccbfb1e176519280e027.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260402-1/ac2d4574d2670dc58299f9b83e499eb1.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Chợ Đen Thời Tận Thế",
-        "year": 2025,
-        "slug": "cho-den-thoi-tan-the-2025",
-        "thumb": "https://phimimg.com/upload/vod/20260402-1/3b9180d72818697e5a7cfd930a8b15f0.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260402-1/731e2598c87f4a7ff8220b94f0757afe.jpg",
-        "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "han-quoc"
