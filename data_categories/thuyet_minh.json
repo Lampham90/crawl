@@ -1,5 +1,41 @@
 [
     {
+        "name": "Tàn phá",
+        "year": 2025,
+        "slug": "tan-pha",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/tan-pha-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/tan-pha-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": "Khi vụ cướp ma túy vượt ngoài tầm kiểm soát, một cảnh sát chán chường chiến đấu giữa thế giới tội phạm ngầm ở thành phố thối nát để cứu con trai của một chính trị gia."
+    },
+    {
+        "name": "Kẻ đâm lén: Đánh thức người chết",
+        "year": 2025,
+        "slug": "ke-dam-len-danh-thuc-nguoi-chet",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/ke-dam-len-danh-thuc-nguoi-chet-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/ke-dam-len-danh-thuc-nguoi-chet-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Thám tử Benoit Blanc bắt tay với vị linh mục trẻ nhiệt huyết để điều tra một tội ác hoàn toàn bất khả thi tại nhà thờ ở thị trấn nhỏ có quá khứ đen tối."
+    },
+    {
+        "name": "Frankenstein",
+        "year": 2025,
+        "slug": "frankenstein",
+        "thumb": "https://phimimg.com/uploads/movies/20261218/frankenstein-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261218/frankenstein-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Guillermo del Toro mang đến phiên bản mới đầy viễn kiến cho câu chuyện gothic của Mary Shelley về một nhà khoa học lỗi lạc mà kiêu ngạo bị chính tạo vật bi thảm của mình hủy hoại."
+    },
+    {
         "name": "Ranh giới tội ác",
         "year": 2026,
         "slug": "ranh-gioi-toi-ac",
@@ -321,42 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Drummer Boy",
-        "year": 2026,
-        "slug": "drummer-boy-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/drummer-boy-thumb-3.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/drummer-boy-poster-3.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Wildwood: Lời Tiên Tri Của Khu Rừng",
-        "year": 2026,
-        "slug": "wildwood",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/wildwood-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/wildwood-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Hành trình tuyệt vọng của một cô bé nhằm cứu em trai sơ sinh mở ra một cuộc phiêu lưu kỳ ảo đầy hiểm nguy trong khu rừng cấm, nơi có những sinh vật huyền bí, đồng minh đáng mến và kẻ thù đáng gờm, với số phận của cả một vương quốc bí ẩn đang bị đe dọa."
-    },
-    {
-        "name": "Trinh Chiến",
-        "year": 2026,
-        "slug": "mastermind",
-        "thumb": "https://phimimg.com/uploads/movies/20261212/mastermind-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261212/mastermind-poster-2.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
         "description": ""
     }
 ]
