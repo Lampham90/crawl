@@ -1,5 +1,29 @@
 [
     {
+        "name": "Chút Ngọt Ngào Đi Nào",
+        "year": 2026,
+        "slug": "chut-vi-ngot-cua-duong",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/chut-vi-ngot-cua-duong-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/chut-vi-ngot-cua-duong-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Thám Tử Ray Gunn",
+        "year": 2026,
+        "slug": "tham-tu-ray-gunn",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/tham-tu-ray-gunn-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/tham-tu-ray-gunn-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Tại Metropia, siêu đô thị của một tương lai giả tưởng được hình dung theo phong cách năm 1939, thám tử tư Raymond Gunn bị cuốn vào một vụ án kỳ quái liên quan đến người ngoài hành tinh, án mạng và ngôi sao truyền thông Venus Nova. Càng điều tra, anh càng lún sâu vào một thế giới hào nhoáng, nguy hiểm và đầy những bí mật ngoài sức tưởng tượng."
+    },
+    {
         "name": "Trong Từng Con Sóng",
         "year": 2026,
         "slug": "in-waves",
@@ -334,29 +358,5 @@
         "total_episodes": "1",
         "country": "Mỹ",
         "description": "Dusty \"Búa Tạ\" Boyd, một cựu ngôi sao quần vợt đã hết thời, đang rất cần một chiến thắng để vực dậy cuộc đời. Trong hành trình cứu lấy câu lạc bộ đồng quê đang trên bờ vực phá sản và giành lại sự công nhận từ người cha của mình, Dusty đã phá bỏ một lời thề thiêng liêng và làm điều không ai ngờ tới: chơi pickleball."
-    },
-    {
-        "name": "Lilo và Stitch",
-        "year": 2025,
-        "slug": "lilo-and-stich-2025",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/lilo-and-stich-2025-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/lilo-and-stich-2025-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": "Cuộc sống của hai chị em bị xáo trộn khi Lilo nhận nuôi một \"con chó\" kỳ lạ từ trại cứu hộ động vật. Con vật đó thực chất là Thí nghiệm 626, hay còn gọi là Stitch (lồng tiếng bởi Chris Sanders, người lồng tiếng cho Stitch trong bản hoạt hình gốc), một sinh vật ngoài hành tinh được tạo ra bởi nhà khoa học điên rồ Dr. Jumba Jookiba (Zach Galifianakis) với mục đích gây hỗn loạn. Stitch là một \"quả bóng hủy diệt\" không thể kiểm soát, nhưng Lilo lại coi cậu bé là người bạn thân nhất mà cô hằng mong ước."
-    },
-    {
-        "name": "Đứa Con Của Màn Đêm",
-        "year": 2026,
-        "slug": "nightborn-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/nightborn-2026-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/nightborn-2026-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Phần Lan",
-        "description": "Mang theo giấc mơ về một gia đình trọn vẹn, Saga cùng người chồng Anh quốc Jon chuyển đến căn nhà hẻo lánh giữa rừng Phần Lan, nơi cô từng lớn lên. Nhưng ngay sau khi đứa con chào đời, Saga bắt đầu cảm nhận có điều gì đó sai lệch khủng khiếp, dù tất cả đều cố trấn an cô. Khi hôn nhân dần rạn nứt, chỉ mình Saga nghi ngờ sự thật đáng sợ về đứa trẻ mới sinh."
     }
 ]

@@ -1,5 +1,29 @@
 [
     {
+        "name": "Ngoài Kia",
+        "year": 2025,
+        "slug": "ngoai-kia-phan-1",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/ngoai-kia-phan-1-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/ngoai-kia-phan-1-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Cuộc Chiến Giữa Đất Liền Và Đại Dương",
+        "year": 2025,
+        "slug": "cuoc-chien-giua-dat-lien-va-dai-duong",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/cuoc-chien-giua-dat-lien-va-dai-duong-thumb-3.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/cuoc-chien-giua-dat-lien-va-dai-duong-poster-3.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (5/5)",
+        "total_episodes": "5",
+        "country": "Anh",
+        "description": "\"The War Between the Land and the Sea\" (2025) là phần phim thuộc vũ trụ mở rộng của series kinh điển Doctor Who. Câu chuyện bắt đầu khi Barclay Pierre Dupont (Russell Tovey), một thường dân làm công việc bình thường, bị cuốn vào vai trò đại sứ nhân loại khi chủng tộc Sea Devils (Quỷ Biển) bất ngờ trỗi dậy từ đại dương và công khai xuất hiện trước toàn nhân loại, bày tỏ sự phẫn nộ tột độ trước việc con người đã gây ô nhiễm và tàn phá môi trường biển, đồng thời phát động chiến tranh chống lại nhân loại khiến toàn bộ dân số thế giới đứng trước nguy cơ diệt vong.  Bộ phim không chỉ kết hợp các cảnh hành động hoành tráng, mà còn khám phá sâu sắc đạo đức con người, tình cảm gia đình, sự hy sinh trong bối cảnh nguy cơ diệt chủng. The War Between the Land and the Sea hứa hẹn là một trải nghiệm giật gân, đầy rẫy các yếu tố kinh dị và căng thẳng, đặt ra câu hỏi: Khi không có Doctor Who, liệu Trái Đất có thể tự cứu lấy chính mình?"
+    },
+    {
         "name": "Vùng đất lạ",
         "year": 2026,
         "slug": "unaccustomed-earth",
@@ -332,30 +356,6 @@
         "sub_type": "Lồng Tiếng",
         "current_episode": "Hoàn Tất (11/11)",
         "total_episodes": "11",
-        "country": "Mỹ",
-        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
-    },
-    {
-        "name": "Phòng Thí Nghiệm Crunch (Phần 5)",
-        "year": 2026,
-        "slug": "phong-thi-nghiem-crunch-phan-5",
-        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-5-thumb.webp",
-        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (9/9)",
-        "total_episodes": "9",
-        "country": "Mỹ",
-        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
-    },
-    {
-        "name": "Phòng Thí Nghiệm Crunch (Phần 4)",
-        "year": 2026,
-        "slug": "phong-thi-nghiem-crunch-phan-4",
-        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-4-thumb.webp",
-        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (7/7)",
-        "total_episodes": "7",
         "country": "Mỹ",
         "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
     }

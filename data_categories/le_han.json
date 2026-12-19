@@ -1,5 +1,17 @@
 [
     {
+        "name": "Bài Trùng Phá Án",
+        "year": 2026,
+        "slug": "bai-trung-pha-an",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/bai-trung-pha-an-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/bai-trung-pha-an-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Cựu cảnh sát trọng án Jae-hyuk \"bị ép buộc\" phải hợp tác cùng tân binh Joong-ho để điều tra một vụ trộm nhỏ trong thị thấn, nhưng lại mở ra hàng loạt manh mối liên quan đến vụ án mạng đã đóng hồ sơ tại Seoul. Bất chấp sự cản trở từ cảnh sát Gangnam, cả hai quyết tâm truy tìm hung thủ thật sự trong cuộc điều tra đầy những bí ẩn về 2 kẻ tình nghi trong cùng 1 vụ án."
+    },
+    {
         "name": "BTS: Ngày Trở Lại",
         "year": 2026,
         "slug": "bts-the-return-2026",
@@ -331,17 +343,6 @@
         "thumb": "https://phimimg.com/upload/vod/20260504-1/4f996391b61473cca358ca23813833de.jpg",
         "poster": "https://phimimg.com/upload/vod/20260504-1/eaf5b3393723e11e097174af2afb36ef.jpg",
         "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Kẻ Cứu Rỗi",
-        "year": 2025,
-        "slug": "ke-cuu-roi",
-        "thumb": "https://phimimg.com/upload/vod/20260425-1/9c72e57666e2ad1e67957f584a5b829f.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260425-1/24ca1b41ced5f7fa8163cba9d540f10a.jpg",
-        "sub_type": "Vietsub + Thuyết Minh",
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "han-quoc"

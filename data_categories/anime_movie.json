@@ -1,5 +1,17 @@
 [
     {
+        "name": "Thám Tử Ray Gunn",
+        "year": 2026,
+        "slug": "tham-tu-ray-gunn",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/tham-tu-ray-gunn-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/tham-tu-ray-gunn-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Tại Metropia, siêu đô thị của một tương lai giả tưởng được hình dung theo phong cách năm 1939, thám tử tư Raymond Gunn bị cuốn vào một vụ án kỳ quái liên quan đến người ngoài hành tinh, án mạng và ngôi sao truyền thông Venus Nova. Càng điều tra, anh càng lún sâu vào một thế giới hào nhoáng, nguy hiểm và đầy những bí mật ngoài sức tưởng tượng."
+    },
+    {
         "name": "Trong Từng Con Sóng",
         "year": 2026,
         "slug": "in-waves",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Trung Quốc",
         "description": "Cậu em trai Lý Kình bị uế khí ám ngọc xâm nhập, tính mạng ngàn cân treo sợi tóc, người cha Lý Côn lại mất tích một cách kỳ lạ. Trong lúc lâm vào thế đường cùng, thiếu niên Lý Thời — dưới sự dẫn dắt của miếng ngọc bội Côn Bội truyền lại từ gia tộc — đã triệu hồi Cẩm Lý Tiên Lý Lý đến từ Côn Vực. Để đền đáp ơn cứu mạng của tổ tiên họ Lý năm xưa, vị Cẩm Lý Tiên kiêu kỳ, linh hoạt cùng cậu thiếu niên nhân gian kiên định đã cùng nhau sánh bước, dấn thân vào một cuộc phiêu lưu vô cùng hiểm nguy và kịch tính."
-    },
-    {
-        "name": "Nữ Hiệp Ruy Băng",
-        "year": 2026,
-        "slug": "nu-hiep-ruy-bang",
-        "thumb": "https://phimimg.com/uploads/movies/20260809/nu-hiep-ruy-bang-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260809/nu-hiep-ruy-bang-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Nhật Bản",
-        "description": "Khi quái vật Nergal tàn phá vương quốc của mình, Công chúa Sapphire thức tỉnh thành Nữ hiệp ruy băng và chiến đấu để bảo vệ quê hương mới khỏi số phận đen tối tương tự."
     }
 ]
