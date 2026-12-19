@@ -1,5 +1,17 @@
 [
     {
+        "name": "Star Wars: Chuyện Chưa Kể từ Thế Giới Ngầm",
+        "year": 2025,
+        "slug": "star-wars-chuyen-chua-ke-tu-the-gioi-ngam",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/star-wars-chuyen-chua-ke-tu-the-gioi-ngam-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/star-wars-chuyen-chua-ke-tu-the-gioi-ngam-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Mỹ",
+        "description": "Hai kẻ ngoài vòng pháp luật phải vượt qua thế giới ngầm nguy hiểm của thiên hà để tự viết nên số phận của chính mình."
+    },
+    {
         "name": "Ngoài Kia",
         "year": 2025,
         "slug": "ngoai-kia-phan-1",
@@ -346,17 +358,5 @@
         "total_episodes": "4",
         "country": "Mỹ",
         "description": "Salish Matter cùng bảy người bạn thân nhất bước vào 12 thử thách Giáng sinh hoành tráng do chính bố cô — Jordan — dẫn dắt, để tranh tài giành lấy cả một núi quà tặng. Thế nhưng có một cú lật bất ngờ: một kẻ giả mạo đang ẩn mình ngay trong nhóm, rắp tâm phá hoại các trò chơi và cuỗm sạch số quà. Liệu họ có kịp lật mặt kẻ chủ mưu trước khi quá muộn?"
-    },
-    {
-        "name": "Phòng Thí Nghiệm Crunch (Phần 6)",
-        "year": 2026,
-        "slug": "phong-thi-nghiem-crunch-phan-6",
-        "thumb": "https://phimimg.com/uploads/movies/20261129/phong-thi-nghiem-crunch-phan-6-thumb.webp",
-        "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (11/11)",
-        "total_episodes": "11",
-        "country": "Mỹ",
-        "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn."
     }
 ]
