@@ -1,5 +1,41 @@
 [
     {
+        "name": "Tadeo Jones và Cây Đèn Thần",
+        "year": 2026,
+        "slug": "tad-and-the-magic-lamp",
+        "thumb": "https://phimimg.com/uploads/movies/20261221/tad-and-the-magic-lamp-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261221/tad-and-the-magic-lamp-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Tây Ban Nha",
+        "description": ""
+    },
+    {
+        "name": "Siêu Chó Đạp Gió Đón Lễ",
+        "year": 2025,
+        "slug": "charlie-the-wonderdog",
+        "thumb": "https://phimimg.com/uploads/movies/20261221/charlie-the-wonderdog-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261221/charlie-the-wonderdog-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Canada",
+        "description": "Charlie – chú chó cưng đáng yêu của Danny – bất ngờ bị người ngoài hành tinh bắt cóc và trao cho những siêu năng lực đặc biệt. Nhưng Charlie không phải là “siêu thú” duy nhất trong khu phố khi Puddy – chú mèo tinh quái nhà bên – cũng sở hữu những năng lực phi thường. Cuộc đối đầu giữa hai “siêu thú” mở ra hàng loạt tình huống hài hước, bất ngờ và đầy thú vị, đồng thời mang đến những khoảnh khắc đáng yêu về tình bạn, tình cảm gia đình và tình yêu dành cho các loài vật. Liệu Charlie có thể làm chủ sức mạnh mới và vượt qua những thử thách đang chờ đợi phía trước?"
+    },
+    {
+        "name": "Đóa Hoa Cuối Cùng",
+        "year": 2025,
+        "slug": "the-last-blossom-housenka",
+        "thumb": "https://phimimg.com/uploads/movies/20261221/the-last-blossom-housenka-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261221/the-last-blossom-housenka-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Nhật Bản",
+        "description": "Một tù nhân già đang thụ án chung thân chờ đợi cái chết cô độc trong biệt giam — cho đến khi một giọng nói cất lên. Đó là của Housenka, một bông hoa phượng tiên (balsam) biết nói như con người. Qua những \"cuộc trò chuyện\", ông lão hồi tưởng về cuộc đời mình."
+    },
+    {
         "name": "Thám Tử Ray Gunn",
         "year": 2026,
         "slug": "tham-tu-ray-gunn",
@@ -322,41 +358,5 @@
         "total_episodes": "1",
         "country": "Âu Mỹ",
         "description": "Trại tâm thần Arkham đã bị phá hủy, và tất cả tù nhân của nó đã được thả tự do khắp thành phố Gotham. Khi Batman chạy đua để bắt giữ một số kẻ thù nguy hiểm nhất của mình, anh ta bị đẩy đến giới hạn về thể chất và tinh thần, và bước vào cuộc đối đầu cuối cùng với một mối đe dọa mới: người đàn ông có tên là Bane!"
-    },
-    {
-        "name": "Câu Chuyện Đồ Chơi 5",
-        "year": 2026,
-        "slug": "cau-chuyen-do-choi-5",
-        "thumb": "https://phimimg.com/uploads/movies/20260818/cau-chuyen-do-choi-5-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260818/cau-chuyen-do-choi-5-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Khi Bonnie được tặng chiếc máy tính bảng Lilypad và dần mê mẩn món đồ chơi mới, Buzz, Woody, Jessie cùng cả nhóm bỗng đứng trước nguy cơ bị lãng quên. Để giành lại giờ chơi, họ phải đối đầu với “đối thủ” hiện đại nhất từ trước đến nay: một màn hình nhỏ nhưng có sức hút quá lớn."
-    },
-    {
-        "name": "Minions & Quái Vật",
-        "year": 2026,
-        "slug": "minions-quai-vat",
-        "thumb": "https://phimimg.com/uploads/movies/20260811/minions-quai-vat-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260811/minions-quai-vat-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Đây là câu chuyện có thật, đầy náo nhiệt, lố bịch và vô cùng điên rồ về cách các Minion chinh phục Hollywood, trở thành ngôi sao điện ảnh, rồi đánh mất tất cả, vô tình giải phóng những quái vật ra thế giới và cuối cùng buộc phải sát cánh bên nhau để cứu lấy Trái Đất khỏi chính mớ hỗn loạn mà họ đã gây ra."
-    },
-    {
-        "name": "Cẩm Lý Nhân Gian: Như Nguyện Dĩ Thường",
-        "year": 2026,
-        "slug": "cam-ly-nhan-gian-nhu-nguyen-di-thuong",
-        "thumb": "https://phimimg.com/uploads/movies/20260815/cam-ly-nhan-gian-nhu-nguyen-di-thuong-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260815/cam-ly-nhan-gian-nhu-nguyen-di-thuong-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Cậu em trai Lý Kình bị uế khí ám ngọc xâm nhập, tính mạng ngàn cân treo sợi tóc, người cha Lý Côn lại mất tích một cách kỳ lạ. Trong lúc lâm vào thế đường cùng, thiếu niên Lý Thời — dưới sự dẫn dắt của miếng ngọc bội Côn Bội truyền lại từ gia tộc — đã triệu hồi Cẩm Lý Tiên Lý Lý đến từ Côn Vực. Để đền đáp ơn cứu mạng của tổ tiên họ Lý năm xưa, vị Cẩm Lý Tiên kiêu kỳ, linh hoạt cùng cậu thiếu niên nhân gian kiên định đã cùng nhau sánh bước, dấn thân vào một cuộc phiêu lưu vô cùng hiểm nguy và kịch tính."
     }
 ]

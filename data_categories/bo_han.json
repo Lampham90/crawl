@@ -1,5 +1,17 @@
 [
     {
+        "name": "Năng khiếu",
+        "year": 2026,
+        "slug": "gift",
+        "thumb": "https://phimimg.com/uploads/movies/20261221/gift-thumb-6.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261221/gift-poster-6.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 6",
+        "total_episodes": "12",
+        "country": "Hàn Quốc",
+        "description": "Sau một tai nạn bất ngờ, cựu huấn luyện viên bóng chày chuyên nghiệp Jung Min-yong (Kim Woo-bin) bỗng sở hữu khả năng nhìn thấu tài năng bóng chày tiềm ẩn của người khác chỉ qua một ánh nhìn"
+    },
+    {
         "name": "Cộng Sự Hoàn Hảo (Phần 2)",
         "year": 2026,
         "slug": "cong-su-hoan-hao-phan-2",
@@ -346,17 +358,5 @@
         "total_episodes": "12",
         "country": "Hàn Quốc",
         "description": "Xoay quanh Lee A-ran (Bona), một vận động viên lặn trẻ tuổi phải dừng lại sự nghiệp vì hội chứng sợ nước sau một tai nạn bí ẩn. Khi trở lại ngôi trường cấp 3 ven biển, cô gặp lại Jang Se-jin (Park Seo-ham) — người bạn thơ ấu nắm giữ khả năng đọc được ký ức của người khác thông qua va chạm nước. Cả hai cùng nhau khám phá ra bí mật liên quan đến biến cố năm xưa và hành trình chữa lành tổn thương tâm lý."
-    },
-    {
-        "name": "Yêu một người khác / Yêu Một Người Khác Không Phải Em",
-        "year": 2026,
-        "slug": "yeu-mot-nguoi-khac-yeu-mot-nguoi-khac-khong-phai-em",
-        "thumb": "https://phimimg.com/uploads/movies/20260914/yeu-mot-nguoi-khac-yeu-mot-nguoi-khac-khong-phai-em-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260914/yeu-mot-nguoi-khac-yeu-mot-nguoi-khac-khong-phai-em-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (14/14)",
-        "total_episodes": "14",
-        "country": "Hàn Quốc",
-        "description": "Phim khai thác câu chuyện thực tế và đầy cảm xúc về cặp đôi Namgoong Ho và Lee Mi-do đã gắn bó bên nhau suốt 10 năm. Khi sự quen thuộc dần lấn át những rung động ban đầu và họ đứng trước ngưỡng cửa hôn nhân, mối quan hệ bắt đầu xuất hiện những vết rạn và khoảng cách."
     }
 ]
