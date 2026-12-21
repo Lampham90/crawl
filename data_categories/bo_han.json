@@ -1,5 +1,29 @@
 [
     {
+        "name": "Hoàng Hậu Tái Hôn",
+        "year": 2026,
+        "slug": "hoang-hau-tai-hon",
+        "thumb": "https://phimimg.com/uploads/movies/20261105/hoang-hau-tai-hon-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261105/hoang-hau-tai-hon-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (10/10)",
+        "total_episodes": "10",
+        "country": "Hàn Quốc",
+        "description": "Hoàng hậu Navier là người đứng đầu hoàn hảo của Đông Đế Quốc, cai trị đất nước cùng chồng là Hoàng đế Sovieshu. Tuy nhiên, cuộc sống và ngai vị của cô đảo lộn khi Sovieshu mang về cô hầu gái trốn chạy tên Rashta và sủng ái cô ta đến mức đòi ly hôn Navier. Thay vì gục ngã hay bi lụy, Navier đồng ý ly hôn với một điều kiện: cô được phép tái hôn với Hoàng tử Heinrey quyền lực của Tây Vương Quốc, từ đó bắt đầu hành động lật ngược thế cờ và làm chủ vận mệnh mới của mình."
+    },
+    {
+        "name": "Dâu Tây Ngọt Ngào",
+        "year": 2026,
+        "slug": "dau-tay-ngot-ngao",
+        "thumb": "https://phimimg.com/uploads/movies/20261008/dau-tay-ngot-ngao-phan-1-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261008/dau-tay-ngot-ngao-phan-1-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (10/10)",
+        "total_episodes": "10",
+        "country": "Nhật Bản",
+        "description": "Sau khi mất tất cả sau một đêm, Lee Yubin, một nhà thiết kế không gian người Hàn Quốc từng thành công, đã đến một hòn đảo nhỏ xinh đẹp của Nhật Bản. Tại đây, trên đảo Charo, anh gặp Shirahama Karin, một nữ nông dân kiên cường quyết tâm trồng dâu tây bất chấp căn bệnh bí ẩn của mình. Xuất thân từ hai thế giới khác nhau, cả hai vướng vào một sự hiểu lầm bất ngờ. Trong khi đó, một mối tình khác đang nảy nở trên đảo giữa một cặp đôi trái ngược. Park Kunam, một du khách làm việc kỳ nghỉ, quyết định ở lại sau khi đem lòng yêu Mizuno Mari, một người đọc bài tarot trớ trêu thay lại không thể đoán trước được đường tình duyên của chính mình. Khi họ vượt qua câu chuyện tình yêu của riêng mình, họ trở thành những người giúp đỡ đáng tin cậy cho Yubin và Karin."
+    },
+    {
         "name": "Năng khiếu",
         "year": 2026,
         "slug": "gift",
@@ -34,18 +58,6 @@
         "total_episodes": "15",
         "country": "Hàn Quốc",
         "description": "Lấy bối cảnh ngành giải trí Hàn Quốc giai đoạn 1960–1980, bộ phim theo chân Min-ja (Song Hye Kyo) và Dong-gu (Gong Yoo) từ thuở cơ hàn đến khi dấn thân vào showbiz khốc liệt. Cùng với những người đồng hành đầy tham vọng, họ bất chấp đánh đổi để theo đuổi giấc mơ âm nhạc, ánh hào quang và quyền lực, từng bước định hình nên nền công nghiệp giải trí Hàn Quốc hiện đại."
-    },
-    {
-        "name": "Dấu Vết 2",
-        "year": 2026,
-        "slug": "signal-phan-2",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/signal-phan-2-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/signal-phan-2-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 5",
-        "total_episodes": "24",
-        "country": "Hàn Quốc",
-        "description": "Dấu Vết 2016 sẽ kể câu chuyện về thám tử từ hiện tại và một thám tử từ quá khứ thông qua máy bộ đàm để giải quyết một trường hợp chưa được giải quyết trong thời gian dài. “Signal” được đạo diễn bởi PD Kim Won Seok, người đã chỉ đạo drama “Misaeng” đã gây cơn sốt lớn vào cuối năm ngoái. Biên kịch của phim là tác giả Kim Eun Hee, đã từng viết kịch bản cho những phim như “Sign”, “Ghost”, “Three Days”"
     },
     {
         "name": "Văn Vũ Vương",
@@ -130,6 +142,18 @@
         "total_episodes": "16",
         "country": "Hàn Quốc",
         "description": "Khao khát tự do, cô nàng móc túi số một của Gyeongseong thâm nhập vào chính quyền thực dân Nhật để đánh cắp bí mật, nhưng lại phải lòng con trai của mục tiêu."
+    },
+    {
+        "name": "Dấu Vết 2",
+        "year": 2026,
+        "slug": "signal-phan-2",
+        "thumb": "https://phimimg.com/uploads/movies/20261215/signal-phan-2-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261215/signal-phan-2-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 5",
+        "total_episodes": "24",
+        "country": "Hàn Quốc",
+        "description": "Dấu Vết 2016 sẽ kể câu chuyện về thám tử từ hiện tại và một thám tử từ quá khứ thông qua máy bộ đàm để giải quyết một trường hợp chưa được giải quyết trong thời gian dài. “Signal” được đạo diễn bởi PD Kim Won Seok, người đã chỉ đạo drama “Misaeng” đã gây cơn sốt lớn vào cuối năm ngoái. Biên kịch của phim là tác giả Kim Eun Hee, đã từng viết kịch bản cho những phim như “Sign”, “Ghost”, “Three Days”"
     },
     {
         "name": "Kế Hoạch Của Quỷ Dữ (Phần 3)",
@@ -288,18 +312,6 @@
         "description": "12 thí sinh đối đầu trong các trò chơi trí tuệ, chiến lược và sáng suốt trong 6 đêm 7 ngày. Ai sẽ trở thành người chiến thắng cuối cùng?"
     },
     {
-        "name": "Dâu Tây Ngọt Ngào",
-        "year": 2026,
-        "slug": "dau-tay-ngot-ngao",
-        "thumb": "https://phimimg.com/uploads/movies/20261008/dau-tay-ngot-ngao-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261008/dau-tay-ngot-ngao-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 6",
-        "total_episodes": "10",
-        "country": "Nhật Bản",
-        "description": "Sau khi mất tất cả sau một đêm, Lee Yubin, một nhà thiết kế không gian người Hàn Quốc từng thành công, đã đến một hòn đảo nhỏ xinh đẹp của Nhật Bản. Tại đây, trên đảo Charo, anh gặp Shirahama Karin, một nữ nông dân kiên cường quyết tâm trồng dâu tây bất chấp căn bệnh bí ẩn của mình. Xuất thân từ hai thế giới khác nhau, cả hai vướng vào một sự hiểu lầm bất ngờ. Trong khi đó, một mối tình khác đang nảy nở trên đảo giữa một cặp đôi trái ngược. Park Kunam, một du khách làm việc kỳ nghỉ, quyết định ở lại sau khi đem lòng yêu Mizuno Mari, một người đọc bài tarot trớ trêu thay lại không thể đoán trước được đường tình duyên của chính mình. Khi họ vượt qua câu chuyện tình yêu của riêng mình, họ trở thành những người giúp đỡ đáng tin cậy cho Yubin và Karin."
-    },
-    {
         "name": "Từng Bước Bên Nhau / Tiến Sĩ Yêu Đương",
         "year": 2026,
         "slug": "tung-buoc-ben-nhau-tien-si-yeu-duong",
@@ -346,17 +358,5 @@
         "total_episodes": "6",
         "country": "Hàn Quốc",
         "description": "Giữa miền Viễn Tây mang phong cách steampunk, nơi những kẻ vô pháp, máy móc và thế lực siêu nhiên hoành hành, người cha nọ buộc phải làm quan tòa kiêm đao phủ để bảo vệ gia đình."
-    },
-    {
-        "name": "Chìm Vào Mắt Em (Phần 1)",
-        "year": 2026,
-        "slug": "chim-vao-mat-em-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20260927/chim-vao-mat-em-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260927/chim-vao-mat-em-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (12/12)",
-        "total_episodes": "12",
-        "country": "Hàn Quốc",
-        "description": "Xoay quanh Lee A-ran (Bona), một vận động viên lặn trẻ tuổi phải dừng lại sự nghiệp vì hội chứng sợ nước sau một tai nạn bí ẩn. Khi trở lại ngôi trường cấp 3 ven biển, cô gặp lại Jang Se-jin (Park Seo-ham) — người bạn thơ ấu nắm giữ khả năng đọc được ký ức của người khác thông qua va chạm nước. Cả hai cùng nhau khám phá ra bí mật liên quan đến biến cố năm xưa và hành trình chữa lành tổn thương tâm lý."
     }
 ]

@@ -1,29 +1,5 @@
 [
     {
-        "name": "Rìu Vàng",
-        "year": 2026,
-        "slug": "golden-axe",
-        "thumb": "https://phimimg.com/uploads/movies/20261221/golden-axe-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261221/golden-axe-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Nhật Bản",
-        "description": ""
-    },
-    {
-        "name": "Chiến Tranh Giữa Các Vì Sao: Visions Giới Thiệu – Jedi Thứ Chín",
-        "year": 2026,
-        "slug": "star-wars-visions-presents-the-ninth-jedi",
-        "thumb": "https://phimimg.com/uploads/movies/20261221/star-wars-visions-presents-the-ninth-jedi-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261221/star-wars-visions-presents-the-ninth-jedi-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Nhật Bản",
-        "description": "Kara cùng phi hành đoàn Jedi hỗn tạp của mình lên đường tìm kiếm những Jedi xứng đáng để chiến đấu chống lại một lãnh chúa chiến tranh ngày càng hùng mạnh."
-    },
-    {
         "name": "Chú Gấu Ted: Bản Hoạt Hình",
         "year": 2026,
         "slug": "ted-the-animated-series",
@@ -46,6 +22,42 @@
         "total_episodes": "10",
         "country": "Mỹ",
         "description": "Trên con tàu chở phế liệu băng qua thiên hà, những thuyền viên lập dị một màu phải truy tìm Kẻ Mạo Danh đang trà trộn trong hàng ngũ. Nếu không vạch mặt nó kịp thời, cả phi hành đoàn sẽ lần lượt trở thành nạn nhân trong âm mưu hiểm độc giữa không gian."
+    },
+    {
+        "name": "Lãnh Địa Tử Chiến (Phần 2)",
+        "year": 2026,
+        "slug": "lanh-dia-tu-chien-phan-2",
+        "thumb": "https://phimimg.com/uploads/movies/20260921/lanh-dia-tu-chien-phan-2-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20260921/lanh-dia-tu-chien-phan-2-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (10/10)",
+        "total_episodes": "10",
+        "country": "Âu Mỹ",
+        "description": "Sau những biến động và cuộc chiến đẫm máu ở mùa đầu tiên, gia đình tội phạm quyền lực nhà Harrigan bước sang mùa 2 trong tình trạng rạn nứt nghiêm trọng. Sức ép đè nặng khi các thành viên bắt đầu đối đầu lẫn nhau, đứng trước nguy cơ xảy ra một cuộc nội chiến thực sự."
+    },
+    {
+        "name": "Rìu Vàng",
+        "year": 2026,
+        "slug": "golden-axe",
+        "thumb": "https://phimimg.com/uploads/movies/20261221/golden-axe-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261221/golden-axe-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (10/10)",
+        "total_episodes": "10",
+        "country": "Nhật Bản",
+        "description": ""
+    },
+    {
+        "name": "Chiến Tranh Giữa Các Vì Sao: Visions Giới Thiệu – Jedi Thứ Chín",
+        "year": 2026,
+        "slug": "star-wars-visions-presents-the-ninth-jedi",
+        "thumb": "https://phimimg.com/uploads/movies/20261221/star-wars-visions-presents-the-ninth-jedi-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261221/star-wars-visions-presents-the-ninth-jedi-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (8/8)",
+        "total_episodes": "8",
+        "country": "Nhật Bản",
+        "description": "Kara cùng phi hành đoàn Jedi hỗn tạp của mình lên đường tìm kiếm những Jedi xứng đáng để chiến đấu chống lại một lãnh chúa chiến tranh ngày càng hùng mạnh."
     },
     {
         "name": "Star Wars: Chuyện Chưa Kể từ Thế Giới Ngầm",
@@ -346,17 +358,5 @@
         "total_episodes": "6",
         "country": "Anh",
         "description": "Những ấn tượng ban đầu vội vàng dần hóa sâu đậm giữa Elizabeth Bennet và ngài Darcy trong bản chuyển thể vừa trung thành vừa tươi mới từ cuốn tiểu thuyết kinh điển."
-    },
-    {
-        "name": "Bóng Ma Báo Thù",
-        "year": 2026,
-        "slug": "bong-ma-bao-thu",
-        "thumb": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (9/9)",
-        "total_episodes": "9",
-        "country": "Âu Mỹ",
-        "description": "Bộ phim xoay quanh Etta Tiger Jonze, một cô gái trẻ tuổi thông minh, đầy năng động lớn lên trong một gia đình có bề ngoài bình thường, đột ngột chứng kiến toàn bộ người thân bị sát hại dã man trong một phi vụ buôn lậu thất bại. Thay vì chạy trốn, cô lao thẳng vào thế giới ngầm với một mục tiêu duy nhất: trả thù tất cả những kẻ đã giết gia đình mình. Từ một cô gái bình thường, Etta biến mình thành tay săn mồi lạnh lùng, đầy quyết tâm trong hành trình báo thù đẫm máu. Với nhịp phim nhanh, căng thẳng, hành động dữ dội cùng lối kể chuyện đen tối và đầy twist, M.I.A. đã khắc họa hành trình từ nạn nhân thành tay săn mồi của một cô gái trẻ đầy thành công và hứa hẹn là bộ phim không thể bỏ qua với các tín đồ điện ảnh."
     }
 ]
