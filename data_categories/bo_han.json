@@ -1,5 +1,41 @@
 [
     {
+        "name": "Con Đường Xanh",
+        "year": 2026,
+        "slug": "con-duong-xanh",
+        "thumb": "https://phimimg.com/uploads/movies/20261222/con-duong-buon-dau-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261222/con-duong-buon-dau-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (8/8)",
+        "total_episodes": "8",
+        "country": "Hàn Quốc",
+        "description": "Hai điều tra viên hợp sức khi những vụ án mạng dã man và các thông điệp bí ẩn xuất hiện ở hai quốc gia – nhưng sự thật chết người lại đang lẩn khuất gần họ đến mức đáng sợ."
+    },
+    {
+        "name": "Học Tài Thi Hộ",
+        "year": 2026,
+        "slug": "the-substitute",
+        "thumb": "https://phimimg.com/uploads/movies/20261205/the-substitute-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261205/the-substitute-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (10/10)",
+        "total_episodes": "10",
+        "country": "Hàn Quốc",
+        "description": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives"
+    },
+    {
+        "name": "Mật Vụ Thư Ký",
+        "year": 2026,
+        "slug": "mat-vu-thu-ky",
+        "thumb": "https://phimimg.com/uploads/movies/20261222/mat-vu-thu-ky-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261222/mat-vu-thu-ky-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (12/12)",
+        "total_episodes": "12",
+        "country": "Hàn Quốc",
+        "description": "Câu chuyện xoay quanh Yoon Yi-jun, người thừa kế kiêu ngạo nhưng cô độc của tập đoàn Taekang, bất ngờ trở thành nghi phạm số một trong vụ sát hại thư ký riêng. Để điều tra sự thật, cựu đặc nhiệm Kang Jae-hee đã cải trang thành nam giới, thâm nhập vào tập đoàn dưới thân phận thư ký kiêm vệ sĩ thân cận của Yi-jun. Từ những tình huống dở khóc dở cười khi che giấu thân phận, cả hai dần nảy sinh tình cảm giữa vòng xoáy âm mưu gia tộc."
+    },
+    {
         "name": "Trò Chơi Bắt Cóc",
         "year": 2026,
         "slug": "tro-choi-bat-coc",
@@ -322,41 +358,5 @@
         "total_episodes": "12",
         "country": "Hàn Quốc",
         "description": "12 thí sinh đối đầu trong các trò chơi trí tuệ, chiến lược và sáng suốt trong 6 đêm 7 ngày. Ai sẽ trở thành người chiến thắng cuối cùng?"
-    },
-    {
-        "name": "Từng Bước Bên Nhau / Tiến Sĩ Yêu Đương",
-        "year": 2026,
-        "slug": "tung-buoc-ben-nhau-tien-si-yeu-duong",
-        "thumb": "https://phimimg.com/uploads/movies/20261007/tung-buoc-ben-nhau-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261007/tung-buoc-ben-nhau-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (12/12)",
-        "total_episodes": "12",
-        "country": "Hàn Quốc",
-        "description": "Min jae từng là vận động viên bơi lội thời trung học, cho đến khi bệnh tật khiến anh mất đi một chân. Giờ đây là nghiên cứu sinh tiến sĩ ngành người máy, anh tỏ ra là một người không màng thế sự—nhưng vẫn còn đó một khao khát giản đơn, nhức nhối: được yêu. Anh suy nghĩ quá nhiều và sợ bị tổn thương, cho đến một ngày, đúng người xuất hiện. Yujin đã từ bỏ chuyên ngành thời trang, lạc lối không có phương hướng rõ ràng, cho đến khi Minjae mở ra trước mắt cô thế giới người máy—và một giấc mơ mới. Mọi thứ về nó đều xa lạ và khó khăn, nhưng tình cảm cô dành cho anh chưa bao giờ dao động. Tia lửa ngay từ cái nhìn đầu tiên làm xáo trộn phòng thí nghiệm yên tĩnh, và sự theo đuổi không sợ hãi của Yujin đã phá vỡ lớp vỏ bọc bảo vệ trái tim Minjae. Dần dần, cả hai xích lại gần nhau hơn. Rắc rối và khó đoán hơn bất kỳ cỗ máy nào, một mối tình lãng mạn bắt đầu—mãnh liệt, ngọt ngào đắng cay và dịu dàng."
-    },
-    {
-        "name": "Chuyện Tình Rung Cảm",
-        "year": 2026,
-        "slug": "chuyen-tinh-rung-cam",
-        "thumb": "https://phimimg.com/uploads/movies/20261016/chuyen-tinh-rung-cam-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261016/chuyen-tinh-rung-cam-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Hàn Quốc",
-        "description": "Một nhân viên tiếp thị mang quan niệm truyền thống về tình yêu và hôn nhân nay phải chật vật tìm tiếng nói chung khi vướng vào mối quan hệ với vị CEO của một công ty sản xuất đồ chơi người lớn — người sở hữu những hệ giá trị hoàn toàn trái ngược."
-    },
-    {
-        "name": "Bass X Machina",
-        "year": 2026,
-        "slug": "bass-x-machina",
-        "thumb": "https://phimimg.com/uploads/movies/20261104/bass-x-machina-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261104/bass-x-machina-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Hàn Quốc",
-        "description": "Giữa miền Viễn Tây mang phong cách steampunk, nơi những kẻ vô pháp, máy móc và thế lực siêu nhiên hoành hành, người cha nọ buộc phải làm quan tòa kiêm đao phủ để bảo vệ gia đình."
     }
 ]
