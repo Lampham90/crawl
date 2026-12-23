@@ -1,5 +1,17 @@
 [
     {
+        "name": "Hành Trình Đến Gyeongju",
+        "year": 2026,
+        "slug": "hanh-trinh-den-gyeongju",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/hanh-trinh-den-gyeongju-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/hanh-trinh-den-gyeongju-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
         "name": "Bài Trùng Phá Án",
         "year": 2026,
         "slug": "bai-trung-pha-an",
@@ -331,17 +343,6 @@
         "slug": "khong-con-chung-ta",
         "thumb": "https://phimimg.com/upload/vod/20260510-1/ce11fe85306b3e67e74d2eeb68b86623.jpg",
         "poster": "https://phimimg.com/upload/vod/20260510-1/da9de1bb88783ed3479eb38cf4cf08a5.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Thế giới của tình yêu",
-        "year": 2025,
-        "slug": "the-gioi-cua-tinh-yeu",
-        "thumb": "https://phimimg.com/upload/vod/20260504-1/4f996391b61473cca358ca23813833de.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260504-1/eaf5b3393723e11e097174af2afb36ef.jpg",
         "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",

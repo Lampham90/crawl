@@ -1,5 +1,77 @@
 [
     {
+        "name": "Chuyện Hai Thành Phố",
+        "year": 2026,
+        "slug": "chuyen-hai-thanh-pho",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/chuyen-hai-thanh-pho-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/chuyen-hai-thanh-pho-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Phản Bội",
+        "year": 2026,
+        "slug": "phan-boi-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/phan-boi-2026-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/phan-boi-2026-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Không Hợp Nơi Công Sở",
+        "year": 2026,
+        "slug": "khong-hop-noi-cong-so",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/khong-hop-noi-cong-so-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/khong-hop-noi-cong-so-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (9/9)",
+        "total_episodes": "9",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Huyền Thoại Vĩ Đại",
+        "year": 2026,
+        "slug": "huyen-thoai-vi-dai",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/huyen-thoai-vi-dai-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/huyen-thoai-vi-dai-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (8/8)",
+        "total_episodes": "8",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Malcolm Ở Giữa: Cuộc Đời Vẫn Bất Công",
+        "year": 2026,
+        "slug": "malcolm-o-giua-cuoc-doi-van-bat-cong",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/malcolm-o-giua-cuoc-doi-van-bat-cong-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/malcolm-o-giua-cuoc-doi-van-bat-cong-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Gia Tài",
+        "year": 2026,
+        "slug": "gia-tai-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/gia-tai-2026-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/gia-tai-2026-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Anh",
+        "description": ""
+    },
+    {
         "name": "Quý Bà",
         "year": 2026,
         "slug": "quy-ba",
@@ -286,77 +358,5 @@
         "total_episodes": "8",
         "country": "Anh",
         "description": "Diễn viên đạt nhiều giải thưởng và nhà thám hiểm yếu tim Eugene Levy bước ra khỏi vùng an toàn của mình và dấn thân vào chuyến du hành kỳ thú đến những điểm du lịch xinh đẹp và hấp dẫn nhất thế giới."
-    },
-    {
-        "name": "Những Người Bạn Hay Cười (Phần 3)",
-        "year": 2025,
-        "slug": "smiling-friends-phan-3",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/smiling-friends-phan-3-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/smiling-friends-phan-3-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Mỹ",
-        "description": "Pim và Charlie là hai nhân viên của một công ty nhỏ chuyên mang lại niềm vui và nụ cười cho khách hàng. Trong một thế giới đầy màu sắc nhưng vô cùng kỳ quặc, họ liên tục gặp phải những tình huống oái oăm, những nhân vật lập dị và các nhiệm vụ tưởng chừng đơn giản nhưng lại trở nên hỗn loạn, tạo nên những câu chuyện hài hước đầy châm biếm."
-    },
-    {
-        "name": "Tác Dụng Phụ Phổ Biến (Phần 1)",
-        "year": 2025,
-        "slug": "common-side-effects-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/common-side-effects-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/common-side-effects-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Mỹ",
-        "description": "Hai người bạn cũ Marshall và Frances phát hiện một loại nấm kỳ diệu có khả năng chữa khỏi mọi bệnh tật. Tuy nhiên, khám phá mang tính cách mạng này khiến họ trở thành mục tiêu của các tập đoàn dược phẩm và những thế lực quyền lực trong chính phủ. Cả hai phải tìm cách sinh tồn, vạch trần âm mưu đen tối và bảo vệ phương thuốc có thể thay đổi vận mệnh nhân loại."
-    },
-    {
-        "name": "Haha, Mấy Gã Hề",
-        "year": 2025,
-        "slug": "haha-you-clowns",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/haha-you-clowns-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/haha-you-clowns-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (10/10)",
-        "total_episodes": "10",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Ông Trùm Giang Hồ (Phần 4)",
-        "year": 2026,
-        "slug": "ong-trum-giang-ho-phan-4",
-        "thumb": "https://phimimg.com/uploads/movies/20261103/ong-trum-giang-ho-phan-4-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261103/ong-trum-giang-ho-phan-4-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 9",
-        "total_episodes": "10",
-        "country": "Âu Mỹ",
-        "description": "Sau khi ra tù, thủ lĩnh mafia Dwight \"The General\" Manfredi bị đày đến Tulsa, Oklahoma, nơi hắn xây dựng một đế chế tội phạm mới với một nhóm gồm những nhân vật không có khả năng."
-    },
-    {
-        "name": "Kẻ Tạo Mưa",
-        "year": 2025,
-        "slug": "ke-tao-mua",
-        "thumb": "https://phimimg.com/upload/vod/20250817-1/a733015464129847b78b3e33bee338d5.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250817-1/f7ee0ea91cc73cbdeb8de822128fe048.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 18",
-        "total_episodes": "18",
-        "country": "Âu Mỹ",
-        "description": "Vừa tốt nghiệp trường luật, Rudy Baylor phải đối mặt với hai đối thủ nặng ký: “con sư tử tòa án” lão luyện Leo Drummond và cả bạn gái cũ thời đại học, Sarah. Cùng với ông thầy “máu mặt” Bruiser và anh chàng phụ tá luật vụ luộm thuộm Deck, Rudy bất ngờ lật mở hai âm mưu đen tối có mối liên hệ với nhau — tất cả xoay quanh cái chết bí ẩn của con trai khách hàng họ đang đại diện."
-    },
-    {
-        "name": "Kéo Búa Mìn / Rock Paper Landmine / Glico",
-        "year": 2026,
-        "slug": "rock-paper-landmines",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/rock-paper-landmines-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/rock-paper-landmines-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Nhật Bản",
-        "description": "Imoriya Mato (do Mori Nana thủ vai trong bản phim) là nữ sinh trung học có vẻ ngoài vô tư, hời hợt nhưng sở hữu khả năng quan sát, suy luận logic và chiến thuật sắc bén. Bạn thân của cô là Kōda Kazahi / Fūka (do Makita Aju thủ vai) luôn đồng hành cùng cô."
     }
 ]
