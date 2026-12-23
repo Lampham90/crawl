@@ -1,5 +1,41 @@
 [
     {
+        "name": "Quý Bà",
+        "year": 2026,
+        "slug": "quy-ba",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/quy-ba-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/quy-ba-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Đánh Cắp",
+        "year": 2026,
+        "slug": "danh-cap-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/danh-cap-2026-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/danh-cap-2026-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Nông Trại Phù Thủy",
+        "year": 2026,
+        "slug": "nong-trai-phu-thuy",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/nong-trai-phu-thuy-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/nong-trai-phu-thuy-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (4/4)",
+        "total_episodes": "4",
+        "country": "Anh",
+        "description": ""
+    },
+    {
         "name": "Chú Gấu Ted: Bản Hoạt Hình",
         "year": 2026,
         "slug": "ted-the-animated-series",
@@ -322,41 +358,5 @@
         "total_episodes": "6",
         "country": "Nhật Bản",
         "description": "Imoriya Mato (do Mori Nana thủ vai trong bản phim) là nữ sinh trung học có vẻ ngoài vô tư, hời hợt nhưng sở hữu khả năng quan sát, suy luận logic và chiến thuật sắc bén. Bạn thân của cô là Kōda Kazahi / Fūka (do Makita Aju thủ vai) luôn đồng hành cùng cô."
-    },
-    {
-        "name": "Hành Tinh Màu Xanh Dương III",
-        "year": 2026,
-        "slug": "blue-planet-iii",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/blue-planet-iii-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/blue-planet-iii-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Anh",
-        "description": "\"Hành Tinh Màu Xanh Dương III\" là tên tiếng Việt của loạt phim tài liệu thiên nhiên nổi tiếng Blue Planet III (ra mắt tháng 11/2026) do BBC sản xuất và Sir David Attenborough thuyết minh."
-    },
-    {
-        "name": "Truy Tìm Công Lý / Thám Tử Neagley",
-        "year": 2026,
-        "slug": "truy-tim-cong-ly-tham-tu-neagley",
-        "thumb": "https://phimimg.com/uploads/movies/20260920/truy-tim-cong-ly-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260920/truy-tim-cong-ly-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (13/13)",
-        "total_episodes": "13",
-        "country": "Âu Mỹ",
-        "description": "Frances Neagley là một điều tra viên tư nhân tại Chicago và là cựu đồng nghiệp quân ngũ của Jack Reacher trong Đơn vị Điều tra Đặc biệt 110 của Lục quân. Khi nhận được tin một người bạn thân thiết, yêu quý từ quá khứ của mình bị sát hại trong một vụ tai nạn đầy nghi vấn, cô quyết tâm bằng mọi giá phải đòi lại công lý."
-    },
-    {
-        "name": "Kiêu hãnh và định kiến",
-        "year": 2026,
-        "slug": "pride-and-prejudice",
-        "thumb": "https://phimimg.com/uploads/movies/20261205/pride-and-prejudice-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261205/pride-and-prejudice-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Anh",
-        "description": "Những ấn tượng ban đầu vội vàng dần hóa sâu đậm giữa Elizabeth Bennet và ngài Darcy trong bản chuyển thể vừa trung thành vừa tươi mới từ cuốn tiểu thuyết kinh điển."
     }
 ]

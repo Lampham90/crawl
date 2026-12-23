@@ -1,5 +1,17 @@
 [
     {
+        "name": "Mèo Đội Mũ",
+        "year": 2026,
+        "slug": "meo-doi-mu",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/meo-doi-mu-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/meo-doi-mu-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": ""
+    },
+    {
         "name": "Tadeo Jones và Cây Đèn Thần",
         "year": 2026,
         "slug": "tad-and-the-magic-lamp",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Trung Quốc",
         "description": "Giữa một khung cảnh triều đình nhà Tống rối ren, giang hồ nổi sóng, một vị thiếu hiệp Lạc Hàn lại chọn cách ẩn cư ở nơi biên thùy hẻo lánh để an phận thủ thường, chỉ 3 năm 1 lần đến với kinh thành thăm bạn và gửi cho anh ta – Dịch Liễm vài phương thuốc quý. Nhưng chuyến đi lần này thì đã xảy ra những biến cố không ngờ tới. Dịch Liễm vị cuốn vào một âm mưu trộm bạc to lớn, mà để cứu bằng hữu nên Lạc Hàn đã phải ra tay và lâm vào cuộc chiến tàn khốc ấy, bởi xung quanh họ và những kẻ chủ mưu thì có các thế lực giang hồ và cả triều đình nữa, mọi thứ ngày trở nên hỗn tạp và khó lường hơn bao giờ hết. Bên cạnh đôi bạn thân, bộ phim cũng khắc họa quá trình sinh trưởng và chiến đấu của những vị đại hiệp trượng nghĩa như nữ hiệp Kinh Tam Nương hay đại hiệp Cảnh Thương Hoài, nhưng cũng không thể thiếu vị thống lĩnh quân triều đình Đề Kỵ Viên Thần Long, người mà gần như xuất hiện với hai tư thế khác nhau và cũng chính là đối thủ cuối cùng trong trận chiến của Lạc Hàn sau này."
-    },
-    {
-        "name": "Batman: Sự Sụp Đổ Của Hiệp Sĩ - Phần 1",
-        "year": 2026,
-        "slug": "batman-su-sup-do-cua-hiep-si-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20260828/batman-su-sup-do-cua-hiep-si-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260828/batman-su-sup-do-cua-hiep-si-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Trại tâm thần Arkham đã bị phá hủy, và tất cả tù nhân của nó đã được thả tự do khắp thành phố Gotham. Khi Batman chạy đua để bắt giữ một số kẻ thù nguy hiểm nhất của mình, anh ta bị đẩy đến giới hạn về thể chất và tinh thần, và bước vào cuộc đối đầu cuối cùng với một mối đe dọa mới: người đàn ông có tên là Bane!"
     }
 ]
