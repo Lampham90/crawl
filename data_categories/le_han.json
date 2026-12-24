@@ -1,5 +1,29 @@
 [
     {
+        "name": "Giết Thời Gian",
+        "year": 2026,
+        "slug": "giet-thoi-gian",
+        "thumb": "https://phimimg.com/uploads/movies/20261224/giet-thoi-gian-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261224/giet-thoi-gian-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
+        "name": "Người Và Thịt",
+        "year": 2025,
+        "slug": "nguoi-va-thit",
+        "thumb": "https://phimimg.com/uploads/movies/20261224/nguoi-va-thit-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261224/nguoi-va-thit-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
         "name": "Hành Trình Đến Gyeongju",
         "year": 2026,
         "slug": "hanh-trinh-den-gyeongju",
@@ -321,28 +345,6 @@
         "slug": "pavane",
         "thumb": "https://phimimg.com/upload/vod/20260221-1/b6fa0c0a854979a81d70e56151864524.jpg",
         "poster": "https://phimimg.com/upload/vod/20260221-1/097e24d0eb1fbf44d87d6c1a9c25a47a.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Dính 'Thính' Là Yêu",
-        "year": 2025,
-        "slug": "dinh-thinh-la-yeu",
-        "thumb": "https://phimimg.com/upload/vod/20250629-1/8f05a55f565c4540bbad93904a89f954.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250629-1/a1550769d6e726d9afe2c579f7bc4494.jpg",
-        "sub_type": "Vietsub + Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Không Còn Chúng Ta",
-        "year": 2025,
-        "slug": "khong-con-chung-ta",
-        "thumb": "https://phimimg.com/upload/vod/20260510-1/ce11fe85306b3e67e74d2eeb68b86623.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260510-1/da9de1bb88783ed3479eb38cf4cf08a5.jpg",
         "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",
