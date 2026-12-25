@@ -1,5 +1,17 @@
 [
     {
+        "name": "Nghỉ Hè Sợ Nghỉ Hưu",
+        "year": 2026,
+        "slug": "nghi-he-so-nghi-huu",
+        "thumb": "https://phimimg.com/uploads/movies/20261226/nghi-he-so-nghi-huu-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261226/nghi-he-so-nghi-huu-poster-2.webp",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Việt Nam",
+        "description": "Phim Nghỉ Hè Sợ Nghỉ Hưu xoay quanh người cháu trai thuộc thế hệ Z và người ông là cựu chiến binh, từng tham gia chiến đấu bảo vệ Tổ quốc. Huỳnh Lập tạo nên sự đối lập giữa hai ông cháu khi xây dựng một bên là vẻ hiện đại, thời thượng đặc trưng của người trẻ và một bên là nét truyền thống, nghiêm nghị của người đi trước."
+    },
+    {
         "name": "Ngọc Nữ Báo Thù",
         "year": 2026,
         "slug": "ngoc-nu-bao-thu",
@@ -346,17 +358,5 @@
         "total_episodes": "8",
         "country": "Trung Quốc",
         "description": "Câu chuyện kể về ba chị em lớn lên trong thành cổ Kashgar, đối mặt với những khó khăn trong cuộc sống, trưởng thành từ sự va chạm giữa truyền thống và hiện đại, cùng nhau vượt qua bão tố cuộc đời, dùng tình yêu thương và hơi ấm để chữa lành cho nhau và bắt đầu lại cuộc sống của mình."
-    },
-    {
-        "name": "Em Sẽ Khử Anh",
-        "year": 2025,
-        "slug": "em-se-khu-anh",
-        "thumb": "https://phimimg.com/upload/vod/20251209-1/ba3c483bc32c9dfb6e3ba2732bf4875a.jpg",
-        "poster": "https://phimimg.com/upload/vod/20251209-1/de19f1954904beeef2e80e0c1231ea65.jpg",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Jennifer Lawrence vào vai Grace, một người mẹ trẻ rơi vào trầm cảm sau sinh và rối loạn lưỡng cực, khi hôn nhân cùng Robert Pattinson dần biến thành địa ngục."
     }
 ]

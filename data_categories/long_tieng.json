@@ -1,5 +1,17 @@
 [
     {
+        "name": "Nghỉ Hè Sợ Nghỉ Hưu",
+        "year": 2026,
+        "slug": "nghi-he-so-nghi-huu",
+        "thumb": "https://phimimg.com/uploads/movies/20261226/nghi-he-so-nghi-huu-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261226/nghi-he-so-nghi-huu-poster-2.webp",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Việt Nam",
+        "description": "Phim Nghỉ Hè Sợ Nghỉ Hưu xoay quanh người cháu trai thuộc thế hệ Z và người ông là cựu chiến binh, từng tham gia chiến đấu bảo vệ Tổ quốc. Huỳnh Lập tạo nên sự đối lập giữa hai ông cháu khi xây dựng một bên là vẻ hiện đại, thời thượng đặc trưng của người trẻ và một bên là nét truyền thống, nghiêm nghị của người đi trước."
+    },
+    {
         "name": "Hiệp Sĩ Mặt Nạ MY-TH: Huyền Thoại 12 Con Giáp",
         "year": 2026,
         "slug": "hiep-si-mat-na-my-th-huyen-thoai-12-con-giap",
@@ -346,17 +358,5 @@
         "total_episodes": "2",
         "country": "Âu Mỹ",
         "description": "Băng Mũ Rơm ra khơi trong phần đặc biệt hai tập này của LEGO! Cùng Luffy, Nami, Usopp và cả băng bước vào hành trình phiêu lưu kỳ thú, được tái hiện hoàn toàn bằng từng viên gạch."
-    },
-    {
-        "name": "Ván Cờ Hôn Nhân",
-        "year": 2026,
-        "slug": "van-co-hon-nhan",
-        "thumb": "https://phimimg.com/uploads/movies/20260929/van-co-hon-nhan-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260929/van-co-hon-nhan-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (25/25)",
-        "total_episodes": "25",
-        "country": "Trung Quốc",
-        "description": "Khương Hạnh Như là người phụ nữ hiền lành, hết lòng vì gia đình nhưng lại bị chồng và bạn thân phản bội. Sau một tai nạn nghiêm trọng, cô tỉnh dậy và phát hiện mình đang ở thời điểm trước khi bi kịch xảy ra, như thể đã nhìn thấy tương lai qua một giấc mơ tiên tri. Quyết tâm thay đổi số phận, Hạnh Như lên kế hoạch vạch trần những kẻ phản bội và giành lại cuộc đời mình. Nhờ biết trước các biến cố và nỗ lực không ngừng, cô dần khẳng định năng lực trong ngành quảng cáo. Đồng hành cùng cấp trên Diệp Gia Khiêm, Hạnh Như tìm thấy tình yêu mới và cùng các nữ đồng nghiệp xây dựng \"Binh đoàn hồng\", tạo nên nhiều chiến dịch quảng cáo thành công và ý nghĩa."
     }
 ]

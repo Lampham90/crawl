@@ -1,5 +1,17 @@
 [
     {
+        "name": "Mối Tình Công Sở",
+        "year": 2026,
+        "slug": "moi-tinh-cong-so",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/moi-tinh-cong-so-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/moi-tinh-cong-so-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 10",
+        "total_episodes": "12",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
         "name": "Tantara: Chậm Mà Mãnh Liệt",
         "year": 2026,
         "slug": "tantara",
@@ -346,17 +358,5 @@
         "total_episodes": "4",
         "country": "Hàn Quốc",
         "description": "Bạn Học Ma Cà Rồng (Francesca Next Door) theo chân nàng ma cà rồng Pi Na Young từ Romania đến Hàn Quốc và cố gắng che giấu thân phận để sống như một nữ sinh bình thường. Tại trường mới, cô gặp Jang U Ju, lớp trưởng gương mẫu được giao nhiệm vụ giúp cô hòa nhập. Khi cả hai dần nảy sinh tình cảm, Na Young phải đối mặt với những xung đột giữa tình yêu đầu đời và bản năng ma cà rồng."
-    },
-    {
-        "name": "Kế Hoạch Của Quỷ Dữ (Phần 2)",
-        "year": 2025,
-        "slug": "ke-hoach-cua-quy-du-phan-2",
-        "thumb": "https://phimimg.com/upload/vod/20250508-1/68f8403fbb61eef00c848e6ae9f8ddcd.jpg",
-        "poster": "https://phimimg.com/uploads/movies/20261112/ke-hoach-cua-quy-du-phan-2-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Hoàn Tất (12/12)",
-        "total_episodes": "12",
-        "country": "Hàn Quốc",
-        "description": "12 thí sinh đối đầu trong các trò chơi trí tuệ, chiến lược và sáng suốt trong 6 đêm 7 ngày. Ai sẽ trở thành người chiến thắng cuối cùng?"
     }
 ]
