@@ -1,5 +1,41 @@
 [
     {
+        "name": "Bouchra",
+        "year": 2026,
+        "slug": "bouchra",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/bouchra-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/bouchra-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Một bộ phim siêu cấp tiến",
+        "year": 2026,
+        "slug": "a-super-progressive-movie",
+        "thumb": "https://phimimg.com/uploads/movies/20261224/a-super-progressive-movie-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261224/a-super-progressive-movie-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Úc",
+        "description": ""
+    },
+    {
+        "name": "Ma Pháp Thiếu Nữ Madoka Magica: Walpurgisnacht Trỗi Dậy",
+        "year": 2026,
+        "slug": "puella-magi-madoka-magica",
+        "thumb": "https://phimimg.com/uploads/movies/20261224/puella-magi-madoka-magica-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261224/puella-magi-madoka-magica-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Nhật Bản",
+        "description": "Sau các sự kiện của Rebellion, thế giới dường như đang ở trạng thái cân bằng — nhưng sự bình yên đó rất mong manh. Khi một mối đe dọa mới liên quan đến Walpurgisnacht xuất hiện, Homura Akemi buộc phải đối mặt với hậu quả của những lựa chọn của mình và tự hỏi bản thân sẵn sàng đi xa đến đâu để bảo vệ Madoka."
+    },
+    {
         "name": "Mèo Đội Mũ",
         "year": 2026,
         "slug": "meo-doi-mu",
@@ -322,41 +358,5 @@
         "total_episodes": "1",
         "country": "Nhật Bản",
         "description": "Cốt truyện của phần phim khởi đầu từ sự xuất hiện của những tờ tiền giả trên thị trường, nhanh chóng biến một cuộc điều tra tội phạm thông thường thành mối đe dọa an ninh trên quy mô toàn quốc. Để truy tìm nguồn gốc dòng tiền bất hợp pháp, Conan Edogawa cùng các đồng đội đã di chuyển tới Cục In tiền Quốc gia tại Nagano. Những manh mối thu thập được tiếp tục đưa Conan và thám tử trung học Heiji Hattori tiến về Osaka, nơi nghi vấn là đại bản doanh sản xuất tiền giả."
-    },
-    {
-        "name": "Thế Giới Hoàn Mỹ Movie: Cửu Kiếp Phần Thiên",
-        "year": 2026,
-        "slug": "the-gioi-hoan-my-movie-cuu-kiep-phan-thien",
-        "thumb": "https://phimimg.com/uploads/movies/20260809/the-gioi-hoan-my-movie-cuu-kiep-phan-thien-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260809/the-gioi-hoan-my-movie-cuu-kiep-phan-thien-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Câu chuyện xoay quanh trận đại chiến cuối cùng của Kỷ Nguyên Tiên Cổ. Tổ Tế Linh Liễu Thần đứng ra dẫn dắt quần hùng đi tìm tia hy vọng sau cùng. Hoang Thiên Đế Thạch Hạo dùng một giọt chân huyết hóa thành phân thân, nghịch chuyển thời không giáng lâm Tiên Cổ, cùng những người đồng sinh cộng tử tìm kiếm phương pháp tối hậu để xóa bỏ tận gốc hắc ám. Đại kiếp hắc ám giáng xuống, chương cuối của Tiên Cổ chính thức mở màn, khúc tráng ca bi hùng vang lên!"
-    },
-    {
-        "name": "Mobile Suit Gundam: Tia Chớp Hathaway / Mobile Suit Gundam: Hathaway Ma Thuật Nữ Thần Circe",
-        "year": 2026,
-        "slug": "mobile-suit-gundam-tia-chop-hathaway-mobile-suit-gundam-hathaway-ma-thuat-nu-than-circe",
-        "thumb": "https://phimimg.com/uploads/movies/20260831/mobile-suit-gundam-tia-chop-hathaway-mobile-suit-gundam-hathaway-ma-thuat-nu-than-circe-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260831/mobile-suit-gundam-tia-chop-hathaway-mobile-suit-gundam-hathaway-ma-thuat-nu-than-circe-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Nhật Bản",
-        "description": "Lấy bối cảnh U.C. 0105, Liên bang Trái Đất ngày càng tham nhũng và áp dụng chính sách đàn áp dân thường. Hathaway Noa bí mật trở thành thủ lĩnh tổ chức kháng chiến “Mafty”, chuyên ám sát các quan chức cấp cao để chống lại chính quyền độc tài.  Trong phần phim 2026, Hathaway tiếp tục chuẩn bị kế hoạch tấn công hội nghị Adelaide — nơi tập trung giới lãnh đạo Liên bang. Đồng thời, lực lượng Liên bang dưới quyền Kenneth Sleg mở chiến dịch truy lùng và tiêu diệt Mafty."
-    },
-    {
-        "name": "Bôi Tuyết",
-        "year": 2026,
-        "slug": "boi-tuyet",
-        "thumb": "https://phimimg.com/uploads/movies/20260828/boi-tuyet-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260828/boi-tuyet-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Giữa một khung cảnh triều đình nhà Tống rối ren, giang hồ nổi sóng, một vị thiếu hiệp Lạc Hàn lại chọn cách ẩn cư ở nơi biên thùy hẻo lánh để an phận thủ thường, chỉ 3 năm 1 lần đến với kinh thành thăm bạn và gửi cho anh ta – Dịch Liễm vài phương thuốc quý. Nhưng chuyến đi lần này thì đã xảy ra những biến cố không ngờ tới. Dịch Liễm vị cuốn vào một âm mưu trộm bạc to lớn, mà để cứu bằng hữu nên Lạc Hàn đã phải ra tay và lâm vào cuộc chiến tàn khốc ấy, bởi xung quanh họ và những kẻ chủ mưu thì có các thế lực giang hồ và cả triều đình nữa, mọi thứ ngày trở nên hỗn tạp và khó lường hơn bao giờ hết. Bên cạnh đôi bạn thân, bộ phim cũng khắc họa quá trình sinh trưởng và chiến đấu của những vị đại hiệp trượng nghĩa như nữ hiệp Kinh Tam Nương hay đại hiệp Cảnh Thương Hoài, nhưng cũng không thể thiếu vị thống lĩnh quân triều đình Đề Kỵ Viên Thần Long, người mà gần như xuất hiện với hai tư thế khác nhau và cũng chính là đối thủ cuối cùng trong trận chiến của Lạc Hàn sau này."
     }
 ]
