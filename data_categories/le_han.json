@@ -1,5 +1,53 @@
 [
     {
+        "name": "Hành trình đến Gyeongju",
+        "year": 2025,
+        "slug": "the-journey-to-gyeong-ju",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/the-journey-to-gyeong-ju-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/the-journey-to-gyeong-ju-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
+        "name": "Chung Cư Oan Nghiệt",
+        "year": 2026,
+        "slug": "the-noisy-mansion",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/the-noisy-mansion-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/the-noisy-mansion-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Khi một tiếng động kỳ lạ vang lên lúc 4 giờ sáng mỗi đêm ở chung cư Baek-sae, những cư dân mất ngủ chỉ biết than thở. Nhưng với Ahn Geo-ul, vừa nhiều thời gian vừa nhiều chuyện, lại còn mê công lý và không biết sợ là gì, đó chính là tín hiệu từ vũ trụ gửi tới cô. Cô không chỉ quyết tâm lần ra thủ phạm của “cuộc tấn công âm thanh” mà …"
+    },
+    {
+        "name": "Đẹp Trai Thấy Sai Sai",
+        "year": 2026,
+        "slug": "handsome-guys",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/handsome-guys-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/handsome-guys-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Hai người đàn ông thô lỗ nhưng giản dị, tự xưng là 'Những anh chàng đẹp trai'. Họ có ước mơ được sống ở vùng nông thôn và cuối cùng giấc mơ của họ đã thành hiện thực. Tuy nhiên, vào ngày đầu tiên chuyển đến ngôi nhà mới, một bí mật bị phong ấn dưới tầng hầm của họ đã được đánh thức. Từ đây gây ra một loạt những hài kịch khó đỡ."
+    },
+    {
+        "name": "OK! Phu nhân: Thượng lộ bình an",
+        "year": 2026,
+        "slug": "ok-madam-2-bon-voyage",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/ok-madam-2-bon-voyage-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/ok-madam-2-bon-voyage-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": ""
+    },
+    {
         "name": "Giết Thời Gian",
         "year": 2026,
         "slug": "giet-thoi-gian",
@@ -302,50 +350,6 @@
         "thumb": "https://phimimg.com/upload/vod/20260502-1/ed80c975a15230cf01aa24c0ed34960a.jpg",
         "poster": "https://phimimg.com/upload/vod/20260502-1/e8a82c3de8a8c2c08a0c4b3eaa91fb78.jpg",
         "sub_type": "Vietsub + Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Huyền Thoại Aang: Tiết Khí Sư Cuối Cùng",
-        "year": 2026,
-        "slug": "huyen-thoai-aang-tiet-khi-su-cuoi-cung",
-        "thumb": "https://phimimg.com/upload/vod/20260423-1/17955048a71a832f9606a66d05b70d3f.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260423-1/8ef1f659da45ebf9acea9926f7e45238.jpg",
-        "sub_type": "Vietsub + Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Tình Báo Con Người",
-        "year": 2026,
-        "slug": "tinh-bao-con-nguoi",
-        "thumb": "https://phimimg.com/upload/vod/20260402-1/1dad4e834a4374dc351018defc586fdf.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260402-1/99ae9f8382508c428badfa20781613a1.jpg",
-        "sub_type": "Vietsub + Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "BTS: SỰ TRỞ LẠI",
-        "year": 2026,
-        "slug": "bts-su-tro-lai",
-        "thumb": "https://phimimg.com/upload/vod/20260322-1/05d2a237122937e087e7d3e03bc87aa3.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260322-1/e408239112e024541eec7219f669d449.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Pavane",
-        "year": 2026,
-        "slug": "pavane",
-        "thumb": "https://phimimg.com/upload/vod/20260221-1/b6fa0c0a854979a81d70e56151864524.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260221-1/097e24d0eb1fbf44d87d6c1a9c25a47a.jpg",
-        "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "han-quoc"

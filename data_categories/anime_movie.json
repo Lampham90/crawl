@@ -1,5 +1,77 @@
 [
     {
+        "name": "Minions and Monsters",
+        "year": 2026,
+        "slug": "minions-and-monsters",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/minions-and-monsters-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/minions-and-monsters-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Đây là câu chuyện có thật, đầy náo nhiệt, lố bịch và vô cùng điên rồ về cách các Minion chinh phục Hollywood, trở thành ngôi sao điện ảnh, rồi đánh mất tất cả, vô tình giải phóng những quái vật ra thế giới và cuối cùng buộc phải sát cánh bên nhau để cứu lấy Trái Đất khỏi chính mớ hỗn loạn mà họ đã gây ra."
+    },
+    {
+        "name": "Cơn gió nổi loạn",
+        "year": 2025,
+        "slug": "wind-breaker",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/wind-breaker-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/wind-breaker-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Nhật Bản",
+        "description": "Mấy tay côn đồ ở trường cấp 3 Furin tuy học dở nhưng lại giỏi bảo vệ thị trấn. Sau đó, một học sinh mới ám ảnh với chiến thắng đe dọa cán cân quyền lực ở đây."
+    },
+    {
+        "name": "Thế giới phế liệu",
+        "year": 2025,
+        "slug": "junk-world",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/junk-world-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/junk-world-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Nhật Bản",
+        "description": "1.042 năm trước JUNK HEAD, một robot tên Robin hộ tống một chỉ huy con người trong nhiệm vụ đến thành phố ngầm Carp Bar."
+    },
+    {
+        "name": "The Good Boy",
+        "year": 2025,
+        "slug": "the-good-boy",
+        "thumb": null,
+        "poster": "https://phimimg.com/uploads/movies/20261225/the-good-boy-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": ""
+    },
+    {
+        "name": "Cá Voi Nhỏ Chu Du Đại Dương",
+        "year": 2026,
+        "slug": "the-last-whale-singer",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/the-last-whale-singer-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/the-last-whale-singer-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Đức",
+        "description": ""
+    },
+    {
+        "name": "Người Giữ Cây Long Não",
+        "year": 2026,
+        "slug": "kusunoki-no-bannin",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/kusunoki-no-bannin-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/kusunoki-no-bannin-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Nhật Bản",
+        "description": "Reito Naoi, một chàng trai trẻ bị sa thải bất công khỏi công việc, rơi xuống đáy vực khi bị bắt sau một nỗ lực tuyệt vọng để gượng dậy. Khi chẳng còn gì trong tay, anh phó mặc cho số phận, từ bỏ mọi hy vọng về tương lai và đánh mất ý chí tự quyết định cuộc đời mình. Nhưng một ngày nọ, một cuộc gặp gỡ tình cờ đã mang đến cho anh một sợi dây cứu sinh có thể thay đổi vận mệnh mãi mãi."
+    },
+    {
         "name": "Bouchra",
         "year": 2026,
         "slug": "bouchra",
@@ -286,77 +358,5 @@
         "total_episodes": "1",
         "country": "Mỹ",
         "description": "Sốt ruột muốn được xóa tên khỏi sổ đen ông già Nô-en, Snoopy làm mọi cách để trở thành beagle tốt bụng nhất thị trấn."
-    },
-    {
-        "name": "Chị Em Kế",
-        "year": 2026,
-        "slug": "chi-em-ke",
-        "thumb": "https://phimimg.com/uploads/movies/20261120/chi-em-ke-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261120/chi-em-ke-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Âu Mỹ",
-        "description": "Sẽ ra sao nếu các chị em kế của Lọ Lem không hề độc ác… mà đó chỉ là những hiểu lầm tai hại? \"Ngày xửa ngày xưa\" bỗng trở nên thú vị hơn bao giờ hết."
-    },
-    {
-        "name": "Doraemon: Nobita và Lâu Đài Dưới Đáy Biển (Phiên Bản Mới)",
-        "year": 2026,
-        "slug": "doraemon-nobita-va-lau-dai-duoi-day-bien-phien-ban-moi",
-        "thumb": "https://phimimg.com/uploads/movies/20260829/doraemon-nobita-va-lau-dai-duoi-day-bien-phien-ban-moi-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260829/doraemon-nobita-va-lau-dai-duoi-day-bien-phien-ban-moi-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Nhật Bản",
-        "description": "\"Doraemon: Nobita và Lâu đài dưới đáy biển\" (tên khác là Lâu đài ma dưới đáy biển) là một trong những tác phẩm kinh điển thuộc loạt truyện dài và phim điện ảnh Doraemon. Hiện tại, tác phẩm này đang thu hút sự chú ý với phiên bản làm mới (remake) ra mắt vào năm 2026."
-    },
-    {
-        "name": "Yêu Nhân Thần Thám: Kỳ Án Trường An",
-        "year": 2026,
-        "slug": "yeu-nhan-than-tham-ky-an-truong-an",
-        "thumb": "https://phimimg.com/uploads/movies/20261007/yeu-nhan-than-tham-ky-an-truong-an-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261007/yeu-nhan-than-tham-ky-an-truong-an-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Giữa Trường An tráng lệ và kỳ ảo dưới triều Đường, nơi những cỗ máy cơ khí tinh xảo hòa quyện cùng mái ngói cong vút, con người và yêu quái cùng chung sống. Địch Thiếu, thiếu niên thiên tài luôn mơ ước trở thành “Đại Thám Tử Số Một Trường An”, sở hữu khả năng suy luận sắc bén cùng tài ăn nói hơn người. Đồng hành cùng cậu là A Sa, tân binh yêu sói của đội tuần tra, giỏi võ nhưng mang trong mình trái tim lương thiện. Một vụ án mạng bí ẩn bất ngờ khiến đôi oan gia này phải hợp tác. Vừa đấu khẩu, vừa phối hợp phá án, cả hai dấn thân vào hành trình điều tra đầy bất ngờ và hiểm nguy. Khi mọi manh mối đều dẫn về trung tâm Trường An, liệu họ có thể bảo vệ sự bình yên của thành? Và đằng sau vẻ phồn hoa của Trường An đang ẩn giấu bí mật kinh thiên động địa nào?"
-    },
-    {
-        "name": "Tiên Nghịch Movie: Thí Tiên Chi Chiến",
-        "year": 2026,
-        "slug": "tien-nghich-movie-thi-tien-chi-chien",
-        "thumb": "https://phimimg.com/uploads/movies/20261002/tien-nghich-movie-thi-tien-chi-chien-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261002/tien-nghich-movie-thi-tien-chi-chien-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Sau khi tiến vào Lôi Chi Tiên Giới, Vương Lâm bất ngờ rơi vào thiên la sát cục do Huyết Tổ giăng sẵn. Giữa mê trận chồng chất, mọi đường lui đều bị phong bế, hắn trở thành mục tiêu của cuộc truy sát không khoan nhượng từ một kẻ địch sở hữu thực lực vượt xa bản thân.  Bị dồn đến ranh giới sinh tử, Vương Lâm không lựa chọn khuất phục. Với ý chí nghịch thiên, sự bình tĩnh cùng kinh nghiệm tích lũy qua vô số lần cận kề cái chết, hắn từng bước nhìn thấu sát cục, phá vỡ từng tầng bố trí của đối phương và nghịch chuyển thế cờ trong hoàn cảnh tưởng chừng không còn lối thoát."
-    },
-    {
-        "name": "Mononoke – Phim điện ảnh: Chương III – Lời nguyền của rắn",
-        "year": 2026,
-        "slug": "mononoke-phim-dien-anh-chuong-iii-loi-nguyen-cua-ran",
-        "thumb": "https://phimimg.com/uploads/movies/20260930/mononoke-phim-dien-anh-chuong-iii-loi-nguyen-cua-ran-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260930/mononoke-phim-dien-anh-chuong-iii-loi-nguyen-cua-ran-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Nhật Bản",
-        "description": "Khi bi kịch ập đến bên trong những bức tường của Ōoku, những cảm xúc méo mó của con người và những mối hận thù đang mưng mủ đã tạo ra kẻ thù đáng sợ nhất từ trước đến nay của Dược Sư."
-    },
-    {
-        "name": "Thám Tử Lừng Danh Conan: Vụ án tiền giả Ultra 30",
-        "year": 2026,
-        "slug": "tham-tu-lung-danh-conan-vu-an-tien-gia-ultra-30",
-        "thumb": "https://phimimg.com/uploads/movies/20260927/tham-tu-lung-danh-conan-vu-an-tien-gia-ultra-30-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260927/tham-tu-lung-danh-conan-vu-an-tien-gia-ultra-30-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Nhật Bản",
-        "description": "Cốt truyện của phần phim khởi đầu từ sự xuất hiện của những tờ tiền giả trên thị trường, nhanh chóng biến một cuộc điều tra tội phạm thông thường thành mối đe dọa an ninh trên quy mô toàn quốc. Để truy tìm nguồn gốc dòng tiền bất hợp pháp, Conan Edogawa cùng các đồng đội đã di chuyển tới Cục In tiền Quốc gia tại Nagano. Những manh mối thu thập được tiếp tục đưa Conan và thám tử trung học Heiji Hattori tiến về Osaka, nơi nghi vấn là đại bản doanh sản xuất tiền giả."
     }
 ]

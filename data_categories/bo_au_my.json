@@ -1,5 +1,53 @@
 [
     {
+        "name": "Harry Potter và Hòn Đá Phù Thủy",
+        "year": 2026,
+        "slug": "harry-potter-va-hon-da-phu-thuy-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/harry-potter-va-hon-da-phu-thuy-2026-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/harry-potter-va-hon-da-phu-thuy-2026-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 2",
+        "total_episodes": "8",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Alice and Steve",
+        "year": 2026,
+        "slug": "alice-and-steve",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/alice-and-steve-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/alice-and-steve-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Lockerbie: A Search for Truth",
+        "year": 2025,
+        "slug": "lockerbie-a-search-for-truth",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/lockerbie-a-search-for-truth-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/lockerbie-a-search-for-truth-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (5/5)",
+        "total_episodes": "5",
+        "country": "Anh",
+        "description": ""
+    },
+    {
+        "name": "Phi vụ bẩn",
+        "year": 2026,
+        "slug": "dirty-business",
+        "thumb": "https://phimimg.com/uploads/movies/20261224/dirty-business-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261224/dirty-business-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (3/3)",
+        "total_episodes": "3",
+        "country": "Anh",
+        "description": ""
+    },
+    {
         "name": "Chuyện Hai Thành Phố",
         "year": 2026,
         "slug": "chuyen-hai-thanh-pho",
@@ -310,53 +358,5 @@
         "total_episodes": "7",
         "country": "Mỹ",
         "description": ""
-    },
-    {
-        "name": "Phía đông vườn Địa đàng",
-        "year": 2026,
-        "slug": "east-of-eden-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/east-of-eden-2026-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/east-of-eden-2026-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (7/7)",
-        "total_episodes": "7",
-        "country": "Mỹ",
-        "description": "Lấy bối cảnh nước Mỹ đầu thế kỷ XX, bộ phim xoay quanh Cathy Ames, một người phụ nữ bí ẩn với quá khứ đen tối, khiến mối quan hệ giữa hai anh em Adam và Charles Trask rạn nứt. Những tham vọng, bí mật và xung đột của gia đình Trask kéo dài qua hai thế hệ, tạo nên một câu chuyện đầy bi kịch về tình yêu, sự phản bội, cuộc đấu tranh giữa thiện và ác cùng khát vọng thoát khỏi những sai lầm của quá khứ."
-    },
-    {
-        "name": "Sát Hại Jackie",
-        "year": 2026,
-        "slug": "kill-jackie-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/kill-jackie-2026-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/kill-jackie-2026-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Anh",
-        "description": ""
-    },
-    {
-        "name": "Below: Ác Mộng Đại Dương (Phần 1)",
-        "year": 2026,
-        "slug": "below-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/below-2026-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/below-2026-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (6/6)",
-        "total_episodes": "6",
-        "country": "Anh",
-        "description": "Khi sinh vật biển bí ẩn gieo rắc nỗi kinh hoàng cho một thị trấn nhỏ ở Newfoundland, một ngư dân cứng cỏi và gia đình cùng chiến đấu để bảo vệ cộng đồng gắn bó của họ."
-    },
-    {
-        "name": "Eugene Levy, Vị Lữ Khách Miễn Cưỡng (Phần 3)",
-        "year": 2025,
-        "slug": "the-reluctant-traveller-phan-3",
-        "thumb": "https://phimimg.com/uploads/movies/20261215/the-reluctant-traveller-phan-3-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261215/the-reluctant-traveller-phan-3-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Anh",
-        "description": "Diễn viên đạt nhiều giải thưởng và nhà thám hiểm yếu tim Eugene Levy bước ra khỏi vùng an toàn của mình và dấn thân vào chuyến du hành kỳ thú đến những điểm du lịch xinh đẹp và hấp dẫn nhất thế giới."
     }
 ]
