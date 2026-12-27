@@ -1,5 +1,17 @@
 [
     {
+        "name": "Bộ Bộ Kinh Tâm (Bản Thái)",
+        "year": 2026,
+        "slug": "bo-bo-kinh-tam-ban-thai",
+        "thumb": "https://phimimg.com/uploads/movies/20261227/bo-bo-kinh-tam-ban-thai-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261227/bo-bo-kinh-tam-ban-thai-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 15",
+        "total_episodes": "18",
+        "country": "Thái Lan",
+        "description": "Na Boon, một cô gái hiện đại, vô tình xuyên không về vương quốc Ullavee cổ đại sau một tai nạn bí ẩn. Tỉnh dậy trong thân xác vương nữ Fong Nuan, cô phải thích nghi với cuộc sống cung đình đầy lễ nghi và những âm mưu khó lường. Sự xuất hiện của cô khiến số phận các vị hoàng tử dần thay đổi. Giữa vòng xoáy tranh đoạt vương quyền, liệu tình yêu có đủ sức vượt qua định mệnh?"
+    },
+    {
         "name": "Ngọc Nữ Báo Thù",
         "year": 2026,
         "slug": "ngoc-nu-bao-thu",
@@ -346,17 +358,5 @@
         "total_episodes": "10",
         "country": "Thái Lan",
         "description": "Một nữ cảnh sát Bangkok bản tính đa nghi đang ráo riết truy lùng một tên trùm buôn người có năng lực kháng đạn. Cô lặn lội đến vùng Phop Phra, tỉnh Tak để tìm một vị cao nhân nhờ rèn những viên đạn yểm phép. Thế nhưng khi đến nơi, cô phát hiện ra người mình cất công tìm kiếm lại chính là mối duyên tiền định - người đã dành trọn cả cuộc đời chỉ để chờ đợi ngày được đoàn tụ cùng tình yêu đích thực."
-    },
-    {
-        "name": "Lời Tình Dối Lừa (Phần 1)",
-        "year": 2026,
-        "slug": "loi-tinh-doi-lua-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20260924/loi-tinh-doi-lua-phan-1-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260924/loi-tinh-doi-lua-phan-1-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 9",
-        "total_episodes": "10",
-        "country": "Thái Lan",
-        "description": "Sau tai nạn khiến Chris mất trí nhớ, cô sống hạnh phúc bên Nadia và tin rằng mình đã có một cuộc đời bình yên. Nhưng sự xuất hiện của Sun dần hé lộ những bí mật đáng sợ, khiến Chris bắt đầu nghi ngờ liệu cuộc sống hiện tại có thực sự là sự thật."
     }
 ]

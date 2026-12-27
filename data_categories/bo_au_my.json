@@ -1,5 +1,41 @@
 [
     {
+        "name": "Percy Jackson Và Các Vị Thần Trên Đỉnh Olympus (Phần 2)",
+        "year": 2025,
+        "slug": "percy-jackson-va-cac-vi-than-tren-dinh-olympus-phan-2",
+        "thumb": "https://phimimg.com/upload/vod/20251212-1/d78f19cad3037a5db2b8b736ab3e060a.jpg",
+        "poster": "https://phimimg.com/upload/vod/20251212-1/54ad749e26613e307e94ca470b145879.jpg",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Hoàn Tất (8/8)",
+        "total_episodes": "8",
+        "country": "Âu Mỹ",
+        "description": "Bộ phim kể về cuộc phiêu lưu của Percy Jackson, một cậu bé 12 tuổi từ New York, khi cậu phát hiện mình là con của vị thần biển Poseidon. Cùng với những người bạn thân thiết Annabeth Chase và Grover Underwood, Percy bắt đầu hành trình tìm kiếm tia sét của vị thần Zeus để giải oan cho bản thân."
+    },
+    {
+        "name": "Family Guy (Phần 25)",
+        "year": 2026,
+        "slug": "family-guy-phan-25",
+        "thumb": "https://phimimg.com/uploads/movies/20261227/family-guy-phan-25-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261227/family-guy-phan-25-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 2",
+        "total_episodes": "2",
+        "country": "Mỹ",
+        "description": "Bộ phim xoay quanh những cuộc phiêu lưu và hoạt động thường nhật của gia đình Griffin, bao gồm trụ cột gia đình Peter Griffin, một người đàn ông béo phì trung niên ngốc nghếch và vụng về làm việc trong nhà máy bia, Lois, nội trợ kiêm giáo viên dạy piano, vốn xuất thân từ gia đình tài phiệt Pewterschmidt, Meg, một cô bé 18 tuổi thường xuyên bị bắt nạt, Chris, cậu bé 15 tuổi thừa cân và cư xử ngốc nghếch giống Peter và Stewie, một bé trai 1 tuổi thông minh nhưng tinh ranh và đôi khi nham hiểm, cư xử theo cách của một người trưởng thành. Sống cùng gia đình là Brian, chú chó được nhân cách hóa, với nhiều thói quen của con người như hút thuốc, uống rượu martini, mặc dù về nhiều mặt vẫn được coi là thú cưng."
+    },
+    {
+        "name": "Harry Potter và Hòn Đá Phù Thủy",
+        "year": 2026,
+        "slug": "harry-potter-va-hon-da-phu-thuy-2026",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/harry-potter-va-hon-da-phu-thuy-2026-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/harry-potter-va-hon-da-phu-thuy-2026-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 2",
+        "total_episodes": "8",
+        "country": "Anh",
+        "description": ""
+    },
+    {
         "name": "Family Guy (Phần 23)",
         "year": 2025,
         "slug": "family-guy-phan-23",
@@ -22,18 +58,6 @@
         "total_episodes": "15",
         "country": "Mỹ",
         "description": "Bộ phim xoay quanh những cuộc phiêu lưu và hoạt động thường nhật của gia đình Griffin, bao gồm trụ cột gia đình Peter Griffin, một người đàn ông béo phì trung niên ngốc nghếch và vụng về làm việc trong nhà máy bia, Lois, nội trợ kiêm giáo viên dạy piano, vốn xuất thân từ gia đình tài phiệt Pewterschmidt, Meg, một cô bé 18 tuổi thường xuyên bị bắt nạt, Chris, cậu bé 15 tuổi thừa cân và cư xử ngốc nghếch giống Peter và Stewie, một bé trai 1 tuổi thông minh nhưng tinh ranh và đôi khi nham hiểm, cư xử theo cách của một người trưởng thành. Sống cùng gia đình là Brian, chú chó được nhân cách hóa, với nhiều thói quen của con người như hút thuốc, uống rượu martini, mặc dù về nhiều mặt vẫn được coi là thú cưng."
-    },
-    {
-        "name": "Harry Potter và Hòn Đá Phù Thủy",
-        "year": 2026,
-        "slug": "harry-potter-va-hon-da-phu-thuy-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261225/harry-potter-va-hon-da-phu-thuy-2026-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261225/harry-potter-va-hon-da-phu-thuy-2026-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 2",
-        "total_episodes": "8",
-        "country": "Anh",
-        "description": ""
     },
     {
         "name": "Alice and Steve",
@@ -334,29 +358,5 @@
         "total_episodes": "10",
         "country": "Mỹ",
         "description": "Một thị trưởng ở một thị trấn thuộc New England muốn du lịch hóa nơi này, dù người dân địa phương cảnh báo hòn đảo bị nguyền rủa."
-    },
-    {
-        "name": "Lái hoặc chết",
-        "year": 2026,
-        "slug": "ride-or-die-2026",
-        "thumb": "https://phimimg.com/uploads/movies/20261216/ride-or-die-2026-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261216/ride-or-die-2026-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (8/8)",
-        "total_episodes": "8",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Thế chiến II: Đằng sau chiến tuyến kẻ thù",
-        "year": 2026,
-        "slug": "the-chien-ii-dang-sau-chien-tuyen-ke-thu",
-        "thumb": "https://phimimg.com/uploads/movies/20261216/the-chien-ii-dang-sau-chien-tuyen-ke-thu-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261216/the-chien-ii-dang-sau-chien-tuyen-ke-thu-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (4/4)",
-        "total_episodes": "4",
-        "country": "Anh",
-        "description": "Chứng kiến trận chiến, lòng quả cảm, nhiệm vụ bí mật của một đơn vị Lục quân Mỹ từ Ngày D đến ngày Chiến thắng ở châu Âu qua thước phim phục chế lần đầu công bố và lời kể hiếm có."
     }
 ]
