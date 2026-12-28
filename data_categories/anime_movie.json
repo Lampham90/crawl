@@ -1,5 +1,17 @@
 [
     {
+        "name": "Patlabor EZY File 1",
+        "year": 2026,
+        "slug": "patlabor-ezy-file-1",
+        "thumb": "https://phimimg.com/uploads/movies/20261228/patlabor-ezy-file-1-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261228/patlabor-ezy-file-1-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Nhật Bản",
+        "description": "Phần đầu tiên trong loạt phim điện ảnh 3 phần lấy bối cảnh năm 2036 — 38 năm sau các sự kiện của Patlabor on Television và The New Files."
+    },
+    {
         "name": "Phông nền sân khấu",
         "year": 2025,
         "slug": "decorado-y",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Trung Quốc",
         "description": "Suốt nhiều thế hệ, gia tộc Chung Quỳ luôn giữ gìn hòa bình giữa loài người và yêu quái. Sau khi được vị thợ săn yêu huyền thoại cứu mạng và đưa xuống âm giới, cô gái phàm trần Sơ Cửu gặp gỡ những người bạn kỳ lạ: một vị thần có năng lực tâm linh, một bà chủ hiền hậu và hai hộ vệ ngốc nghếch. Quyết tâm bái vị thợ săn yêu làm sư phụ, cô kề vai chiến đấu cùng anh và dần nhận được sự công nhận. Thế nhưng, lũ yêu quái ngày càng trở nên nguy hiểm và đằng sau chúng là một âm mưu có thể phá hủy sự cân bằng giữa cả hai thế giới."
-    },
-    {
-        "name": "Mê Cung",
-        "year": 2026,
-        "slug": "labyrinth",
-        "thumb": "https://phimimg.com/uploads/movies/20261207/labyrinth-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261207/labyrinth-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Nhật Bản",
-        "description": "Shiori là một nữ sinh trung học bình thường mơ ước trở thành ngôi sao mạng, nhưng luôn chật vật thu hút sự chú ý. Sau khi một video xấu hổ của cô lan truyền chóng mặt, Shiori bị mắc kẹt trong chính chiếc điện thoại của mình và bị thay thế bởi một bản sao đầy lôi cuốn. Khi kẻ song trùng mê hoặc cộng đồng mạng và âm mưu thay thế nhân loại bằng 'brainrot', Shiori buộc phải hợp tác với những kẻ lạc loài trên mạng khác để ngăn chặn bản sao kỹ thuật số của mình và giành lại cuộc sống ngoài đời thực."
     }
 ]
