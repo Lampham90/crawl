@@ -1,5 +1,17 @@
 [
     {
+        "name": "Kẻ Không Trọn Vẹn",
+        "year": 2026,
+        "slug": "ke-khong-tron-ven",
+        "thumb": "https://phimimg.com/upload/vod/20260604-1/44e58723b5483b909ebaf986d821eb6c.jpg",
+        "poster": "https://phimimg.com/upload/vod/20260604-1/fb4dbd69cdf8e98a0af8e19071f1e2c9.jpg",
+        "sub_type": "Vietsub",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Anh",
+        "description": "Phim xoay quanh hai người đàn ông Niall và Ruben, lớn lên như anh em dù không cùng huyết thống. Sau 30 năm, họ gặp lại nhau tại đám cưới của Niall. Cuộc hội ngộ tưởng chừng bình thường lại dẫn đến một vụ bạo lực bất ngờ, từ đó câu chuyện quay ngược về quá khứ để hé lộ."
+    },
+    {
         "name": "Percy Jackson Và Các Vị Thần Trên Đỉnh Olympus (Phần 2)",
         "year": 2025,
         "slug": "percy-jackson-va-cac-vi-than-tren-dinh-olympus-phan-2",
@@ -346,17 +358,5 @@
         "total_episodes": "10",
         "country": "Mỹ",
         "description": ""
-    },
-    {
-        "name": "Bí Ẩn Thị Trấn Widow's Bay",
-        "year": 2026,
-        "slug": "widows-bay-phan-1",
-        "thumb": "https://phimimg.com/uploads/movies/20261217/widows-bay-phan-1-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261217/widows-bay-phan-1-poster-2.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 10",
-        "total_episodes": "10",
-        "country": "Mỹ",
-        "description": "Một thị trưởng ở một thị trấn thuộc New England muốn du lịch hóa nơi này, dù người dân địa phương cảnh báo hòn đảo bị nguyền rủa."
     }
 ]
