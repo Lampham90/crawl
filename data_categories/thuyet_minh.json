@@ -1,5 +1,29 @@
 [
     {
+        "name": "Phó Sơn Hải",
+        "year": 2025,
+        "slug": "pho-son-hai",
+        "thumb": "https://phimimg.com/upload/vod/20250911-1/99573d009a71f055ea5708a547b7f959.jpg",
+        "poster": "https://phimimg.com/upload/vod/20250911-1/73625f73aeb9ce7e396f796b994b684a.jpg",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Hoàn Tất (40/40)",
+        "total_episodes": "40",
+        "country": "Trung Quốc",
+        "description": "Bộ phim kể về Tiêu Minh Minh, một chàng trai từng say mê tiểu thuyết võ hiệp nhưng bị hiện thực làm mai một đi nhiệt huyết. Qua góc nhìn của nhân vật chính Tiêu Thu Thủy trong tiểu thuyết, anh có cơ hội trải nghiệm thế giới võ lâm. Từ một thiếu niên kiếm khách non nớt, bồng bột và có võ công thấp kém, anh dần trưởng thành, trở thành một đại hiệp có nghĩa khí, sẵn sàng bảo vệ gia đình và đất nước. Sau hành trình này, Tiêu Minh Minh tiếp tục sáng tác trong thời gian rảnh rỗi, gửi gắm niềm tin vào tinh thần nghĩa hiệp trong từng trang sách."
+    },
+    {
+        "name": "Phong Hoa Lệnh (Phần 1)",
+        "year": 2026,
+        "slug": "phong-hoa-lenh-phan-1",
+        "thumb": null,
+        "poster": "https://phimimg.com/uploads/movies/20260930/phong-hoa-lenh-poster.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Hoàn Tất (24/24)",
+        "total_episodes": "24",
+        "country": "Trung Quốc",
+        "description": "Vân Thiều — nữ tử xuất thân từ thế gia cao quý — bị chính gia tộc đem làm vật tế cho huyết ngọc. Sau khi thoát chết trong gang tấc, cô cùng Bùi Chiêu — chỉ huy của Phượng Nghi Vệ — đã kết hạ mối ràng buộc định mệnh nhờ Tử Mẫu Cổ. Để điều tra làm rõ sự bất thường tại mỏ huyết ngọc cùng nguyên nhân cái chết thảm khốc của Vân Hương, Vân Thiều gia nhập Phượng Nghi Vệ, cùng Bùi Chiêu hợp lực điều tra chuỗi vụ án tế máu liên tiếp xảy ra, để rồi từng bước bị cuốn vào những bí mật giấu kín của hoàng thất cùng cuộc tranh quyền đoạt vị chốn triều đình."
+    },
+    {
         "name": "Ngọc Nữ Báo Thù",
         "year": 2026,
         "slug": "ngoc-nu-bao-thu",
@@ -334,29 +358,5 @@
         "total_episodes": "1",
         "country": "Anh",
         "description": "Câu chuyện theo chân Odysseus trong hành trình kéo dài 10 năm trở về nhà sau cuộc chiến thành Troy, nơi ông phải đối mặt với các vị thần, quái vật và vô vàn thử thách, đồng thời nỗ lực đoàn tụ với vợ và giành lại vương quốc của mình."
-    },
-    {
-        "name": "Ngọc Điệm Thu",
-        "year": 2026,
-        "slug": "ngoc-diem-thu",
-        "thumb": "https://phimimg.com/uploads/movies/20261012/ngoc-diem-thu-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261012/ngoc-diem-thu-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Hoàn Tất (40/40)",
-        "total_episodes": "40",
-        "country": "Trung Quốc",
-        "description": "Ngọc Điệm Thu lấy bối cảnh đầu thế kỷ 20, giữa thời loạn lạc ở Nam Hoài. Nữ sinh nghèo Diệp Bình Quân vô tình vướng vào một vụ ám sát và gặp gỡ Ngu Sưởng Hiên, ngũ thiếu gia nhà họ Ngu. Sau giai đoạn đầu đầy toan tính và nghi kỵ, cả hai dần nảy sinh tình cảm sâu đậm. Nhưng rồi hàng loạt biến cố và bi kịch đẩy Bình Quân đến bờ vực tuyệt vọng, khiến cô phải rời xa Sưởng Hiên. Trải qua nhiều năm đau khổ và dằn vặt, họ gặp lại nhau, từng bước hóa giải hiểu lầm và đối mặt với những bí mật trong quá khứ."
-    },
-    {
-        "name": "Tiểu Thành Lương Phương",
-        "year": 2026,
-        "slug": "tieu-thanh-luong-phuong",
-        "thumb": "https://phimimg.com/uploads/movies/20261022/tieu-thanh-luong-phuong-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261022/tieu-thanh-luong-phuong-poster.webp",
-        "sub_type": "Thuyết Minh",
-        "current_episode": "Hoàn Tất (29/29)",
-        "total_episodes": "29",
-        "country": "Trung Quốc",
-        "description": "Sau một biến cố nghiêm trọng trong sự nghiệp, bác sĩ thiên tài Lưu Tranh Lượng buộc phải trở về quê nhà và làm việc tại một bệnh viện tuyến cơ sở. Tại đây, anh cùng đồng nghiệp thường xuyên đối mặt với các ca bệnh oái oăm và những tình huống dở khóc dở cười. Tiểu Thành Lương Phương chính là hành trình tìm lại ý nghĩa của nghề y và giá trị của cuộc sống của Lưu Tranh Lượng qua từng ca bệnh ở thị trấn nhỏ."
     }
 ]
