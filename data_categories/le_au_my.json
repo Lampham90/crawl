@@ -1,15 +1,15 @@
 [
     {
-        "name": "Ramayana: Khởi Nguồn Một Huyền Thoại",
+        "name": "Borderline",
         "year": 2026,
-        "slug": "ramayana-khoi-nguon-mot-huyen-thoai",
-        "thumb": "https://phimimg.com/uploads/movies/20261228/ramayana-khoi-nguon-mot-huyen-thoai-thumb-2.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261228/ramayana-khoi-nguon-mot-huyen-thoai-poster-2.webp",
+        "slug": "borderline",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/borderline-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/borderline-poster.webp",
         "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",
-        "country": "Ấn Độ",
-        "description": "Dựa trên sử thi cổ đại lừng danh được hàng tỷ người biết đến, tác phẩm Ramayana: Khởi Nguồn Một Huyền Thoại của Namit Malhotra kể về câu chuyện của Rama, một vị hoàng tử gắn liền với sự hy sinh và Ravana, một vị vua bất tử bị thôi thúc bởi lòng báo thù; cùng lời tiên tri đã gắn kết số phận của họ lại với nhau."
+        "country": "Mỹ",
+        "description": "Trong dòng chảy của dòng phim gay cấn đến từ Âu Mỹ, Mexico, Borderline (ra mắt năm 2026) nổi lên như một tác phẩm điện ảnh giàu sức nặng gắn liền với dấu ấn dàn dựng của Ryan Jordan. Tác phẩm mở ra một không gian điện ảnh chân thực, nơi mỗi nhân vật đều đứng trước những bước ngoặ..."
     },
     {
         "name": "Đấu Trường Sinh Tử: Bình Minh Ngày Chiêu Quân",
@@ -22,6 +22,18 @@
         "total_episodes": "1",
         "country": "Mỹ",
         "description": "Trở lại Panem 24 năm trước những sự kiện của Đấu Trường Sinh Tử, câu chuyện bắt đầu vào buổi sáng diễn ra Lễ Chiêu Quân lần thứ 50. Đây cũng là Huyết trường Tứ phân lần thứ hai, nơi một thế hệ vật tế mới bị đẩy vào cuộc chơi sinh tử khắc nghiệt hơn bao giờ hết."
+    },
+    {
+        "name": "Ramayana: Khởi Nguồn Một Huyền Thoại",
+        "year": 2026,
+        "slug": "ramayana-khoi-nguon-mot-huyen-thoai",
+        "thumb": "https://phimimg.com/uploads/movies/20261228/ramayana-khoi-nguon-mot-huyen-thoai-thumb-2.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261228/ramayana-khoi-nguon-mot-huyen-thoai-poster-2.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Ấn Độ",
+        "description": "Dựa trên sử thi cổ đại lừng danh được hàng tỷ người biết đến, tác phẩm Ramayana: Khởi Nguồn Một Huyền Thoại của Namit Malhotra kể về câu chuyện của Rama, một vị hoàng tử gắn liền với sự hy sinh và Ravana, một vị vua bất tử bị thôi thúc bởi lòng báo thù; cùng lời tiên tri đã gắn kết số phận của họ lại với nhau."
     },
     {
         "name": "Băng tan",
@@ -345,18 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Canada",
-        "description": ""
-    },
-    {
-        "name": "Những chàng trai Napa",
-        "year": 2026,
-        "slug": "the-napa-boys",
-        "thumb": "https://phimimg.com/uploads/movies/20261224/the-napa-boys-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261224/the-napa-boys-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
         "description": ""
     }
 ]

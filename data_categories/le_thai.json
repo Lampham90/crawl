@@ -1,5 +1,17 @@
 [
     {
+        "name": "Tà Sư Sám Hối",
+        "year": 2026,
+        "slug": "ta-su-sam-hoi",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/ta-su-sam-hoi-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/ta-su-sam-hoi-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Thái Lan",
+        "description": "Trong dòng chảy của dòng phim kinh dị, gay cấn đến từ Thái Lan, Tà Sư Sám Hối (Confessions of a Shaman) (ra mắt năm 2026) nổi lên như một tác phẩm điện ảnh giàu sức nặng gắn liền với dấu ấn dàn dựng của Nattanont Cholumpi. Tác phẩm mở ra một không gian điện ảnh chân thực, nơi mỗi..."
+    },
+    {
         "name": "Công Viên Giải Thoát",
         "year": 2026,
         "slug": "cong-vien-giai-thoat",
@@ -327,17 +339,6 @@
         "thumb": "https://phimimg.com/upload/vod/20251114-1/b5695101bf0c896a0bf3800fd0a500ef.jpg",
         "poster": "https://phimimg.com/upload/vod/20251114-1/711ddc1dcb457e0343f85fe245bac179.jpg",
         "sub_type": "Vietsub + Thuyết Minh",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "thai-lan"
-    },
-    {
-        "name": "Ha Gom: Bóng Tối Của Tâm Hồn",
-        "year": 2025,
-        "slug": "ha-gom-bong-toi-cua-tam-hon",
-        "thumb": "https://phimimg.com/upload/vod/20251105-1/d70f97d8f685c1e16b42845d88cbdc9d.jpg",
-        "poster": "https://phimimg.com/upload/vod/20251105-1/0ba01ca5f2c00104763d2640b0b15d99.jpg",
-        "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "thai-lan"

@@ -1,5 +1,29 @@
 [
     {
+        "name": "Bố Già Học Việc",
+        "year": 2026,
+        "slug": "bo-gia-hoc-viec",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/bo-gia-hoc-viec-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/bo-gia-hoc-viec-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Bố Già Học Việc (The Intern) là bản làm lại tiếng Hàn của bộ phim Mỹ cùng tên năm 2015. Phim theo chân một người đàn ông lớn tuổi đã nghỉ hưu nhưng vẫn khao khát được làm việc, bất ngờ xin vào làm thực tập sinh tại một công ty khởi nghiệp năng động do nữ giám đốc trẻ tài năng điều hành. Sự từng trải, ấm áp và những kinh nghiệm sống của ông dần tạo nên mối quan hệ đặc biệt, giúp cô lãnh đạo tìm lại sự cân bằng giữa công việc và cuộc sống."
+    },
+    {
+        "name": "Thiên Đường Tăm Tối",
+        "year": 2026,
+        "slug": "paradise-lost",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/paradise-lost-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/paradise-lost-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Thiên Đường Tăm Tối xoay quanh hành trình bi thương của So-young - một người mẹ bất ngờ mất đi đứa con của mình. Giữa nỗi đau tận cùng, So-young tìm thấy niềm an ủi khi kết nối với hình ảnh cậu con trai Sun-woo đã mất tích thông qua kính AR. Chín năm sau, điều tưởng như không thể xảy ra: Sun-woo thật sự trở về, nay đã là một chàng trai trưởng thành. Thế nhưng, cuộc đoàn tụ không mang đến hạnh phúc mà một lần nữa đẩy So-young vào tuyệt vọng khi người con trai trở về giờ đây xa lạ và lạnh lùng, trong khi phiên bản Sun-woo ảo lại ngày càng cần đến cô, buộc cô phải đối diện với lựa chọn đau đớn giữa thực tại và một thế giới được tạo nên từ ký ức."
+    },
+    {
         "name": "Hành trình đến Gyeongju",
         "year": 2025,
         "slug": "the-journey-to-gyeong-ju",
@@ -328,28 +352,6 @@
         "thumb": "https://phimimg.com/upload/vod/20260227-1/388f27b93c3074c6c703e634ce37acd4.jpg",
         "poster": "https://phimimg.com/upload/vod/20260227-1/5f60e239ce59d59bfc842da562d6cfc4.jpg",
         "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Project Y: Gái Ngoan Đổi Đời",
-        "year": 2026,
-        "slug": "project-y-gai-ngoan-doi-doi",
-        "thumb": "https://phimimg.com/upload/vod/20260318-1/ed2843ccbd0785dc0d55d9b85c27c636.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260318-1/8545339897a3469172ad61ba0a43ee75.jpg",
-        "sub_type": "Vietsub + Thuyết Minh + Lồng Tiếng",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Dưới Bóng Điện Hạ",
-        "year": 2026,
-        "slug": "duoi-bong-dien-ha",
-        "thumb": "https://phimimg.com/upload/vod/20260502-1/ed80c975a15230cf01aa24c0ed34960a.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260502-1/e8a82c3de8a8c2c08a0c4b3eaa91fb78.jpg",
-        "sub_type": "Vietsub + Thuyết Minh",
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "han-quoc"
