@@ -1,5 +1,17 @@
 [
     {
+        "name": "Quỹ tín thác",
+        "year": 2026,
+        "slug": "the-trust",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/the-trust-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/the-trust-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Anh",
+        "description": "Là một trong những tác phẩm điện ảnh tài liệu tiêu biểu của Anh Quốc ra mắt năm 2026, The Trust dưới sự chỉ đạo của Ashley Francis-Roy nhanh chóng chinh phục người xem bởi cấu trúc kịch bản chặt chẽ và bầu không khí giàu tính điện ảnh ngay từ những phút mở màn. Bước vào thế giới..."
+    },
+    {
         "name": "Borderline",
         "year": 2026,
         "slug": "borderline",
@@ -345,18 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Anh",
-        "description": ""
-    },
-    {
-        "name": "Chôn vùi ác quỷ",
-        "year": 2026,
-        "slug": "bury-the-devil",
-        "thumb": "https://phimimg.com/uploads/movies/20261224/bury-the-devil-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261224/bury-the-devil-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Canada",
         "description": ""
     }
 ]

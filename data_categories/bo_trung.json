@@ -1,5 +1,29 @@
 [
     {
+        "name": "Tân Liêu Trai",
+        "year": 2026,
+        "slug": "tan-lieu-trai",
+        "thumb": "https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-thumb-3.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 31",
+        "total_episodes": "40",
+        "country": "Trung Quốc",
+        "description": "Tuyến truyện xuyên suốt. Hạ Phi Tuyết vốn xuất thân từ gia tộc trừ yêu và mang lời nguyền chết yểu. Trong một lần phá án ở ngôi chùa cổ, anh vô tình cứu được tiểu hồ ly trắng trăm tuổi Hỷ Duyệt và nhận cô làm đồ đệ đồng hành. Sáu kỳ án ma mị. Cả hai cùng nhau đi qua 6 vụ án rùng rợn, đan xen giữa ân oán tình thù của người và yêu gồm: Mỹ Nhân Thủ, Tố Thu, Lục Phán, Nhiếp Tiểu Thiến, Long Phi Tướng Công và Tiểu Tạ."
+    },
+    {
+        "name": "Hậu Tây Du Ký",
+        "year": 2026,
+        "slug": "hau-tay-du-ky-mua-1-tien-truyen",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/hau-tay-du-ky-mua-1-tien-truyen-thumb-3.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/hau-tay-du-ky-mua-1-tien-truyen-poster-3.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Tập 10",
+        "total_episodes": "15",
+        "country": "Trung Quốc",
+        "description": "Đúng vào thời điểm Tề Thiên Đại Thánh được phong Thánh tròn một nghìn năm, mười vị trưởng lão ở Hoa Quả Sơn bỗng nhiên vô cớ hóa đá. Tiên thạch trên đỉnh núi sau 49 ngày xuất hiện dị tượng đã sinh ra một tiểu thạch hầu tên Tôn Tiểu Thánh. Cậu được Thông Tí Tiên và Thanh La Bà Bà nuôi dưỡng lớn lên. Sau khi trải qua nỗi đau khi Mỹ Hầu Vương gây loạn, Tôn Tiểu Thánh tiếp nhận truyền thừa Kim Cô Bổng, dẹp yên tai họa. Danh hiệu “Tề Thiên Tiểu Thánh” từ đó vang khắp Tam Giới. Thế nhưng, trong một yến tiệc mừng công, cậu say rượu rồi rơi xuống U Minh, từ đó bắt đầu hành trình điều tra chân tướng cái chết của mười vị trưởng lão."
+    },
+    {
         "name": "Cổ Nhạc Phong Hoa Lục",
         "year": 2026,
         "slug": "the-melody-of-love",
@@ -70,18 +94,6 @@
         "total_episodes": "24",
         "country": "Trung Quốc",
         "description": "Phim truyền hình lãng mạn - chính kịch Trung Quốc năm 2026 (24 tập), xoay quanh Thôi Tĩnh Hảo (Mạnh Na) — một tiểu thư nhà giàu phá sản trở về để cứu cha và trả thù. Kẻ đứng sau mọi chuyện, Cố Tuy Chi (Vương Khải Mộc), lại một mực muốn cưới cô làm vợ. Hai người từng bước giăng bẫy lẫn nhau, đối đầu gay gắt nhưng dần chìm đắm giữa tình yêu và sự thật. Khi mối ân oán thế hệ trước dần được phơi bày, họ mới nhận ra điều khó lý giải nhất chính là tình cảm sâu kín trong lòng. Diễn viên: Vương Khải Mộc, Mạnh Na, Ngô Sùng Hiên, Kim Tử Toàn, Cúc Hạo Đồng."
-    },
-    {
-        "name": "Tân Liêu Trai",
-        "year": 2026,
-        "slug": "tan-lieu-trai",
-        "thumb": "https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-thumb-3.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261219/tan-lieu-trai-poster-3.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 27",
-        "total_episodes": "40",
-        "country": "Trung Quốc",
-        "description": "Tuyến truyện xuyên suốt. Hạ Phi Tuyết vốn xuất thân từ gia tộc trừ yêu và mang lời nguyền chết yểu. Trong một lần phá án ở ngôi chùa cổ, anh vô tình cứu được tiểu hồ ly trắng trăm tuổi Hỷ Duyệt và nhận cô làm đồ đệ đồng hành. Sáu kỳ án ma mị. Cả hai cùng nhau đi qua 6 vụ án rùng rợn, đan xen giữa ân oán tình thù của người và yêu gồm: Mỹ Nhân Thủ, Tố Thu, Lục Phán, Nhiếp Tiểu Thiến, Long Phi Tướng Công và Tiểu Tạ."
     },
     {
         "name": "Trọng Khí",
@@ -346,17 +358,5 @@
         "total_episodes": "24",
         "country": "Trung Quốc",
         "description": "Vạn Vật Sinh là một thứ công pháp cổ xưa thần kỳ và bí ẩn hơn tất cả những hiểu biết của con người thời hiện đại ngày nay, nhưng bằng một cách thần bí nào đó mà nó lại được truyền thừa và tái hiện trong cơ thể của một thiếu niên thời hiện đại là Tần Vũ. Vốn Tần Vũ được chọn để làm người kế thừa bởi anh mang trong mình những thiên bẩm vô cùng to lớn, có thể dễ kể đến nhất chính là linh căn phế. Tham gia rèn luyện tại Học Viện Cao Võ Đông Đại, Tần Vũ đã nâng cao những sức mạnh thiên bẩm của mình và cùng với các chiến hữu liều mình xả thân chiến đấu cho lẽ phải, đánh đuổi yêu ma, tạo nên một thế giới yên bình sau những biến cố liên tiếp xảy đến."
-    },
-    {
-        "name": "Pháp Sư Tử Linh: Ta Chính Là Thiên Tai",
-        "year": 2026,
-        "slug": "phap-su-tu-linh-ta-chinh-la-thien-tai",
-        "thumb": "https://phimimg.com/uploads/movies/20260807/phap-su-tu-linh-ta-chinh-la-thien-tai-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260807/phap-su-tu-linh-ta-chinh-la-thien-tai-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 39",
-        "total_episodes": "60",
-        "country": "Trung Quốc",
-        "description": "Pháp Sư Tử Linh: Ta Chính Là Thiên Tai, một tác phẩm được chuyển thể từ cuốn tiểu thuyết nổi tiếng cùng tên, mang đến câu chuyện về hành trình trở thành một quân vương của một người có tên là Lâm Mặc Ngữ. Vốn không định làm vua, nhưng cuộc sống xô đẩy và Lâm Mặc Ngữ đã phải thuận theo thời thế. Nơi mà anh ta sống thực tế là đang bị những quy tắc của trò chơi giáng xuống và làm đảo lộn mọi thứ, con người và những sinh linh trên thế giới bị biến thành những phần của trò chơi, thậm chí là họ phải đối mặt với nạn xâm lăng từ những dị tộc như ma tộc và long tộc, mang đến những cuộc chiến không có hồi kết và vô cùng khốc liệt. Nhưng với Lâm Mặc Ngữ thì khác, anh ta mang trên mình những thiên phú bẩm sinh rất đặc biệt, những năng lực rất khác người, chỉ cần xua tay là có thể tạo ra một đội quân hùng mạnh. Nhờ vậy mà Lâm Mặc Ngữ đã đánh lui được những dị tộc và mang lại sự bình yên cho thế giới, phá vỡ thế chân vạc vốn tồn tại lâu năm giữa 3 nước để thống nhất thiên hạ, trở thành một vị quân vương chính hiệu."
     }
 ]

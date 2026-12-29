@@ -1,5 +1,17 @@
 [
     {
+        "name": "Hậu Tây Du Ký",
+        "year": 2026,
+        "slug": "hau-tay-du-ky-mua-1-tien-truyen",
+        "thumb": "https://phimimg.com/uploads/movies/20261229/hau-tay-du-ky-mua-1-tien-truyen-thumb-3.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261229/hau-tay-du-ky-mua-1-tien-truyen-poster-3.webp",
+        "sub_type": "Thuyết Minh",
+        "current_episode": "Tập 10",
+        "total_episodes": "15",
+        "country": "Trung Quốc",
+        "description": "Đúng vào thời điểm Tề Thiên Đại Thánh được phong Thánh tròn một nghìn năm, mười vị trưởng lão ở Hoa Quả Sơn bỗng nhiên vô cớ hóa đá. Tiên thạch trên đỉnh núi sau 49 ngày xuất hiện dị tượng đã sinh ra một tiểu thạch hầu tên Tôn Tiểu Thánh. Cậu được Thông Tí Tiên và Thanh La Bà Bà nuôi dưỡng lớn lên. Sau khi trải qua nỗi đau khi Mỹ Hầu Vương gây loạn, Tôn Tiểu Thánh tiếp nhận truyền thừa Kim Cô Bổng, dẹp yên tai họa. Danh hiệu “Tề Thiên Tiểu Thánh” từ đó vang khắp Tam Giới. Thế nhưng, trong một yến tiệc mừng công, cậu say rượu rồi rơi xuống U Minh, từ đó bắt đầu hành trình điều tra chân tướng cái chết của mười vị trưởng lão."
+    },
+    {
         "name": "Đại Vương Tha Mạng (Phần 3)",
         "year": 2026,
         "slug": "dai-vuong-tha-mang-phan-3",
@@ -336,17 +348,6 @@
         "sub_type": "Vietsub",
         "current_episode": "Tập 44",
         "total_episodes": "80",
-        "country": "Trung Quốc"
-    },
-    {
-        "name": "Đại Đạo Độc Hành",
-        "year": 2026,
-        "slug": "dai-dao-doc-hanh",
-        "thumb": "https://phimimg.com/upload/vod/20260410-1/9640194885512a5d1fbbd947af9d4d4d.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260410-1/a2a7c22cdcbde686ccac0340beeb16c9.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (16/16)",
-        "total_episodes": "16",
         "country": "Trung Quốc"
     }
 ]
