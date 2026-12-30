@@ -1,5 +1,17 @@
 [
     {
+        "name": "White Blast",
+        "year": 2026,
+        "slug": "white-blast",
+        "thumb": "https://phimimg.com/uploads/movies/20261230/white-blast-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261230/white-blast-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Hàn Quốc",
+        "description": "Bão Tuyết (White Blast) lấy bối cảnh ga tàu Seol-o hẻo lánh giữa vùng núi Gangwon phủ kín tuyết. Chỉ còn một ngày nữa là nghỉ hưu, trưởng ga Gap-soo chờ người kế nhiệm nhưng bão tuyết khiến tàu và người kế nhiệm đến muộn. Hôm sau, Hyeon-taek xuất hiện với thân phận người kế nhiệm, nhưng hành tung đầy mờ ám. Trong lúc làm thủ tục bàn giao, cả hai phát hiện một xác chết bí ẩn trên đường ray, kéo theo cuộc đấu trí căng thẳng giữa hai người đàn ông bị cô lập giữa biển tuyết, trong khi cảnh sát Seong-bok và tân binh Sun-woo cũng bị cuốn vào vụ việc."
+    },
+    {
         "name": "Bố Già Học Việc",
         "year": 2026,
         "slug": "bo-gia-hoc-viec",
@@ -340,17 +352,6 @@
         "slug": "ma-da-han-quoc-ho-nuot-nguoi",
         "thumb": "https://phimimg.com/upload/vod/20260608-1/b5862c2062d0266c33b01dda7fc6bffc.jpg",
         "poster": "https://phimimg.com/upload/vod/20260608-1/c3342c62abb8c3b628a76d675edcd118.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "han-quoc"
-    },
-    {
-        "name": "Đếm Ngày Xa Mẹ",
-        "year": 2026,
-        "slug": "dem-ngay-xa-me",
-        "thumb": "https://phimimg.com/upload/vod/20260227-1/388f27b93c3074c6c703e634ce37acd4.jpg",
-        "poster": "https://phimimg.com/upload/vod/20260227-1/5f60e239ce59d59bfc842da562d6cfc4.jpg",
         "sub_type": "Vietsub",
         "current_episode": "Full",
         "total_episodes": "1",

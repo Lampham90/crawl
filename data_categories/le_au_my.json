@@ -1,5 +1,41 @@
 [
     {
+        "name": "Tôi Vào Vai Rocky",
+        "year": 2026,
+        "slug": "toi-vao-vai-rocky",
+        "thumb": "https://phimimg.com/uploads/movies/20261223/toi-vao-vai-rocky-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261223/toi-vao-vai-rocky-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "I Play Rocky kể về hành trình của Sylvester Stallone thời trẻ tại New York thập niên 1970 – một diễn viên nghèo khát khao được đóng phim. Sau khi chứng kiến trận quyền Anh lịch sử giữa Muhammad Ali và Chuck Wepner, ông viết kịch bản Rocky chỉ trong vài ngày. Các nhà sản xuất muốn mua kịch bản nhưng Stallone kiên quyết đòi tự đóng vai chính, từ đó mở ra con đường đưa Rocky trở thành tượng đài điện ảnh và đưa chính ông đến giải Oscar."
+    },
+    {
+        "name": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
+        "year": 2026,
+        "slug": "focker-in-law",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/focker-in-law-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/focker-in-law-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Henry – con trai của Greg Focker – đưa bạn gái mình, một chuyên gia đàm phán con tin của FBI, về ra mắt đại gia đình Focker. Mọi chuyện bắt đầu rối rắm khi Henry tiết lộ kế hoạch cầu hôn, khiến Greg không khỏi lo lắng và kéo theo hàng loạt tình huống dở khóc dở cười giữa hai bên thông gia. Phần phim tiếp nối loạt Meet the Parents với sự trở lại của dàn diễn viên quen thuộc."
+    },
+    {
+        "name": "Digger",
+        "year": 2026,
+        "slug": "digger",
+        "thumb": "https://phimimg.com/uploads/movies/20261212/digger-thumb-3.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261212/digger-poster-3.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Digger xoay quanh Digger Rockwell (Tom Cruise) – người đàn ông quyền lực nhất thế giới trong ngành khai khoáng và năng lượng. Khi một thảm họa do chính ông gây ra đang đẩy nhân loại đến bờ vực diệt vong, Digger buộc phải chạy đua với thời gian để cứu vãn tình thế, đối mặt với báo chí, gia đình và chính quyền, đồng thời chứng minh mình là vị cứu tinh của nhân loại. Phim mang phong cách châm biếm sắc bén của đạo diễn Alejandro G. Iñárritu."
+    },
+    {
         "name": "Quỹ tín thác",
         "year": 2026,
         "slug": "the-trust",
@@ -321,42 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Điệu nhảy của cô ấy",
-        "year": 2026,
-        "slug": "she-dances",
-        "thumb": "https://phimimg.com/uploads/movies/20261224/she-dances-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261224/she-dances-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Ván cược cao nhất",
-        "year": 2026,
-        "slug": "the-highest-stakes",
-        "thumb": "https://phimimg.com/uploads/movies/20261224/the-highest-stakes-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261224/the-highest-stakes-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Tất cả đến phố Kenmure",
-        "year": 2026,
-        "slug": "everybody-to-kenmure-street",
-        "thumb": "https://phimimg.com/uploads/movies/20261224/everybody-to-kenmure-street-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261224/everybody-to-kenmure-street-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Anh",
         "description": ""
     }
 ]
