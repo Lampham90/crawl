@@ -1,5 +1,17 @@
 [
     {
+        "name": "Ebenezer Phép Màu Đêm Giáng Sinh",
+        "year": 2026,
+        "slug": "ebenezer-phep-mau-dem-giang-sinh",
+        "thumb": "https://phimimg.com/uploads/movies/20261230/ebenezer-phep-mau-dem-giang-sinh-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261230/ebenezer-phep-mau-dem-giang-sinh-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Ebenezer (2026) - phim Giáng Sinh giả tưởng hài hước của đạo diễn Ti West, với Johnny Depp trong vai Ebenezer Scrooge. Đêm Giáng Sinh năm 1843, lão Scrooge keo kiệt, lạnh lùng bỗng bị ba hồn ma (Quá Khứ, Hiện Tại, Tương Lai) ghé thăm, kéo ông vào một hành trình kỳ ảo qua ký ức, lỗi lầm và những điều còn cứu vãn được trước khi trời sáng. Dựa trên câu chuyện bất hủ A Christmas Carol của Charles Dickens, phim mang phong cách rùng rợn - hài đặc trưng của Ti West."
+    },
+    {
         "name": "Tôi Vào Vai Rocky",
         "year": 2026,
         "slug": "toi-vao-vai-rocky",
@@ -345,18 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Pháp",
-        "description": ""
-    },
-    {
-        "name": "Nickels",
-        "year": 2026,
-        "slug": "nickels",
-        "thumb": "https://phimimg.com/uploads/movies/20261225/nickels-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261225/nickels-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Mỹ",
         "description": ""
     }
 ]
