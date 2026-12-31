@@ -1,5 +1,17 @@
 [
     {
+        "name": "The Wonder Bar",
+        "year": 2026,
+        "slug": "the-wonder-bar",
+        "thumb": "https://phimimg.com/uploads/movies/20261231/the-wonder-bar-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261231/the-wonder-bar-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "The Wonder Bar (2026) - phim chính kịch của đạo diễn Richard Grieco (21 Jump Street), lấy bối cảnh quán bít tết Wonder Bar lịch sử ở Clarksburg. Ca sĩ nổi tiếng Devon James (Richard Grieco thủ vai) sau một biến cố mất mát lớn lao đã rút lui khỏi cuộc sống, sống cô lập trong đau buồn và những câu hỏi chưa lời. Trong khi những người bạn trung thành cố gắng kéo anh trở lại, Devon tìm thấy niềm an ủi bất ngờ qua âm nhạc và một tình bạn lặng lẽ nhưng thay đổi cuộc đời anh với một cô phục vụ tuổi teen. Bộ phim khắc họa hành trình tìm lại đức tin, sự tha thứ và cơ hội thứ hai, gợi hỏi mỗi người nên sống thế nào khi biết thời gian là hữu hạn."
+    },
+    {
         "name": "Ebenezer Phép Màu Đêm Giáng Sinh",
         "year": 2026,
         "slug": "ebenezer-phep-mau-dem-giang-sinh",
@@ -345,18 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Đơn Giản Tôi Là Mafia",
-        "year": 2026,
-        "slug": "a-normal-family",
-        "thumb": "https://phimimg.com/uploads/movies/20261225/a-normal-family-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261225/a-normal-family-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Pháp",
         "description": ""
     }
 ]
