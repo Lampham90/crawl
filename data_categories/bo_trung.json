@@ -1,5 +1,17 @@
 [
     {
+        "name": "Mỹ Thuận Và Trường Sinh",
+        "year": 2026,
+        "slug": "my-thuan-va-truong-sinh",
+        "thumb": "https://phimimg.com/uploads/movies/20261231/my-thuan-va-truong-sinh-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261231/my-thuan-va-truong-sinh-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Tập 10",
+        "total_episodes": "34",
+        "country": "Trung Quốc",
+        "description": "Mùa hè năm 1978 tại nông trường thanh niên tri thức Bắc Đại Hoang, cậu bé Triệu Trường Sinh bị lưỡi hái gỉ sét cứa bị thương rồi nhiễm trùng sốt cao; tính mạng giữ được nhưng lý trí mãi dừng lại ở tuổi ấu thơ. Nhiều năm sau, chàng thanh niên Bắc Kinh với trái tim trong sáng ấy nên duyên cùng Lưu Mỹ Thuận, cô gái chân chất từ miền núi Đông Bắc. Giữa những thăng trầm của thời cuộc, hai vợ chồng nương tựa vào nhau, vun vén tổ ấm qua hơn nửa đời người bằng sự chân thành và lòng nhân hậu, lay động cả những người thân và bạn bè xung quanh."
+    },
+    {
         "name": "Tân Liêu Trai",
         "year": 2026,
         "slug": "tan-lieu-trai",
@@ -346,17 +358,5 @@
         "total_episodes": "20",
         "country": "Trung Quốc",
         "description": "Ing — người thừa kế vô cùng tự tin của Tập đoàn Araya — tình cờ gặp gỡ Yok, người thừa kế của một gia đình quý tộc lâu đời, thông qua Itt (em cùng cha khác mẹ của Ing và cũng là bạn của Yok). Lấy cớ bàn chuyện công việc, Ing liên tục tìm mọi cách để bước vào cuộc sống của Yok. Thế rồi, trong một đêm hỗn loạn chìm đắm trong men rượu, cả hai vượt qua giới hạn và trở nên thân mật, khiến tình cảm mà Yok dành cho Ing dần dần thay đổi. Khi tình yêu bắt đầu chớm nở giữa họ, Ing hoàn toàn không hề hay biết rằng bản thân đã bước vào một cái bẫy do chính Yok giăng sẵn."
-    },
-    {
-        "name": "Đại Thiên Tiểu Trấn",
-        "year": 2026,
-        "slug": "dai-thien-tieu-tran",
-        "thumb": "https://phimimg.com/uploads/movies/20260726/dai-thien-tieu-tran-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260726/dai-thien-tieu-tran-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 37",
-        "total_episodes": "104",
-        "country": "Trung Quốc",
-        "description": "Thị Trấn Đại Thiên là một bộ phim hoạt hình ngắn ăn theo (derivative animated short) được phát triển dựa trên ba tác phẩm nổi tiếng của tác giả Thiên Tàm Thổ Đậu gồm: Đại Chúa Tể, Nguyên Tôn và Vạn Tướng Chi Vương."
     }
 ]
