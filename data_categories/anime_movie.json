@@ -1,5 +1,17 @@
 [
     {
+        "name": "Scotty: Giải Cứu Hoàng Thượng",
+        "year": 2026,
+        "slug": "scotty-giai-cuu-hoang-thuong",
+        "thumb": "https://phimimg.com/uploads/movies/20270101/scotty-giai-cuu-hoang-thuong-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20270101/scotty-giai-cuu-hoang-thuong-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Đức",
+        "description": "Phim hoạt hình điện ảnh Đức 2026 do Mohammad Pirzadi đạo diễn. Scotty là chú mèo hoang nhỏ sống lang thang nơi phố phường; sau biến cố mất mẹ trong một vụ hỏa hoạn, cậu phải tự xoay xở giữa thế giới loài người và các băng nhóm chó dữ. Trên hành trình tìm lại gia đình và tự do, Scotty kết thân với những người bạn mới, học cách tin tưởng và đứng lên chống lại bọn buôn thú cưng."
+    },
+    {
         "name": "Bát Tiên!",
         "year": 2026,
         "slug": "bat-tien",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Anh",
         "description": "Những chú cừu thông minh đã sẵn sàng cho một ngày bình thường… cho đến khi một vị khách không-mấy-bình-thường xuất hiện."
-    },
-    {
-        "name": "PAW Patrol: Phim Khủng Long",
-        "year": 2026,
-        "slug": "paw-patrol-the-dino-movie",
-        "thumb": "https://phimimg.com/uploads/movies/20261207/paw-patrol-the-dino-movie-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261207/paw-patrol-the-dino-movie-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (1/1)",
-        "total_episodes": "1",
-        "country": "Canada",
-        "description": "Khi con tàu của Paw Patrol bị cuốn vào một cơn bão bí ẩn, đội cún cứu hộ vô tình lưu lạc đến một hòn đảo nhiệt đới vô danh, nơi sinh sống của nhiều loài khủng long cổ xưa. Họ gặp Rex, một chuyên gia về khủng long, đã mắc kẹt trên hòn đảo này trong nhiều năm. Mọi chuyện trở nên tệ hơn khi Thị trưởng Humdinger, đối thủ không đội trời chung của PAW Patrol rắp tâm khai thác nguồn tài nguyên thiên nhiên tại đây, và vô tình gây ra trận phun trào của một ngọn núi lửa khổng lồ. Đứng trước nguy cơ hòn đảo bị xóa sổ, đội cún cứu hộ phải thực hiện những nhiệm vụ quy mô \"khủng\" hơn bao giờ hết để ngăn chặn Humdinger và cứu các loài khủng long khỏi nạn tuyệt chủng."
     }
 ]
