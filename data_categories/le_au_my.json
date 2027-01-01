@@ -1,5 +1,17 @@
 [
     {
+        "name": "Gặp Gỡ Thông Gia: Dâu Mới Trình Làng",
+        "year": 2026,
+        "slug": "focker-in-law",
+        "thumb": "https://phimimg.com/uploads/movies/20261225/focker-in-law-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20261225/focker-in-law-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Mỹ",
+        "description": "Henry – con trai của Greg Focker – đưa bạn gái mình, một chuyên gia đàm phán con tin của FBI, về ra mắt đại gia đình Focker. Mọi chuyện bắt đầu rối rắm khi Henry tiết lộ kế hoạch cầu hôn, khiến Greg không khỏi lo lắng và kéo theo hàng loạt tình huống dở khóc dở cười giữa hai bên thông gia. Phần phim tiếp nối loạt Meet the Parents với sự trở lại của dàn diễn viên quen thuộc."
+    },
+    {
         "name": "Ramayana: Khởi Nguồn Một Huyền Thoại",
         "year": 2026,
         "slug": "ramayana-khoi-nguon-mot-huyen-thoai",
@@ -345,18 +357,6 @@
         "current_episode": "Full",
         "total_episodes": "1",
         "country": "Mỹ",
-        "description": ""
-    },
-    {
-        "name": "Đơn Giản Tôi Là Mafia",
-        "year": 2026,
-        "slug": "a-normal-family",
-        "thumb": "https://phimimg.com/uploads/movies/20261225/a-normal-family-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261225/a-normal-family-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Pháp",
         "description": ""
     }
 ]
