@@ -1,5 +1,29 @@
 [
     {
+        "name": "Tết Ở Viện Dưỡng Lão",
+        "year": 2025,
+        "slug": "tet-o-vien-duong-lao",
+        "thumb": "https://phimimg.com/uploads/movies/20270102/tet-o-vien-duong-lao-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20270102/tet-o-vien-duong-lao-poster.webp",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Việt Nam",
+        "description": "Khai thác đề tài cuộc sống của người cao tuổi, phim xoay quanh bà Hồng, một người phụ nữ đã góa chồng từ khi còn trẻ và sau đó một thân một mình nuôi con khôn lớn. Khi về già, bà trở nên khó tính, luôn muốn mọi việc phải theo ý mình và luôn bất mãn với con cháu. Sự kiểm soát của bà khiến con dâu bị trầm cảm nặng. Bất đắc dĩ, con trai bà lấy cớ bà hay bị đãng trí để đưa bà vào viện dưỡng lão An Thọ. Tại đây, bà Hồng bắt đầu học cách mở lòng và tìm thấy gia đình thứ hai của mình."
+    },
+    {
+        "name": "Hẹn Anh Cuộc Đời Khác",
+        "year": 2026,
+        "slug": "hen-anh-cuoc-doi-khac",
+        "thumb": "https://phimimg.com/uploads/movies/20270101/hen-anh-cuoc-doi-khac-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20270101/hen-anh-cuoc-doi-khac-poster.webp",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (17/17)",
+        "total_episodes": "17",
+        "country": "Việt Nam",
+        "description": "Từ một kẻ nợ nần chồng chất và bị cuộc đời dồn đến bước đường cùng, Gia Hưng bất ngờ được số phận trao cho cơ hội quay về thời điểm bảy năm trước. Nắm trong tay những thông tin về tương lai, anh quyết tâm làm lại cuộc đời, dấn thân vào cuộc đua danh vọng để thay đổi số phận. Nhưng liệu đây có thực sự là cơ hội để Hưng viết lại cuộc đời mình hay chỉ là khởi đầu cho những bi kịch còn nghiệt ngã hơn?"
+    },
+    {
         "name": "Thợ Săn Giác Thú Omegahorn",
         "year": 2026,
         "slug": "tho-san-giac-thu-omegahorn",
@@ -334,29 +358,5 @@
         "total_episodes": "8",
         "country": "Âu Mỹ",
         "description": "Giữa khủng hoảng quốc tế, một nhà ngoại giao Hoa Kỳ vật lộn với công việc gây chú ý là đại sứ tại Vương quốc Anh và cuộc hôn nhân căng thẳng với một chính trị gia nổi tiếng."
-    },
-    {
-        "name": "Vọng Âm Nơi Cố Đô Đã Mất / Truyền Thuyết Hồ Thiêng",
-        "year": 2025,
-        "slug": "vong-am-noi-co-do-da-mat-truyen-thuyet-ho-thieng",
-        "thumb": "https://phimimg.com/upload/vod/20250717-1/ee986c9fac2f9a3f6e67d84af97ad194.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250717-1/c808b7ce358a3ffbf7f47fe3217dad7e.jpg",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (38/38)",
-        "total_episodes": "38",
-        "country": "Thái Lan",
-        "description": "Khi còn nhỏ, Airada thường mơ về một thành phố bị chìm xuống hồ. Cô đã được nghe kể về câu chuyện tình tay ba giữa công chúa, hoàng tử và Naga(thần rắn) dẫn đến sự sụp đổ của thành phố. Giờ đây, những giấc mơ đã trở lại và cô bắt đầu tìm hiểu truyền thuyết về Phadaeng Nang Ai. Cô đã gặp Korawit, người trông giống hệt một người đàn ông mà cô chỉ biết trong mơ. Khi nghe tin về việc nhìn thấy một Thần rắn như trong truyền thuyết Phadaeng Nang Ai, Korawit quyết định điều tra. Khi Airada bắt đầu đặt câu hỏi về mối liên hệ của mình với quá khứ, một hành trình chung để khám phá sự thật và phá bỏ lời nguyền cổ xưa của thành phố bắt đầu."
-    },
-    {
-        "name": "LEGO ONE PIECE",
-        "year": 2026,
-        "slug": "lego-one-piece",
-        "thumb": "https://phimimg.com/uploads/movies/20261001/lego-one-piece-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20261001/lego-one-piece-poster.webp",
-        "sub_type": "Lồng Tiếng",
-        "current_episode": "Hoàn Tất (2/2)",
-        "total_episodes": "2",
-        "country": "Âu Mỹ",
-        "description": "Băng Mũ Rơm ra khơi trong phần đặc biệt hai tập này của LEGO! Cùng Luffy, Nami, Usopp và cả băng bước vào hành trình phiêu lưu kỳ thú, được tái hiện hoàn toàn bằng từng viên gạch."
     }
 ]

@@ -1,5 +1,17 @@
 [
     {
+        "name": "Cuồng Hoa Khu Phố Tàu",
+        "year": 2026,
+        "slug": "cuong-hoa-khu-pho-tau",
+        "thumb": "https://phimimg.com/uploads/movies/20270102/cuong-hoa-khu-pho-tau-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20270102/cuong-hoa-khu-pho-tau-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Trung Quốc",
+        "description": "Giữa khu phố Tàu đầy rẫy tội phạm, một cô gái trẻ mang quá khứ bí ẩn bị cuốn vào cuộc chiến giữa các thế lực ngầm. Với trí mưu và sự gan góc của mình, cô phải tìm cách sinh tồn giữa những âm mưu đen tối, vừa truy tìm công lý vừa bảo vệ những người còn lại."
+    },
+    {
         "name": "Thư Tình Gửi Ngoại",
         "year": 2026,
         "slug": "thu-tinh-gui-ngoai",
@@ -346,17 +358,5 @@
         "total_episodes": "1",
         "country": "Trung Quốc",
         "description": "Sâu trong núi Ô Nữ, ẩn nấp những sinh vật tinh quái có thể thấu thị nỗi sợ hãi trong lòng người, đồng thời cũng chôn giấu một vụ thảm án máu me từ nhiều năm trước. Một đám người ô hợp vì những mục đích riêng mà bước chân vào vùng đất cấm, nhưng họ đâu biết rằng bản thân từ lâu đã là những quân cờ trong cuộc chơi. Khi tiếng trống Sa-man vang lên, người quen cũ hóa thân trở về, một cuộc tranh đấu về yêu, tình, hận thù chính thức mở ra trong làn hương thơm kỳ dị và tiếng kèn Sona thê lương."
-    },
-    {
-        "name": "Linh Trư Hàng Yêu",
-        "year": 2026,
-        "slug": "linh-tru-hang-yeu",
-        "thumb": "https://phimimg.com/uploads/movies/20260901/linh-tru-hang-yeu-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260901/linh-tru-hang-yeu-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Trung Quốc",
-        "description": "Một chú tiểu yêu heo bị diệt tộc, trong lúc nguy nan đã nhận trọng trách cứu lấy bộ tộc. Trên hành trình tìm kiếm Tịnh Đàn Sứ Giả, cậu trải qua vô số gian khổ, vượt qua từng thử thách khó khăn, đối mặt với muôn vàn hiểm nguy, đồng thời cũng dần tìm lại sự tự tin của chính mình. Cuối cùng, với sự giúp đỡ của Tịnh Đàn Sứ Giả, cậu tự mình đánh bại yêu ma quỷ quái, hoàn thành hành trình tự cứu rỗi bản thân."
     }
 ]

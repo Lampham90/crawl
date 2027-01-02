@@ -1,5 +1,17 @@
 [
     {
+        "name": "TÀI",
+        "year": 2026,
+        "slug": "tai",
+        "thumb": "https://phimimg.com/uploads/movies/20260729/tai-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20260729/tai-poster.webp",
+        "sub_type": "Vietsub",
+        "current_episode": "Full",
+        "total_episodes": "1",
+        "country": "Việt Nam",
+        "description": "Tài đã trải qua hành trình đầy khó khăn, làm đủ mọi nghề, thậm chí là những phi vụ nguy hiểm phải đặt cược mạng sống để bảo vệ “tài sản” quý giá nhất đời mình. Liệu Tài có đủ nghị lực và tinh thần để vượt lên trên nghịch cảnh, trong gang tấc sự sống? Bộ phim đem đến tiếng cười, tình yêu và sự bao dung mạnh mẽ về những mối quan hệ tình thân và xã hội trong những ngày đầu xuân 2026."
+    },
+    {
         "name": "Nghỉ Hè Sợ Nghỉ Hưu",
         "year": 2026,
         "slug": "nghi-he-so-nghi-huu",
@@ -250,18 +262,6 @@
         "total_episodes": "1",
         "country": "Việt Nam",
         "description": "Tại Sa Đéc, khi cô phát hiện một em bé bị bỏ rơi, nhiếp ảnh gia Lyn đã bắt đầu một hành trình sáng tạo đầy tranh cãi. Từ đó, vô tình đẩy cô vào những xung đột và thay đổi chẳng thể ngờ đến."
-    },
-    {
-        "name": "TÀI",
-        "year": 2026,
-        "slug": "tai",
-        "thumb": "https://phimimg.com/uploads/movies/20260729/tai-thumb.webp",
-        "poster": "https://phimimg.com/uploads/movies/20260729/tai-poster.webp",
-        "sub_type": "Vietsub",
-        "current_episode": "Full",
-        "total_episodes": "1",
-        "country": "Việt Nam",
-        "description": "Tài đã trải qua hành trình đầy khó khăn, làm đủ mọi nghề, thậm chí là những phi vụ nguy hiểm phải đặt cược mạng sống để bảo vệ “tài sản” quý giá nhất đời mình. Liệu Tài có đủ nghị lực và tinh thần để vượt lên trên nghịch cảnh, trong gang tấc sự sống? Bộ phim đem đến tiếng cười, tình yêu và sự bao dung mạnh mẽ về những mối quan hệ tình thân và xã hội trong những ngày đầu xuân 2026."
     },
     {
         "name": "Báu vật trời cho",

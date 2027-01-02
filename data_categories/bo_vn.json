@@ -1,5 +1,29 @@
 [
     {
+        "name": "Tết Ở Viện Dưỡng Lão",
+        "year": 2025,
+        "slug": "tet-o-vien-duong-lao",
+        "thumb": "https://phimimg.com/uploads/movies/20270102/tet-o-vien-duong-lao-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20270102/tet-o-vien-duong-lao-poster.webp",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (6/6)",
+        "total_episodes": "6",
+        "country": "Việt Nam",
+        "description": "Khai thác đề tài cuộc sống của người cao tuổi, phim xoay quanh bà Hồng, một người phụ nữ đã góa chồng từ khi còn trẻ và sau đó một thân một mình nuôi con khôn lớn. Khi về già, bà trở nên khó tính, luôn muốn mọi việc phải theo ý mình và luôn bất mãn với con cháu. Sự kiểm soát của bà khiến con dâu bị trầm cảm nặng. Bất đắc dĩ, con trai bà lấy cớ bà hay bị đãng trí để đưa bà vào viện dưỡng lão An Thọ. Tại đây, bà Hồng bắt đầu học cách mở lòng và tìm thấy gia đình thứ hai của mình."
+    },
+    {
+        "name": "Hẹn Anh Cuộc Đời Khác",
+        "year": 2026,
+        "slug": "hen-anh-cuoc-doi-khac",
+        "thumb": "https://phimimg.com/uploads/movies/20270101/hen-anh-cuoc-doi-khac-thumb.webp",
+        "poster": "https://phimimg.com/uploads/movies/20270101/hen-anh-cuoc-doi-khac-poster.webp",
+        "sub_type": "Lồng Tiếng",
+        "current_episode": "Hoàn Tất (17/17)",
+        "total_episodes": "17",
+        "country": "Việt Nam",
+        "description": "Từ một kẻ nợ nần chồng chất và bị cuộc đời dồn đến bước đường cùng, Gia Hưng bất ngờ được số phận trao cho cơ hội quay về thời điểm bảy năm trước. Nắm trong tay những thông tin về tương lai, anh quyết tâm làm lại cuộc đời, dấn thân vào cuộc đua danh vọng để thay đổi số phận. Nhưng liệu đây có thực sự là cơ hội để Hưng viết lại cuộc đời mình hay chỉ là khởi đầu cho những bi kịch còn nghiệt ngã hơn?"
+    },
+    {
         "name": "Xóm nhỏ",
         "year": 2026,
         "slug": "xom-nho",
@@ -322,28 +346,6 @@
         "sub_type": "Vietsub",
         "current_episode": "Hoàn Tất (33/33)",
         "total_episodes": "33",
-        "country": "viet-nam"
-    },
-    {
-        "name": "Lằn Ranh",
-        "year": 2025,
-        "slug": "lan-ranh-2025",
-        "thumb": "https://phimimg.com/upload/vod/20251103-1/85778cba52401241da5e3f65df1565bd.jpg",
-        "poster": "https://phimimg.com/upload/vod/20251103-1/cec9ff8a5e18f097f3903694c045fc39.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Hoàn Tất (58/58)",
-        "total_episodes": "58",
-        "country": "viet-nam"
-    },
-    {
-        "name": "Cách Em 1 Milimet",
-        "year": 2025,
-        "slug": "cach-em-1-milimet",
-        "thumb": "https://phimimg.com/upload/vod/20250914-1/ba8562f85b79c72cfa88a0b99f94d004.jpg",
-        "poster": "https://phimimg.com/upload/vod/20250914-1/7967bc86331fbdd3b6efbb1af802c908.jpg",
-        "sub_type": "Vietsub",
-        "current_episode": "Tập 42",
-        "total_episodes": "50",
         "country": "viet-nam"
     }
 ]
